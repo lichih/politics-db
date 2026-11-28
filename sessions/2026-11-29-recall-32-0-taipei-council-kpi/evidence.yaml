@@ -1,0 +1,365 @@
+session:
+  id: "2026-11-29-recall-32-0-taipei-council-kpi"
+  project: Politics
+  title: "2025反罷免32:0、2026台北議會席次KPI與洋流中間選民身份認同之研究"
+  started_at: "2026-11-29T01:38:21+08:00"
+  updated_at: "2026-11-29T01:38:21+08:00"
+  status: active
+topics:
+  - "2025大罷免"
+  - "32比0"
+  - "台北市議員"
+  - "2026地方選舉"
+  - "藍白合"
+  - "席次KPI"
+  - "中間選民"
+  - "黃珊珊"
+  - "洋流"
+  - "群體認同"
+sources:
+  - id: S001
+    source_type: secondary
+    publisher: "中央社"
+    title: "2025 反罷免31位國民黨立委與高虹安共32案未通過"
+    url: "https://www.cna.com.tw/news/aipl/202508230184.aspx"
+    published_at: "2025-08-23"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["罷免結果不能直接當成政黨獨立支持率"]
+  - id: S002
+    source_type: secondary
+    publisher: "中央社"
+    title: "2025 7月26日國民黨人士肯定藍白共同反罷免動員"
+    url: "https://www.cna.com.tw/news/aipl/202507260225.aspx"
+    published_at: "2025-07-26"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["已在2025公開肯定白營助力，反駁國民黨從未認識共同動員"]
+  - id: S003
+    source_type: secondary
+    publisher: "中央社"
+    title: "2022 1月14日國民黨台北市議員初步提名規劃33席"
+    url: "https://www.cna.com.tw/news/aloc/202201140223.aspx"
+    published_at: "2022-01-14"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["33人計畫早於2025反罷免勝利"]
+  - id: S004
+    source_type: secondary
+    publisher: "中央社"
+    title: "2022 9月2日台北市議員實際登記國民黨32人、民眾黨8人"
+    url: "https://www.cna.com.tw/news/aipl/202209020326.aspx"
+    published_at: "2022-09-02"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["注意初擬33與最終登記32不同口徑"]
+  - id: S005
+    source_type: secondary
+    publisher: "中央社"
+    title: "2022 台北市議員當選國民黨30、民進黨21、民眾黨4"
+    url: "https://www.cna.com.tw/news/aipl/202211260304.aspx"
+    published_at: "2022-11-26"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["2025戴錫欽所說上屆31席應與正式2022當選30席區分"]
+  - id: S006
+    source_type: secondary
+    publisher: "中央社"
+    title: "2025 11月6日戴錫欽提出議會31席最低目標"
+    url: "https://www.cna.com.tw/news/aloc/202511060162.aspx"
+    published_at: "2025-11-06"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["公開主張是直接可核對行為；同一報導把31說成上屆成績"]
+  - id: S007
+    source_type: secondary
+    publisher: "知新聞"
+    title: "2025 11月6日戴錫欽談單獨過半與蔣萬安可為白營站台"
+    url: "https://www.knews.com.tw/news/F1830EB0D479A6DF96B23EB30C707D77"
+    published_at: "2025-11-06"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["存在本黨KPI又承認合作，不能簡化成全面拒絕合作"]
+  - id: S008
+    source_type: secondary
+    publisher: "中央社"
+    title: "2025 11月30日鄭麗文支持國民黨台北市議會單獨過半"
+    url: "https://www.cna.com.tw/news/aipl/202511300162.aspx"
+    published_at: "2025-11-30"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["鄭公開背書不等於親自決定各區提名"]
+  - id: S009
+    source_type: secondary
+    publisher: "中央社"
+    title: "2026 8月18日台北國民黨議員首採配票制"
+    url: "https://www.cna.com.tw/news/aloc/202608180197.aspx"
+    published_at: "2026-08-18"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["國民黨有嘗試配票；不是完全不懂席次轉換"]
+  - id: S010
+    source_type: secondary
+    publisher: "中央社"
+    title: "2026 11月28日台北市議員國民黨28、民進黨23、民眾黨6"
+    url: "https://www.cna.com.tw/news/aipl/202611280235.aspx"
+    published_at: "2026-11-28"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["國民黨提名33、民眾黨提名6全上，初步開票非正式公告"]
+  - id: S011
+    source_type: secondary
+    publisher: "太報"
+    title: "2026 11月28日戴錫欽承認洋流及藍白合作排擠影響議員"
+    url: "https://www.taisounds.com/news/content/134/312440"
+    published_at: "2026-11-28"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["證明戴於選後公開提出此歸因，不證明其因果分解正確"]
+  - id: S012
+    source_type: secondary
+    publisher: "聯合報"
+    title: "2026 11月3日戴錫欽談藍白議員席次排擠風險"
+    url: "https://udn.com/vote2026/story/124652/9854634"
+    published_at: "2026-11-03"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["戴選前已知白營上可能排擠藍營席次，仍希望合作擴大中間選票"]
+  - id: S013
+    source_type: secondary
+    publisher: "自由時報"
+    title: "2026 11月8日鄭麗文在台中北屯勸藍營不要分票"
+    url: "https://tag.observe.tw/article/96080652/?hours=168"
+    published_at: "2026-11-08"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["來源為新聞轉存，公開發言需再找到完整現場影音；國民黨自家新聞稿只稱集中選票"]
+  - id: S014
+    source_type: primary
+    publisher: "中國國民黨"
+    title: "2026 11月8日黨新聞稿稱北屯集中本黨候選人票"
+    url: "https://www.kmt.org.tw/2026/11/blog-post_280.html"
+    published_at: "2026-11-08"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["政黨自己描述的立場，不作獨立已證選票效應"]
+  - id: S015
+    source_type: secondary
+    publisher: "聯合報"
+    title: "2026 10月13日黃珊珊說34萬票各有主人、中間選民不是政黨資產"
+    url: "https://udn.com/vote2026/story/124652/9811842"
+    published_at: "2026-10-13"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["選前公開指出第三勢力與民眾黨黨籍支持者不能等同"]
+  - id: S016
+    source_type: secondary
+    publisher: "中央社"
+    title: "2026 11月28日洋流橘色飄帶與選後去向"
+    url: "https://www.cna.com.tw/news/aipl/202611280212.aspx"
+    published_at: "2026-11-28"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["象徵與持續社群為群體認同線索；不直接證明所有成員有高度排他認同"]
+  - id: S017
+    source_type: secondary
+    publisher: "天下雜誌"
+    title: "2026 11月28日洋流支持者不等於民進黨認同者"
+    url: "https://www.cw.com.tw/article/5143940"
+    published_at: "2026-11-28"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["學者訪談指出政黨忠誠與候選人形象區別，來源意見須標示"]
+  - id: S018
+    source_type: secondary
+    publisher: "天下雜誌"
+    title: "2026年10月洋流198天品牌戰與中間選民參與觀察"
+    url: "https://www.cw.com.tw/article/5143220"
+    published_at: "2026-10-26"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["社群符號與政治品牌是可觀察現象；樣本構成是專家觀察而非機率抽樣"]
+  - id: S019
+    source_type: secondary
+    publisher: "TPOC經媒體報導"
+    title: "2026年10月洋流社群分析與非民進黨認同支持者估計"
+    url: "https://tw.news.yahoo.com/%E6%B4%8B%E6%B5%81-%E7%A0%B4%E5%9C%88%E4%BA%86-tpoc%E6%8F%AD%E5%AF%A6%E9%9A%9B%E6%95%B8%E6%93%9A%E7%B4%843%E6%88%90-%E6%94%AF%E6%8C%81%E8%80%85%E5%87%BA%E5%BE%81%E6%98%AF%E4%B8%BB%E5%8A%9B-084349134.html"
+    published_at: "2026-10-20"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["據媒體轉述多筆調查估計沈支持者非民進黨認同者32至42%，樣本方法與權重仍需核對，不等於洋流全體成員比率"]
+  - id: S020
+    source_type: secondary
+    publisher: "Political Psychology"
+    title: "Threats Emotions and Affective Polarization: Sweden Germany survey experiments"
+    url: "https://repository.essex.ac.uk/35452/1/Political%20Psychology%20-%202023%20-%20Renstr%20m%20-%20Threats%20Emotions%20and%20Affective%20Polarization.pdf"
+    published_at: "2023"
+    observed_at: "2026-11-29T01:38:21+08:00"
+    retrieval_status: reachable
+    notes: ["跨國實驗支持政治群體威脅與極化的機制，但不能定量推估2026台灣選舉的得票效果"]
+facts:
+  - id: F001
+    statement: "2025年31名國民黨立委與高虹安共32件罷免投票皆未通過"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S001]
+    evidence_summary: "各案為不同區域罷免票；不是國民黨全國支持度抽樣"
+  - id: F002
+    statement: "2025年國民黨內人士公開承認民眾黨共同反罷免動員的貢獻"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S002]
+    evidence_summary: "黨內公開說法即為被觀察之行為，不代表貢獻比例獲獨立量化"
+  - id: F003
+    statement: "2022年國民黨台北議員提名初步規劃33人，正式登記32人"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S003, S004]
+    evidence_summary: "2022年規劃已是33人，不能把2026規劃33人歸因於2025才出現的新擴編"
+  - id: F004
+    statement: "2022年台北議員國民黨30席、民進黨21席、民眾黨4席"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S005]
+    evidence_summary: "2022正式當選席次；戴2025發言所稱31席與此不同"
+  - id: F005
+    statement: "2025年11月6日戴錫欽以國民黨31席單獨過半為最低目標，11月30日鄭麗文公開支持"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S006, S007, S008]
+    evidence_summary: "戴主張、鄭背書；不能推定鄭決定各選區提名數"
+  - id: F006
+    statement: "2026年8月國民黨台北市議員提名33人並採取新的配票制"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S009, S010]
+    evidence_summary: "策略存在，效果仍需分選區候選人得票驗證"
+  - id: F007
+    statement: "2026年11月28日台北市議員國民黨28席、民進黨23席、民眾黨6席；國民黨單獨過半KPI未達成"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S010]
+    evidence_summary: "2026選舉當晚開票數；後續以正式公告修訂"
+  - id: F008
+    statement: "2026年11月28日戴錫欽公開把國民黨議員席次落差部分歸因於洋流與藍白排擠"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S011]
+    evidence_summary: "只能證明當事人事後歸因，不能代替獨立因果分析"
+  - id: F009
+    statement: "戴錫欽2026年11月3日已公開提出民眾黨議員席次可能排擠國民黨及須擴大支持的問題"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S012]
+    evidence_summary: "顯示選前了解競合，不宜臆稱未看見此問題"
+  - id: F010
+    statement: "2026年11月8日鄭麗文要求台中北屯藍營集中支持本黨四名議員候選人"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S013, S014]
+    evidence_summary: "地點為台中，不能直接當作台北市所有選區均採同一策略"
+  - id: F011
+    statement: "2026年10月13日黃珊珊公開指出34萬選票不屬任何政治人物或政黨"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S015]
+    evidence_summary: "記錄選前發言內容，不證明其所有選民分類都正確"
+  - id: F012
+    statement: "洋流在2026選戰有橘色飄帶、198天品牌活動與支持者集結等可觀察群體符號"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S016, S018]
+    evidence_summary: "支持群體認同形成的可見線索，不等於測得認同強度"
+  - id: F013
+    statement: "選後學者評論及選前媒體調查均指向洋流與民進黨傳統支持者並非完全重合"
+    status: partial
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S016, S017, S019]
+    evidence_summary: "不同來源為專家觀察或非民進黨認同者估計，尚不能量化洋流中的中間選民比率"
+  - id: F014
+    statement: "跨國政治心理學實驗顯示群際威脅感與情感極化存在可觀察聯繫"
+    status: verified
+    observed_at: "2026-11-29T01:38:21+08:00"
+    source_ids: [S020]
+    evidence_summary: "不直接證明2026台灣洋流支持者遭攻擊後會改投哪個政黨"
+claims:
+  - id: C001
+    statement: "2025罷免32:0就是國民黨本黨獨立支持率的證明"
+    status: contradicted
+    supports: []
+    contradicts: [F001, F002]
+    reasoning_notes: "不同選制、罷免各區差異及跨黨反罷動員使此量化推論不成立。不能由32:0換算國民黨獨立選票"
+  - id: C002
+    statement: "2025罷免32:0直接導致2026國民黨首次擴編台北議員提名至33人"
+    status: contradicted
+    supports: []
+    contradicts: [F003]
+    reasoning_notes: "2022已計劃提名33，直接因果敘事被先前時間證據否定"
+  - id: C003
+    statement: "國民黨在2025末明知藍白議員席次競合，仍主張本黨單獨過半並於2026落空"
+    status: supported
+    supports: [F005, F006, F007, F009]
+    contradicts: []
+    reasoning_notes: "這是公開目標與結果的可驗證落差；不等於證明沒有做配票計算"
+  - id: C004
+    statement: "2026國民黨33提28中必然證明各選區過度提名"
+    status: unresolved
+    supports: []
+    contradicts: []
+    reasoning_notes: "必須逐區比較各黨候選人票數、選區應選席次、候選人資格與落選末席差；不能只看全市總數"
+  - id: C005
+    statement: "民眾黨六區一人全部當選主要是集中提名帶來的因果效果"
+    status: unresolved
+    supports: []
+    contradicts: []
+    reasoning_notes: "比較2022八人四中與2026六人六中可提出機制，但需逐區票數、候選人連任、選區配置及交叉政黨票流"
+  - id: C006
+    statement: "國民黨藍白聯盟席次KPI與本黨單獨過半KPI存在利益張力"
+    status: supported
+    supports: [F005, F007, F008, F009]
+    contradicts: []
+    reasoning_notes: "不是數學上永遠不能並存，而是地方席次有限且盟友提名及中間選票競爭有代價"
+  - id: C007
+    statement: "2026洋流已形成獨立於民進黨傳統認同的支持者群體"
+    status: unresolved
+    supports: []
+    contradicts: []
+    reasoning_notes: "共同符號及專家觀察支持形成中，但群體認同需縱貫訪談或量表，不能把非民進黨支持者直接等同中間選民"
+  - id: C008
+    statement: "貶低洋流支持者會使民眾黨流失多少選票"
+    status: unresolved
+    supports: []
+    contradicts: []
+    reasoning_notes: "跨國研究支持群體威脅可能強化敵意機制；實際台灣選票轉向需要追蹤個體或實驗，不可任意量化"
+  - id: C009
+    statement: "2025罷免勝利使國民黨忽略白營貢獻"
+    status: unresolved
+    supports: []
+    contradicts: []
+    reasoning_notes: "2025國民黨人士反已承認白營助力，若主張忽略要查具體決策中如何計算白營的票源與席次讓步"
+searches:
+  - id: Q001
+    observed_at: "2026-11-29T01:38:21+08:00"
+    platform: "GitHub politics-db and Fact"
+    query: "2025大罷免32:0 台北市議員 提名 2026 洋流"
+    scope: "已核對舊藍白票源research與2026選後Fact文章，未發現本案完整逐區候選人得票及32:0事後歸因鏈的專屬既有session"
+    result: partial
+    notes: "已重用既有研究，但國民黨各選區2022/2026提名得票及末席差距仍待以中選會逐區CSV建立可重現比較"
+  - id: Q002
+    observed_at: "2026-11-29T01:38:21+08:00"
+    platform: "public web"
+    query: "2022國民黨台北議員初擬33、登記32；2026國民黨33、當選28及配票制"
+    result: found
+    notes: "從選前原始公開發言、歷年正式登記人數與開票結果確立兩套KPI的張力與既有提名規模的反證"
+  - id: Q003
+    observed_at: "2026-11-29T01:38:21+08:00"
+    platform: "public web and political psychology literature"
+    query: "洋流支持者非民進黨認同者 橘色飄帶 社會認同 intergroup threat polarisation"
+    result: partial
+    notes: "可觀察支持者符號與跨黨認同線索；尚未取得群體認同量表、縱貫轉票或受訪者原始交叉表"
+notes:
+  - "主要方向已修正：2022便曾規劃提名33席，不能以2025 32:0當成提名33人的起點或充分原因。"
+  - "2025國民黨受訪人士已承認白營反罷助力；更可證明的是單獨過半KPI與合作聯盟KPI的利益張力。"
+  - "正式2022國民黨台北議員當選30席，戴2025所稱『上次31席』不能當作官方2022選舉數據。"
+  - "洋流存在支持者社群符號及非綠認同者的證據方向，但支持沈伯洋者、實際參與洋流者、中間選民及民眾黨認同者是四個不同母體。"
+  - "下一步先取得2022/2026台北各選區的各黨提名人數、票數與末席差，建構同一標準的提名效率比較，再決定是否發表Fact的新文章。"
