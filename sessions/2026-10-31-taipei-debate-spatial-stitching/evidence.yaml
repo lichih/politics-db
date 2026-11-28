@@ -105,8 +105,7 @@ searches:
     query: "site:udd.gov.taipei 市民大道 南北軸向 人本環境 縫合"
     scope: "北市政府都市發展局"
     result: found
-    notes:
-      - "找到官方109年度規劃，確認存在政策概念；不等於沈伯洋所舉地理例子正確。"
+    notes: "找到官方109年度規劃，確認存在政策概念；不等於沈伯洋所舉地理例子正確。"
 
 promotion:
   cases: []
