@@ -74,7 +74,7 @@ facts:
 claims:
   - id: C001
     statement: "SOGO忠孝館、復興館與微風廣場位於市民大道同側，以這些百貨隔著市民大道說明南北縫合是地理失準。"
-    status: supported
+    status: unresolved
     supports: [F001, F002]
     contradicts: []
     related_facts: [F003]
