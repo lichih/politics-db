@@ -17,7 +17,8 @@ sources:
     published_at: "2026-10-31"
     observed_at: "2026-10-31T15:37:11+08:00"
     retrieval_status: reachable
-    notes: "由連線瀏覽器讀到貼文文字；屬轉述辯論內容，不等於正式完整逐字稿。"
+    notes:
+      - "由連線瀏覽器讀到貼文文字；屬轉述辯論內容，不等於正式完整逐字稿。"
   - id: S002
     source_type: primary
     publisher: "陳智菡 Facebook"
@@ -26,7 +27,8 @@ sources:
     published_at: "2026-10-31"
     observed_at: "2026-10-31T15:37:11+08:00"
     retrieval_status: reachable
-    notes: "由連線瀏覽器讀到貼文及作者補充留言；可直接確認陳智菡提出的反證內容，不能僅因作者提出即證明地理命題。"
+    notes:
+      - "由連線瀏覽器讀到貼文及作者補充留言；可直接確認陳智菡提出的反證內容，不能僅因作者提出即證明地理命題。"
   - id: S003
     source_type: primary
     publisher: "臺北市政府都市發展局"
@@ -34,7 +36,8 @@ sources:
     url: "https://udd.gov.taipei/QA/major-task/djdawka-17354"
     observed_at: "2026-10-31T15:37:11+08:00"
     retrieval_status: reachable
-    notes: "109年度先期規劃明載以市民大道東西沿線為主軸、探討南北軸向人本環境縫合，並說明高架道路及土地使用帶來不連續與疏離感。"
+    notes:
+      - "109年度先期規劃明載以市民大道東西沿線為主軸、探討南北軸向人本環境縫合，並說明高架道路及土地使用帶來不連續與疏離感。"
   - id: S004
     source_type: secondary
     publisher: "TVBS新聞網"
@@ -43,7 +46,8 @@ sources:
     published_at: "2026-10-31T14:26:00+08:00"
     observed_at: "2026-10-31T15:37:11+08:00"
     retrieval_status: reachable
-    notes: "報導引述沈伯洋以SOGO跨越市民大道到微風廣場為例，並記錄陳智菡反駁；此篇未代替辯論完整影像。"
+    notes:
+      - "報導引述沈伯洋以SOGO跨越市民大道到微風廣場為例，並記錄陳智菡反駁；此篇未代替辯論完整影像。"
 
 facts:
   - id: F001
@@ -101,7 +105,8 @@ searches:
     query: "site:udd.gov.taipei 市民大道 南北軸向 人本環境 縫合"
     scope: "北市政府都市發展局"
     result: found
-    notes: "找到官方109年度規劃，確認存在政策概念；不等於沈伯洋所舉地理例子正確。"
+    notes:
+      - "找到官方109年度規劃，確認存在政策概念；不等於沈伯洋所舉地理例子正確。"
 
 promotion:
   cases: []
