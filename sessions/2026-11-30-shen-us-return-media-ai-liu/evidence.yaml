@@ -1,0 +1,372 @@
+session:
+  id: "2026-11-30-shen-us-return-media-ai-liu"
+  project: Politics
+  title: "沈伯洋留美返台敘事：媒體標題、AI 摘要、劉靜怡質疑與沈本人說法交叉存參"
+  started_at: "2026-11-30T21:37:44+08:00"
+  updated_at: "2026-11-30T21:37:44+08:00"
+  status: active
+
+topics:
+  - "沈伯洋"
+  - "劉靜怡"
+  - "媒體識讀"
+  - "AI摘要錯誤"
+  - "公費留學返國服務"
+  - "留美教職"
+  - "2026台北市長選舉"
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "劉靜怡／Facebook"
+    title: "2026-11-30首篇：質疑20年前留美棄高薪、兵役、公費生返國義務"
+    url: "https://www.facebook.com/liu.jean.94/posts/pfbid02b2DKsCCr46RawU7vqdn8Mcum6A3nxi1S5UuSJZeYQhPpAKqrrAuoz9TqZ2c3s8wNl"
+    published_at: "2026-11-30T03:34:00Z"
+    observed_at: "2026-11-30T13:31:58.454Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供 social capture YAML 及原文、附圖、留言；時間均以使用者提供的擷取資料為準。"
+      - "本人稱2007賓大LLM、推測2006赴美、曾擔任台大碩論口試委員；對未服役赴美表示不明白；明說公費返國義務『除非符合例外規定』。"
+      - "本來源足以證明她公開提出這些說法，不等於履歷細節或個人兵役疑慮均已證實。"
+  - id: S002
+    source_type: primary
+    publisher: "劉靜怡／Facebook"
+    title: "2026-11-30第二篇：AI說的；媒體識讀焦點為20年前、放棄、美國高薪"
+    url: "https://www.facebook.com/liu.jean.94/posts/pfbid07aaxLjbbReEgGJ22sxwtJpRKsoGQkyUo1xt2ku2biCE7wKo6BSjUm4cvK1VBMBcbl"
+    published_at: "2026-11-30T12:27:00Z"
+    observed_at: "2026-11-30T13:32:33.959Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者 social capture；亦讀取開啟中的 Facebook browser tab。"
+      - "劉靜怡稱自己沒有把例外規定說死，並以『AI說的』貼出兩張摘要圖；未提供模型、prompt、對話鏈結。"
+  - id: S003
+    source_type: commentary
+    publisher: "AI摘要截圖（劉靜怡第二篇所附）"
+    title: "AI圖一：2009年原始規定、2010年後延緩返國制度"
+    url: "https://www.facebook.com/photo/?fbid=10166366988415799&set=pcb.10166366988495799"
+    published_at: "2026-11-30"
+    observed_at: "2026-11-30T13:32:33.959Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供影像：935520431_1143100668430220_7771799099749267416_n.webp；960x541；SHA256=dbe82a32b1c0646f6b5dda04d7b70f1aebca5ebe15292cd66953e868a76daad1。"
+      - "圖像提到2009嚴格返國、90日、2010年新增延緩、15年內返國，並提醒延緩不免除返國義務。"
+      - "這是被轉貼的AI輸出截圖，非原始法規；模型與上下文未知。"
+  - id: S004
+    source_type: commentary
+    publisher: "AI摘要截圖（劉靜怡第二篇所附）"
+    title: "AI圖二：2009公費錄取與賓大學歷、公費生規範"
+    url: "https://www.facebook.com/photo/?fbid=10166367085495799&set=pcb.10166366988495799"
+    published_at: "2026-11-30"
+    observed_at: "2026-11-30T13:32:33.959Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供影像：936184321_29195448370147135_7803407640510726357_n.webp；953x463；SHA256=69b37020f60b9a8400647aa0be260364d1d576adf80ef991fb1ec195b4554bdd。"
+      - "圖中文字用『2009年考取公費留學』後『隨後赴美賓州大學取得學位』的連續寫法，與賓大LLM為2007年的時間順序不符；不能拿它當獨立學歷證據。"
+      - "模型、prompt、修訂歷程未知；截圖只能證明劉發佈了該段AI文字。"
+  - id: S005
+    source_type: secondary
+    publisher: "東森新聞／關鍵時刻（由劉靜怡貼文截圖可見）"
+    title: "網傳社群新聞影像：95%勸留美國、沈伯洋曝20年前棄高薪返台"
+    url: "https://www.facebook.com/liu.jean.94/posts/pfbid02b2DKsCCr46RawU7vqdn8Mcum6A3nxi1S5UuSJZeYQhPpAKqrrAuoz9TqZ2c3s8wNl"
+    observed_at: "2026-11-30T13:31:58.454Z"
+    retrieval_status: reachable
+    notes:
+      - "來源為劉文附圖（使用者第一張拼接畫面）：可見『關鍵時刻』Facebook貼文標題、東森新聞影音疊字及news.ebc.net.tw標記。"
+      - "未找到可獨立核對的東森原始貼文permalink及完整影片，故『20年前』現階段只確認出現在所轉貼標題，尚不能確認主持人、沈本人或編輯誰說了這個年份。"
+      - "第一張拼接圖片未作為此repo二進位物件上傳；保留原貼文入口與文字辨識描述。"
+  - id: S006
+    source_type: secondary
+    publisher: "Newtalk新聞／林朝億"
+    title: "沈伯洋20年前放棄美高薪？ 劉靜怡洗臉：有考上美律師嗎？他還有公費生義務"
+    url: "https://newtalk.tw/news/view/2026-11-30/1074595"
+    published_at: "2026-11-30T13:05:00+08:00"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "文章第14段把『離現在剛好20年』置於『沈伯洋曾稱』脈絡，但未附沈本人說此年份的原始來源。"
+      - "報導另推算若未返國可能賠約14萬美元；未見其實際契約、領款總額、核准可能性或適用法規計算完整依據。"
+      - "標題的『洗臉』是媒體評價；『美國律師資格』與美國大學犯罪學教職不是同一命題。"
+  - id: S007
+    source_type: secondary
+    publisher: "民視新聞"
+    title: "沈伯洋10年前貼文被翻：9成友勸留美、返台理由"
+    url: "https://www.ftvnews.com.tw/news/detail/2026922w0140"
+    published_at: "2026-09-22T08:48:00+08:00"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "引用2016-11-23沈伯洋臉書貼文較長片段，文中是10年前而非20年前。"
+      - "原文包含『95%的人勸我留在美國』及赴美工作與返台間取捨，但百分比是當事人描述的人際意見，非統計抽樣。"
+      - "文章嵌入的原始Facebook網址可由iframe href追蹤，惟網頁直接讀取受限。"
+  - id: S008
+    source_type: secondary
+    publisher: "鏡報／許苡晴"
+    title: "95%的人勸留美國！沈伯洋10年前舊文被挖，親曝棄高薪原因"
+    url: "https://www.mirrordaily.news/story/87165"
+    published_at: "2026-09-22T10:40:00+08:00"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "媒體明寫『10年前』並將美國機會詮釋為『穩定高薪』；後者需與聘書/薪資單分開查核。"
+  - id: S009
+    source_type: primary
+    publisher: "沈伯洋／Facebook（2016年原始貼文連結）"
+    title: "2016-11-23留美與返台的兩難（由民視嵌入連結定位）"
+    url: "https://www.facebook.com/pumashen/posts/pfbid0XTYrUF5VQehELPJxfz14ey65dVMM7BBBRVg5uuv3uHJuciMmssCRcDw5heHMUERyl"
+    published_at: "2016-11-23"
+    observed_at: "2026-11-30"
+    retrieval_status: blocked
+    notes:
+      - "確切URL取自民視S007文章之Facebook iframe，惟本次直接開啟Facebook被限制。"
+      - "目前只從S007的轉載取得文字，未獨立核對原貼文有無編修；內容不能標為已直接閱覽的第一手原文。"
+  - id: S010
+    source_type: primary
+    publisher: "沈伯洋2026競選網站"
+    title: "認識沈伯洋：2017學成返台、放棄美國教職機會"
+    url: "https://whoispuma.com/?persona=persona-otaku"
+    published_at: "2026"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "競選主體公開敘述博士畢業2017、曾獲美國教職機會；是當事人陣營原始主張，非獨立聘任文件。"
+  - id: S011
+    source_type: primary
+    publisher: "沈伯洋受訪／民視《新聞觀測站》（第三方逐字稿）"
+    title: "2026-06-13沈伯洋專訪：兩個tenure-track職缺與返台決定"
+    url: "https://podscan.fm/podcasts/xin-wen-guan-ce-zhan/episodes/xin-wen-guan-ce-zhan-shou-dou-zheng-ba-bei-zhan-tai-bei-shi-zhang-pan-gai-ge-re-xue-dong-man-zhaix-liu-mei-xue-bax-ai-xin-lao-ba-shen-bo-yang-zhuan-fangwan-zheng-banliu-fang-ci-zhu-chi20260613"
+    published_at: "2026-06-13"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "訪談是當事人直接說法，但文字來自第三方自動轉錄，可能有辨識誤差；建議再核廣播原音。"
+      - "約00:02-00:04受訪者說明兩個職位為tenure-track而非已取得終身聘任，並敘述放棄美國工作返台。"
+  - id: S012
+    source_type: secondary
+    publisher: "放言／李云瑄"
+    title: "沈伯洋為何放下美國兩個教職機會：《新聞觀測站》還原"
+    url: "https://www.fountmedia.io/article/446378"
+    published_at: "2026-11-19"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "清楚區分兩個tenure-track教職機會與正式終身教職，不宜稱已得到終身教職。"
+  - id: S013
+    source_type: primary
+    publisher: "教育部駐舊金山辦事處教育組"
+    title: "公費生：99年8月11日公告延緩返國服務，適用返國義務未滿者"
+    url: "https://depart.moe.edu.tw/sf/cp.aspx?n=6984703171C34694&s=E8F1E8874A083F47"
+    published_at: "含2010-08-11原公告及2015-2016後續函示；網頁整合時間未核"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "網頁明載99年8月11日臺文三字第0990137487號公告；符合機構、事前報部核准得延緩，適用所有返國義務尚未期滿的公費生（含已返國但服務未滿者）。"
+      - "法規制度內容可核對官方原文；但不能由一般規範推定沈伯洋個人曾申請、申請結果或聘任機構符合標準。"
+      - "網頁混載2015-2016函示，不能不加時間標註把所有後來的程序細節倒推到2009。"
+  - id: S014
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "鏡文學專訪沈伯洋：2007雙碩士、2009公費、2017博士返台"
+    url: "https://www.mirrormedia.mg/story/amp/20260907cul006"
+    published_at: "2026-09-09"
+    observed_at: "2026-11-30"
+    retrieval_status: reachable
+    notes:
+      - "人物專訪整理學歷大事記：2007取得台大與賓大碩士；2009考取教育部公費；2017博士返台；需獨立大學登錄資料作更強佐證。"
+  - id: S015
+    source_type: primary
+    publisher: "劉靜怡／Facebook留言"
+    title: "兵役追問：劉回覆不知答案、要問本人；另一留言稱可申請"
+    url: "https://www.facebook.com/liu.jean.94/posts/pfbid02b2DKsCCr46RawU7vqdn8Mcum6A3nxi1S5UuSJZeYQhPpAKqrrAuoz9TqZ2c3s8wNl?comment_id=1902011064549095"
+    published_at: "2026-11-30"
+    observed_at: "2026-11-30T13:31:58.454Z"
+    retrieval_status: reachable
+    notes:
+      - "黃婉婷問未服兵役何以出國；劉先回『我不知道答案呀』，又稱要問本人當時如何申請；姜智揚表示可依入學許可、學位與年齡申請。"
+      - "姜的留言是第三人一般說法，不是沈個人出境紀錄；並無證據據此認定違法。"
+
+facts:
+  - id: F001
+    statement: "劉靜怡於2026-11-30首篇臉書貼文質疑媒體『20年前棄高薪返台』的時序，並提及兵役與公費返國義務，但明言存在例外規定。"
+    status: verified
+    observed_at: "2026-11-30T13:31:58.454Z"
+    source_ids: [S001]
+    evidence_summary: "使用者提供貼文完整擷取；文中『2006赴美』明確標為推測。"
+    verification_notes:
+      - "只證明劉提出疑問；不是她已證明沈違法。"
+    tags: ["actor-liu", "statement"]
+  - id: F002
+    statement: "劉靜怡第二篇貼文將媒體識讀焦點定義為『20年前』『放棄』『美國高薪』，並公開兩張AI摘要圖片。"
+    status: verified
+    observed_at: "2026-11-30T13:32:33.959Z"
+    source_ids: [S002, S003, S004]
+    evidence_summary: "貼文稱『AI說的』，重申自己沒說死公費生例外。"
+    tags: ["actor-liu", "ai-output"]
+  - id: F003
+    statement: "劉貼文所附東森／關鍵時刻畫面出現『20年前』字樣；本次尚未核得原始影音和製作者。"
+    status: partial
+    observed_at: "2026-11-30T13:31:58.454Z"
+    source_ids: [S005, S001]
+    evidence_summary: "截圖可見標題『沈伯洋曝20年前「棄高薪返台」原因』；無法從截圖判定沈本人是否講出年份。"
+    verification_notes: ["原始EBC社群post、影片逐字稿待補。"]
+    tags: ["media", "time-attribution"]
+  - id: F004
+    statement: "鏡報和民視2026-09-22報導沈伯洋2016舊文時，使用『10年前』時序而非20年前。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S007, S008]
+    evidence_summary: "二篇報導標題皆明寫10年前；媒體之間須個別比較，不可一概而論。"
+    tags: ["media", "time"]
+  - id: F005
+    statement: "民視轉載指2016-11-23沈伯洋貼文談及『95%』勸留美、台灣尚未有offer、為歸屬感選擇台灣；原臉書permalink已定位但目前受阻未直讀。"
+    status: partial
+    observed_at: "2026-11-30"
+    source_ids: [S007, S009]
+    evidence_summary: "2016年貼文的存在和文字有2026媒體轉載支持；原貼文未經此輪直接核對，不視95%為可統計驗證比例。"
+    tags: ["actor-shen", "2016", "source-gap"]
+  - id: F006
+    statement: "沈伯洋2026年訪談自述曾有兩個美國tenure-track教職機會，後選擇返台；其自述並非已取得終身聘任。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S011, S012, S010]
+    evidence_summary: "節目逐字稿及放言轉述；可證明本人有公開如此說，尚非聘書及金額獨立驗證。"
+    verification_notes: ["第三方轉錄可能將tenure track辨識錯；職缺細節須以原音及聘任資料覆核。"]
+    tags: ["actor-shen", "tenure-track"]
+  - id: F007
+    statement: "公開人物大事記將賓大LLM列為2007年、教育部公費留考列為2009年、博士及返台列為2017年。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S014, S010]
+    evidence_summary: "兩份公開資料時序一致，惟資料來源為人物採訪及競選網站。"
+    tags: ["timeline", "education"]
+  - id: F008
+    statement: "劉貼出的第二張AI摘要將2009公費錄取和『隨後赴賓大取得學位』連接，混亂2007與2009的時序。"
+    status: verified
+    observed_at: "2026-11-30T13:32:33.959Z"
+    source_ids: [S004, S014]
+    evidence_summary: "賓大LLM的年份先於公費錄取年；AI截圖文字不能充當獨立學歷證明。"
+    tags: ["ai-output", "chronology-error"]
+  - id: F009
+    statement: "教育部99年8月11日公告符合特定國外機構任職、事前核准者得延緩返國服務，並適用於尚未完成返國義務的舊公費生。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S013]
+    evidence_summary: "官方公告編號與原則可由教育部駐外網頁直接核對；延緩義務並非免除義務。"
+    verification_notes: ["應進一步取得99年原公告的完整原始檔以區分2010與2015-2016程序細節。"]
+    tags: ["rule", "2010", "retroactive-scope"]
+  - id: F010
+    statement: "Newtalk於2026-11-30新聞把『20年』連結為沈曾稱並估計未返國可能賠約14萬美元，但本文未展示本人原始說詞及個人公費資料。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S006]
+    evidence_summary: "這是媒體文章內容及其證據缺口的記錄，不是肯定沈真的說過20年或確定應賠14萬美元。"
+    tags: ["media", "attribution", "speculative-math"]
+  - id: F011
+    statement: "劉靜怡在兵役留言中表示自己不知道沈當年如何申請，沒有在留言提供個案出境或違法證據。"
+    status: verified
+    observed_at: "2026-11-30T13:31:58.454Z"
+    source_ids: [S015]
+    evidence_summary: "依使用者保存的留言擷取；區分不解與具體違法指控。"
+    tags: ["actor-liu", "military-service"]
+  - id: F012
+    statement: "AI圖一提及2009嚴格返國、2010延緩制度；但其未交代2010公告同樣涵蓋返國義務未滿的舊公費生。"
+    status: verified
+    observed_at: "2026-11-30"
+    source_ids: [S003, S013]
+    evidence_summary: "對比AI截圖與教育部網頁：AI省略影響2009受獎者適用範圍的條件。"
+    tags: ["ai-output", "omission"]
+
+claims:
+  - id: C001
+    statement: "沈伯洋是在2006年前後（20年前）放棄美國教授高薪返台。"
+    status: contradicted
+    supports: [F003, F010]
+    contradicts: [F004, F005, F006, F007]
+    related_facts: [F001]
+    reasoning_notes: "貼文標題的20年前和2016-2017博士求職返台敘事不符；不能把媒體標題誤歸成沈本人原話。"
+  - id: C002
+    statement: "曾有美國教職機會並選擇返台。"
+    status: supported
+    supports: [F005, F006, F007]
+    related_facts: [F004]
+    reasoning_notes: "支持的層次是當事人從2016舊文到2026訪談的長期公開自述；職缺存在和薪資金額仍缺獨立聘書/校方紀錄。"
+  - id: C003
+    statement: "沈伯洋當年已經取得正式終身教職或可以確定的『美國高薪』數字。"
+    status: unresolved
+    related_facts: [F006, F007]
+    reasoning_notes: "本人說是tenure-track；尚未看見可核對的兩間學校聘書、薪資及合約，不能把機會等同終身聘任。"
+  - id: C004
+    statement: "2009公費錄取者只能立刻返國，2010延緩規定對其完全不適用。"
+    status: contradicted
+    supports: [F012]
+    contradicts: [F009]
+    reasoning_notes: "99年公告明確涵蓋所有返國義務未滿公費生；但該制度仍要求條件及申請核准。"
+  - id: C005
+    statement: "沈伯洋個人已有公費返國義務違約，或不回來就必然須賠14萬美元。"
+    status: unsupported
+    related_facts: [F009, F010, F011]
+    reasoning_notes: "無個人公費契約、受領明細、報到/申請或任職核准資料；Newtalk為假設試算，不可推成違約事實。"
+  - id: C006
+    statement: "沈伯洋2006年前後未服兵役就出國，因此有兵役違法。"
+    status: unsupported
+    related_facts: [F001, F011, F007]
+    reasoning_notes: "劉本人明說不知道申請原因；未取得本人早期出境核准、役籍及當時適用出境規則，不能以疑問推定違法。"
+  - id: C007
+    statement: "AI摘要可以獨立證明沈學歷、2010制度、是否有留美選擇。"
+    status: contradicted
+    contradicts: [F008, F012]
+    related_facts: [F002]
+    reasoning_notes: "AI截圖有時序連接錯誤、制度適用對象省略；應以學位、原公告與當事人第一手資料覆核。"
+  - id: C008
+    statement: "『95%的人勸留美』是經科學抽樣且外部獨立認證的真實比例。"
+    status: unsupported
+    related_facts: [F005, F006]
+    reasoning_notes: "其為當事人描述親友意見的自述，不是民調或可獨立驗證百分比。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-11-30"
+    platform: "GitHub politics-db"
+    query: "沈伯洋／公費留學／劉靜怡"
+    scope: "lichih/politics-db預存證據的code search"
+    result: not_found
+    notes: "此輪GitHub搜尋未回傳符合這一事件的檔案；不能推論repo從無相關提及。既有沈伯洋其他案件另有PR。"
+  - id: Q002
+    observed_at: "2026-11-30"
+    platform: "web + Facebook iframe"
+    query: "2016-11-23 沈伯洋 95% 留美 Facebook原文"
+    scope: "民視2026-09-22嵌入原貼文"
+    result: partial
+    notes: "定位原始FB permalink（S009），本輪讀取受限制；先將民視轉述標為次級來源。"
+  - id: Q003
+    observed_at: "2026-11-30"
+    platform: "web search"
+    query: "關鍵時刻 沈伯洋 曝20年前 棄高薪 95% 東森 原始影片"
+    scope: "新聞／YouTube／Facebook開放索引"
+    result: not_found
+    notes: "此輪未找到可核對的東森原始影音直鏈；僅有劉貼文附圖證實媒體標題出現過。"
+  - id: Q004
+    observed_at: "2026-11-30"
+    platform: "web + 教育部"
+    query: "99年8月11日 臺文三字第0990137487號 延緩返國 適用所有"
+    scope: "教育部駐舊金山辦事處網站"
+    result: found
+    notes: "找到S013後續彙整網頁引用原公告日期及適用對象；原始2010公告完整文書本次未獨立下載。"
+  - id: Q005
+    observed_at: "2026-11-30"
+    platform: "user-provided Facebook social capture"
+    query: "劉靜怡首貼、二貼、AI兩圖及留言"
+    scope: "2026-11-30擷取時間的兩份YAML與三張webp圖片"
+    result: found
+    notes: "有貼文原文、發文時間、截圖SHA256、直接留言及作者回覆；複本留在本對話，不表示圖片二進位已入Git/R2。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "此件是『各方說法存參』，不作為直接發文稿；四個層級分開：媒體編輯標題、AI轉貼摘要、劉靜怡本人發言、沈伯洋本人長期自述。"
+  - "依資訊來源建立不對稱證據權重：媒體宣傳20年前目前可指出與2016-2017時序矛盾；不能因此抹消2016自述與2026教職機會的說法。"
+  - "政策2010具事先核准及合格機構要件；不應宣稱沈本人已獲核准，也不能拿沒有個案申請資料主張違法。"
+  - "重要待補：EBC原貼文與完整影片、2016年沈原始Facebook完整文字及編修紀錄、兩間美國大學offer/薪資、2009個人公費契約及後續返國服務資料、2006出境申請與當時法規。"
+  - "兩張AI圖像與劉貼文本次只在repo記錄來源URL及SHA-256，不應誤稱已有永久封存二進位。"
