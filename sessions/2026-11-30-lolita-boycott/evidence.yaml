@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "蘿莉塔選後反諷性向自證與媒體定性、抵制及商業切割：可核對來源與假說",
     "started_at": "2026-11-30T19:19:55+08:00",
-    "updated_at": "2026-11-30T20:12:00+08:00",
+    "updated_at": "2026-11-30T21:45:00+08:00",
     "status": "active"
   },
   "topics": [
@@ -292,6 +292,26 @@
         "第28行和31–130行保留蘿莉塔原始道歉文長段：批評未經證實的傳言、要求被指控者自證的荒謬；與直接斷言作者『要求沈伯洋自證』的媒體標題不同，證明新聞可以採較忠實的詮釋。",
         "TVBS仍刊有網友認為措辭歧視或涉及隱私的批評，也不是替她護航；可作對照樣本。"
       ]
+    },
+    {
+      "id": "S020",
+      "source_type": "primary",
+      "publisher": "Facebook 公開粉專／留言（使用者 Social Capture + 目前開啟的 Facebook tab）",
+      "title": "11/30 利用兩張圖片與『好像是牠的手』『懂的都懂』影射匿名傳言；留言提到蘿莉塔",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mutG1RbHk7YFrvsMH66jBN7NKo7KxN4oNAi2LzdtSTKxAuZD8pb9A3wttzm6qkbCl&id=100064380741300",
+      "published_at": "2026-11-30T13:06:44+08:00",
+      "observed_at": "2026-11-30T21:45:00+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "Social Capture 檔案 facebook-pfbid02mutG1RbHk7YFrvsMH66jBN7NKo7KxN4oNAi2LzdtSTKxAuZD8pb9A3wttzm6qkbCl.yaml，captured_at=2026-11-30T13:44:14.614Z；原始擷取全文 12246 bytes，SHA256=67236b855f9aa4fc1810603795e35799ba1bf4718820b8c56c245b73efcdce26；1 主文加 20 則 direct_reply。",
+        "原帖文字：『欸那個，好像真的是牠的手耶⋯⋯請有看過藍色天空1010的朋友們解答一下…（懂的都懂）🫣』。貼文屬暗示而非經身分鑑定的事證。",
+        "已從使用者目前開啟的 Facebook tab 直接讀到同篇原文及兩張 Facebook 附圖（貼文頁面內文包含確切時間 2026-11-30 13:06）。圖片1 id=1611478944341448、預覽檔名932495804_1611480201007989_5718386679874267447_n.jpg；圖片2 id=1611478917674784、預覽檔名930215490_1611480194341323_5691507283185691694_n.jpg。",
+        "圖片1 URL=https://www.facebook.com/photo/?fbid=1611478944341448&set=pcb.1611480097674666；圖片2 URL=https://www.facebook.com/photo/?fbid=1611478917674784&set=pcb.1611480097674666。",
+        "本輪取得的是 Facebook 頁面內兩圖引用、使用者在對話中貼的兩張圖及 Social Capture 文字；尚未取得兩張附件的原始 bytes、Hash、無壓縮原片與影像來源鏈。單靠相似的手、姿勢、色調或輪廓，不能證明為同一人或確定匿名指控內容。",
+        "留言者 Leon Lin 在2026-11-30 16:45留言『蘿莉塔的文我有看過……但說她造謠？？？所以你此地無銀三百兩嗎』，直接借她遭批評一事推動原傳言的暗示；comment_id=1787410542367211，URL=https://www.facebook.com/permalink.php?story_fbid=pfbid02mutG1RbHk7YFrvsMH66jBN7NKo7KxN4oNAi2LzdtSTKxAuZD8pb9A3wttzm6qkbCl&id=100064380741300&comment_id=1787410542367211。",
+        "其他留言以領養、配偶、姿勢等推測性向或犯罪，沒有呈現可獨立核對證據；對外應避免重複放大私人未證傳言；擷取中『作者說讚』是介面標記，不等同掌握作者與各留言者組織合作的證據。",
+        "此單帖最多證明特定公眾發言及留言利用傳言／引用蘿莉塔爭議，無法代表所有政黨支持者，也不能證明『兩邊陣營都有組織動員』。"
+      ]
     }
   ],
   "facts": [
@@ -555,6 +575,52 @@
         "media_comparator",
         "counterevidence"
       ]
+    },
+    {
+      "id": "F018",
+      "statement": "2026-11-30 13:06 FB 原帖使用兩張附圖，並寫『好像真的是牠的手』『藍色天空1010』『懂的都懂』，引導讀者把未核實的影像暗示連到特定人物。",
+      "status": "verified",
+      "observed_at": "2026-11-30T21:45:00+08:00",
+      "source_ids": [
+        "S020"
+      ],
+      "evidence_summary": "瀏覽器已核對兩個 Facebook photo ID 與貼文文字；可確認意圖引導的論證結構，但圖片自身尚無原始影像來源、身分辨識或真實性證明。",
+      "tags": [
+        "evidence_source",
+        "visual_insinuation"
+      ]
+    },
+    {
+      "id": "F019",
+      "statement": "同篇 FB 貼文的20則直接留言中，部分延伸個人性向、婚姻、家庭與犯罪之未證傳言；其中一則明確提及蘿莉塔，將對她的『造謠』批評反向轉成爆料可能為真的暗示。",
+      "status": "verified",
+      "observed_at": "2026-11-30T21:45:00+08:00",
+      "source_ids": [
+        "S020"
+      ],
+      "evidence_summary": "使用者保存之 Social Capture YAML 擷取共21 items；直接提蘿莉塔的留言 comment_id 1787410542367211。能證明有人如此發言，不證明傳言內容，也不推定粉專與留言者事前串通。",
+      "tags": [
+        "comment_chain",
+        "rumor_appropriation"
+      ]
+    },
+    {
+      "id": "F020",
+      "statement": "這個 FB 樣本與已存的 NOWnews、民視新聞標題形成兩條不同方向的論證錯位：一方拿未經證實素材繼續影射，一方把蘿莉塔用來否定強制自證的假設描述成她提出的要求。",
+      "status": "partial",
+      "observed_at": "2026-11-30T21:45:00+08:00",
+      "source_ids": [
+        "S020",
+        "S014",
+        "S017",
+        "S003",
+        "S005"
+      ],
+      "evidence_summary": "各別公開行為已可對照；仍未能從此確認每名發言者的政黨身分，也沒有媒體標題直接導致特定留言或品牌抵制的因果鏈。",
+      "tags": [
+        "cross_case_comparison",
+        "limits"
+      ]
     }
   ],
   "claims": [
@@ -672,6 +738,37 @@
         "F010"
       ],
       "reasoning_notes": "至少有品牌當時無進行中合約，且合作早先結束；切割聲明仍可有未來合作及聲譽效果，不能當作每家都新取消合約。"
+    },
+    {
+      "id": "C010",
+      "statement": "藉由兩張未建立來源鏈的圖像、手部相似性及『好像是』『懂的都懂』，可以確認特定人涉入匿名爆料。",
+      "status": "unsupported",
+      "related_facts": [
+        "F018",
+        "F019"
+      ],
+      "reasoning_notes": "圖像能顯示視覺內容，但不能單靠局部外觀確認身分、影像拍攝脈絡或匿名爆料真實性。疑問句不能代替證據。"
+    },
+    {
+      "id": "C011",
+      "statement": "有留言者利用蘿莉塔遭指控造謠一事，反推原匿名傳言具有真實性。",
+      "status": "supported",
+      "supports": [
+        "F019"
+      ],
+      "reasoning_notes": "明確留言原話『但說她造謠？？？所以你此地無銀三百兩嗎』成立其推論功能，但該推論本身缺乏區辨爆料真偽的外部證據。"
+    },
+    {
+      "id": "C012",
+      "statement": "這個樣本證明整個兩個政治陣營都在有組織地利用蘿莉塔。",
+      "status": "unresolved",
+      "related_facts": [
+        "F019",
+        "F020",
+        "F012",
+        "F016"
+      ],
+      "reasoning_notes": "可確認數種利用爭議的言論案例；不能將特定粉專/留言者/新聞的立場與動機概括成政治陣營所有成員或有組織協調。"
     }
   ],
   "searches": [
@@ -728,6 +825,15 @@
       "scope": "查找、複製、回讀、位元組雜湊與視覺核對",
       "result": "found",
       "notes": "229532 bytes，1320×2333，sha256 52425f779fee640c906f39be7eab97cabb79479e58cc217eff5d56b6c2c23d41；與正式 R2 路徑相同。對話舊截圖為 136110 bytes、1158×2048，不同檔案但可見內容相同。"
+    },
+    {
+      "id": "Q007",
+      "observed_at": "2026-11-30T21:45:00+08:00",
+      "platform": "Facebook tab + user Social Capture",
+      "query": "pfbid02mutG1RbHk7YFrvsMH66jBN7NKo7KxN4oNAi2LzdtSTKxAuZD8pb9A3wttzm6qkbCl 兩張貼文附圖與評論",
+      "scope": "已開啟的 Facebook 原貼文、原始 YAML 擷取、使用者另提供的兩張圖",
+      "result": "partial",
+      "notes": "確認原帖與兩張圖片對應之 Facebook photo IDs；Social Capture 直接留言 20 則；但無兩張原檔 bytes/原始拍攝檔與可檢查的身份鑑定鏈。"
     }
   ],
   "promotion": {
@@ -740,6 +846,7 @@
     "建議 Fact 可寫：以原文反諷、媒體標題、抵制對合作的影響、沈伯洋本人回應之對照為主。不把『因讚蔣而出征』、『有組織政治追殺』或『永久毀掉職涯』寫成事實。",
     "2026-11-30 更新：11/29 文章畫面已有公開可驗證的 R2 影像 URL，見 S003。原始 Threads 已刪全文與歷次編輯仍未能直接取得。",
     "正式政黨黨團公開定性也是可比對事證：范雲11/30以『恐同當政治操作』框架評論一系列事件，沈本人同日呼籲不要太針對蘿莉塔；兩者發言對象及強度須逐字區分。",
-    "編輯重點更新：新聞的角色不是背景，新聞是否把否定的荒謬假設改寫成當事人主張，是應受查核的獨立行為。Fact 對外可直接提出可核實的標題/內文矛盾及其可能的社會效果，不需為形式中立淡化，但仍須將新聞實際誤導與編輯的主觀故意作不同層次。"
+    "編輯重點更新：新聞的角色不是背景，新聞是否把否定的荒謬假設改寫成當事人主張，是應受查核的獨立行為。Fact 對外可直接提出可核實的標題/內文矛盾及其可能的社會效果，不需為形式中立淡化，但仍須將新聞實際誤導與編輯的主觀故意作不同層次。",
+    "2026-11-30 21:45 更新：歸檔 Facebook 兩圖影射案件（S020）。對外比較『原始造謠持續』與『善意反諷遭新聞倒寫』時，必須以具體來源和言論為對象，不把兩端個別行為直接升格為陣營組織行動，也不能重複未證私密指控。"
   ]
 }
