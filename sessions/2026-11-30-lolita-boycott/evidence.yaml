@@ -1,0 +1,490 @@
+{
+  "session": {
+    "id": "2026-11-30-lolita-boycott",
+    "project": "Politics",
+    "title": "蘿莉塔選後反諷性向自證與媒體定性、抵制及商業切割：可核對來源與假說",
+    "started_at": "2026-11-30T19:19:55+08:00",
+    "updated_at": "2026-11-30T19:19:55+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "蘿莉塔",
+    "沈伯洋",
+    "蔣萬安",
+    "2026選後",
+    "反諷與自證",
+    "媒體詮釋",
+    "社群抵制",
+    "商業合作"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "蘿莉塔 Threads / 使用者擷取",
+      "title": "11/26 原文：gay又怎樣？gay不能選市長嗎？",
+      "url": "https://www.threads.com/@lolitalee513/post/DgMuZ5oGKIL",
+      "published_at": "2026-11-26T16:55:41+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 YAML，captured_at=2026-11-30T11:02:37.506Z，含原文及回覆。",
+        "原始問句不等於已證明存在廣泛以性傾向要求退選的政治運動。",
+        "重要一手資料：同篇11/26原文標註 @ob_design，宣傳OB嚴選全站購物輸入折扣碼「2026lolita」享9折；是當時仍有公開推廣關係的直接證據（不能單此證明私下書面合約內容）。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "蘿莉塔 Threads / 使用者擷取",
+      "title": "11/27 留言：不是王男，是沈男",
+      "url": "https://www.threads.com/@lolitalee513/post/DgN5TUJk4ni",
+      "published_at": "2026-11-27T03:50:09+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "原話：人後做了什麼？可以給我懶人包嗎？不是王男，是沈男的喔～",
+        "同串另有主張性向不干大家的事： https://www.threads.com/@lolitalee513/post/DgN6JWjE9gm"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "蘿莉塔 Threads / 使用者上傳截圖",
+      "title": "11/29 已刪除原文截圖（可見前段，非全文）",
+      "url": "",
+      "published_at": "2026-11-29",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 WebP 畫面，顯示『蔣市長染銀髮真的好帥 可以原地出道』，接『至於沈市民』與『朋友說應該是，因為他拿不出證據證明自己不是』，再列出自證可能性的荒謬假設。",
+        "截圖在『更多』處截斷，未取得原社群 URL、完整後段及編輯紀錄。",
+        "本地原圖 SHA256 ef4a8ef2647a65a697b49a848c65e3df8d39ff2a3108417785044a703470116c；136110 bytes；repo 尚未保存二進位圖像副本。",
+        "此來源的原始貼文已被刪除，故不宣稱當前原貼文可訪問。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "secondary",
+      "publisher": "三立新聞（LINE TODAY）",
+      "title": "11/29 報導補上：以後知道怎麼亂抹黑人了；講一個他無法自証的事情就對了",
+      "url": "https://org-today.line-apps.com/tw/v3/article/60mBEWa",
+      "published_at": "2026-11-29",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "新聞報導作者於約兩小時後編輯補上該兩句、約20分鐘後刪文；尚未直接取得社群版本歷史。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "蘿莉塔 Threads / 使用者擷取",
+      "title": "11/30 原始道歉、解釋不具名爆料造成的自證困境及停工宣示",
+      "url": "https://www.threads.com/@lolitalee513/post/DgW76XIkqvD",
+      "published_at": "2026-11-30T16:06:35+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 YAML，captured_at=2026-11-30T11:02:16.794Z。",
+        "她表示不具名爆料卻要求當事人佐證不合理，向沈伯洋、支持者、同志族群、公司、品牌道歉，稱停下手邊所有工作。",
+        "是當事人自述而非寫作動機獨立證明。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "11/30 蘿莉塔刪文道歉，百變智多星與品牌切割",
+      "url": "https://www.cna.com.tw/news/amov/202611300113.aspx",
+      "published_at": "2026-11-30T14:11:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "節目稱蘿莉塔是通告來賓非主持人，也非簽約藝人；未來停止邀請／合作。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "secondary",
+      "publisher": "上報（民視轉載）",
+      "title": "11/30 報導抵制留言與OB嚴選、amai聲明",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026B30W0357",
+      "published_at": "2026-11-30T14:05:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "引述抵制直到消失在公眾視野、向品牌客訴並點名合作對象等言論。",
+        "OB嚴選終止既有互惠及折扣碼合作；amai稱近期本無合作安排，但未來不再安排。",
+        "品牌原始 Threads 公告 URLs 尚未取得，現為媒體轉述。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "secondary",
+      "publisher": "台視新聞網",
+      "title": "11/30 沈伯洋談傳言：追查謠言源頭、不要太針對蘿莉塔",
+      "url": "https://news.ttv.com.tw/wbc/news/Views/11511300000700W",
+      "published_at": "2026-11-30T11:41:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "新聞記錄本人受訪；目前非完整原始訪談影像。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "secondary",
+      "publisher": "緯來新聞網",
+      "title": "11/30 新聞標題：蘿莉塔出餿主意讓沈伯洋證明不是gay",
+      "url": "https://news.videoland.com.tw/article/8f9aa4be-ab2e-4863-b157-7f06a5a0a5f6.html",
+      "published_at": "2026-11-30T09:47:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "可透過搜尋索引核對此標題；完整網頁開啟遇到限制。",
+        "這是媒體的表述，不是蘿莉塔的逐字要求。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "secondary",
+      "publisher": "NOWnews",
+      "title": "11/30 KINDA 澄清既有合作於5/31結束",
+      "url": "https://www.nownews.com/news/6896822",
+      "published_at": "2026-11-30T10:16:13+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋索引顯示 KINDA 過去的單次體驗、6天團購於2026-05-31已結束，勿算成11/30取消進行中合約。",
+        "完整網頁開啟受限。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "secondary",
+      "publisher": "鏡週刊（三立轉載）",
+      "title": "11/30 網友列14合作對象要求拒買",
+      "url": "https://www.mirrormedia.mg/external/setn_1947078",
+      "published_at": "2026-11-30T03:13:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "新聞記錄網友列出14個合作對象、提出拒買言論；不能因此推定14家均有現行合約或已切割。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "11/30 報導有網友批評女性隱私與性情境措辭",
+      "url": "https://stars.udn.com/star/story/10089/9909909",
+      "published_at": "2026-11-30",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "作為反證保留：部分批評理由是隱私與用語，尚不能全部歸因為政治陣營動機。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "11/30 民進黨團范雲：不應以恐同作政治操作，也不應要求自證性向",
+      "url": "https://www.cna.com.tw/news/aipl/202611300091.aspx",
+      "published_at": "2026-11-30T13:00:00+08:00",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "范雲於黨團記者會談近兩日公眾人物評論沈伯洋性向、選舉期間不法性影像；稱『不管是用所謂心疼的口吻，或者是戲謔的玩笑做包裝』，也批評涉及女性與收養家庭之玩笑。",
+        "她的發言指涉一連串言論與事件，不能不經分析便歸為明確指控蘿莉塔個人『恐同』或要求對她施以商業制裁。",
+        "值得對照11/26蘿莉塔原文反問『gay又怎樣』、11/29的反諷自證方式與范雲主張無人須證明性向；是否出現論證方向的錯置屬公開評論待論證問題。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "11/26 原文反問同性戀是否不能選市長，後續留言要求區分王男與沈男之具體指控，並表示性向不干其他人的事。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "使用者提供原始社群擷取支持上述發言；不能從此推出11/29整篇必然無歧義。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "11/29 截圖首段先讚蔣萬安銀髮造型，再稱沈為『沈市民』，描述朋友以拿不出證據證明不是Gay為論據，接著列出自證方式。",
+      "status": "partial",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S003"
+      ],
+      "evidence_summary": "只看得到『更多』之前的畫面，已記錄 SHA256，全文與原始編輯史待補。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "新聞記錄11/29 作者在原帖補上『以後知道怎麼亂抹黑人了』等文字，後來刪除原帖。",
+      "status": "partial",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S004"
+      ],
+      "evidence_summary": "二手紀錄；不能當成直接取得了編輯後的原始社群版本。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "11/30 蘿莉塔道歉時表示原意批評匿名傳聞迫使當事人自證，並宣布停止手邊工作。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S005"
+      ],
+      "evidence_summary": "確認其公開自述與宣示，不等同已永久退出演藝圈。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "抵制延伸至合作對象：有人提出拒買和客訴，OB宣布停止推廣合作，amai宣布未來不再安排，《百變智多星》宣布停止通告合作。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S006",
+        "S007",
+        "S011"
+      ],
+      "evidence_summary": "合作關係各異；不可稱所有被點名品牌都取消了進行中的合約。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "有新聞標題把自證反諷描述為『出餿主意讓沈伯洋證明不是Gay』。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S009",
+        "S002",
+        "S003",
+        "S004"
+      ],
+      "evidence_summary": "可核對標題，但故意誤導的主觀動機沒有因此證實。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "沈伯洋本人受訪時表示應關注謠言源頭，並呼籲不必太針對蘿莉塔。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "與商業抵制結果形成可觀察的對照。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "KINDA表示早在2026-05-31結束先前體驗團購合作，不能列作這波新取消的現行合約。",
+      "status": "partial",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S010"
+      ],
+      "evidence_summary": "目前為媒體搜尋結果轉述，原商家聲明 URL 待補。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "有媒體轉述部分網友批評涉及女性隱私及公開性影像的措辭。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S012"
+      ],
+      "evidence_summary": "此為反證，不能無證據地斷言所有批評者都是因為稱讚蔣萬安而報復。",
+      "tags": [
+        "lolita-2026",
+        "media-framing"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "11月26日蘿莉塔仍在原始Threads公開宣傳OB嚴選『2026lolita』折扣碼、標記@ob_design；11月29/30日品牌宣布停止雙方合作及該折扣碼推廣。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S001",
+        "S007"
+      ],
+      "evidence_summary": "11/26作者自己發布折扣碼，加上新聞報導OB的停止推廣聲明，構成『近期確有公開合作推廣，隨事件取消』的跨時點對照；仍不推論實際損失金額與書面契約解除條件。",
+      "tags": [
+        "primary_crosscheck",
+        "commercial_response"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "11月30日范雲於民進黨團記者會批評利用恐同進行政治攻擊、要求當事人證明性向的做法，也提到心疼口吻或戲謔包裝與涉及女性及家庭的笑話。",
+      "status": "verified",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "source_ids": [
+        "S013"
+      ],
+      "evidence_summary": "中央社當日13:00報導其公開談話；應與蘿莉塔11/26原帖及11/29反諷結構對照，且不能把范雲對系列事件的整體評論簡化為要求品牌抵制蘿莉塔。",
+      "tags": [
+        "political_response",
+        "public_statement"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "11/29 的性行為、影片與生育假設是蘿莉塔認真要求沈伯洋實行的自證方法。",
+      "status": "unsupported",
+      "related_facts": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F006"
+      ],
+      "reasoning_notes": "原文呈現為反問自證困境，媒體標題應標註為詮釋；未找到她真的要求任何人實行這些行為的證據。"
+    },
+    {
+      "id": "C002",
+      "statement": "本次抵制真正起因是蘿莉塔稱讚蔣萬安，爭議用詞只是藉口。",
+      "status": "unresolved",
+      "related_facts": [
+        "F002",
+        "F005",
+        "F009"
+      ],
+      "reasoning_notes": "稱讚蔣的語句確實存在，但尚未取得最早抵制留言及其時間順序足以區分政治攻防與措辭反感。"
+    },
+    {
+      "id": "C003",
+      "statement": "此案出現真實的商業切割／未來合作封閉效應。",
+      "status": "supported",
+      "related_facts": [
+        "F004",
+        "F005",
+        "F008",
+        "F010"
+      ],
+      "reasoning_notes": "可以說明職業面向的實質壓力，但不能推定全部合約、全部收入或永久事業毀滅。",
+      "supports": [
+        "F005",
+        "F010"
+      ]
+    },
+    {
+      "id": "C004",
+      "statement": "事件已永久毀掉她的整個職業生涯。",
+      "status": "unresolved",
+      "related_facts": [
+        "F004",
+        "F005",
+        "F008"
+      ],
+      "reasoning_notes": "停工宣示、部分合作方切割不等於全部未來工作永久消失。"
+    },
+    {
+      "id": "C005",
+      "statement": "抵制由單一政黨或政治組織下令協調。",
+      "status": "unresolved",
+      "related_facts": [
+        "F005",
+        "F009"
+      ],
+      "reasoning_notes": "尚未找到組織指令、協調鏈、資金或其他具體證據。"
+    },
+    {
+      "id": "C006",
+      "statement": "出現了廣泛以同性戀身分要求沈伯洋退選的運動。",
+      "status": "unresolved",
+      "related_facts": [
+        "F001",
+        "F002"
+      ],
+      "reasoning_notes": "性向傳言存在；反問『gay不能選市長嗎』不代表已有具體廣泛退選主張。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "platform": "GitHub",
+      "query": "蘿莉塔 politics-db fact-4649-tw",
+      "scope": "main 搜尋",
+      "result": "not_found",
+      "notes": "GitHub 內容搜尋未找到直接命中；不代表任何非索引內容都不存在。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "platform": "web",
+      "query": "蘿莉塔 11/29 11/30 沈伯洋 廠商抵制 原文",
+      "scope": "新聞報導和搜尋索引",
+      "result": "found",
+      "notes": "找到中央社、台視、緯來、三立轉載及其他媒體報導。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "platform": "web",
+      "query": "OB嚴選 amai 原始聲明 Threads",
+      "scope": "原始品牌貼文",
+      "result": "partial",
+      "notes": "本輪有新聞逐字轉述，但尚缺品牌原始貼文可重現 URL。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-11-30T19:19:55+08:00",
+      "platform": "web",
+      "query": "蘿莉塔 蔣萬安 稱讚 抵制 最早貼文",
+      "scope": "動機與時序",
+      "result": "partial",
+      "notes": "找得到政治訊號與抵制事實，但未完成最早抵制者的帳號與順序查核。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "研究對象為社群言論及媒體/商業反應，不推定或散播任何人未經證實的性向、私生活或其他匿名指控。",
+    "建議 Fact 可寫：以原文反諷、媒體標題、抵制對合作的影響、沈伯洋本人回應之對照為主。不把『因讚蔣而出征』、『有組織政治追殺』或『永久毀掉職涯』寫成事實。",
+    "原始11/29圖像只在本對話，repo 暫存文字與 SHA256，待找到合法穩定影像保存管道再補實體。",
+    "正式政黨黨團公開定性也是可比對事證：范雲11/30以『恐同當政治操作』框架評論一系列事件，沈本人同日呼籲不要太針對蘿莉塔；兩者發言對象及強度須逐字區分。"
+  ]
+}
