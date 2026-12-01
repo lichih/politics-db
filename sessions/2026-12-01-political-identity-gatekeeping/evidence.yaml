@@ -1,0 +1,198 @@
+session:
+  id: "2026-12-01-political-identity-gatekeeping"
+  project: Politics
+  title: "政治認同、同志身分排序與動漫文化使用：王顯瑜發言及洋流祭比較"
+  started_at: "2026-12-01T22:29:43+08:00"
+  updated_at: "2026-12-01T22:29:43+08:00"
+  status: active
+
+topics:
+  - "王顯瑜"
+  - "同志平權"
+  - "政治認同"
+  - "白甲與綠甲"
+  - "沈伯洋"
+  - "洋流祭"
+  - "初音未來"
+  - "動漫文化與政治活動"
+  - "群體身分工具化"
+
+sources:
+  - id: S001
+    source_type: commentary
+    publisher: "使用者提供的網路節目截圖；原始剪輯者及節目日期未查明"
+    title: "王顯瑜發言截圖：綠甲、白甲及 bottom"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    original_attachment_filename: "925704605_1617490197065686_445239138309291947_n.webp"
+    image_sha256: "76d4176253108676f44e7a1cc4ddf6ab3af200254dc98a44e72a30ff2d251169"
+    image_bytes: 188692
+    image_dimensions: "2048x1166"
+    image_archive_status: "聊天附件可見，原始二進位圖片尚未上傳至本 repo；hash 為本次檢查取得"
+    notes:
+      - "畫面字幕包含：我之前在節目上講說我是綠甲／在甲甲圈、同志圈，是有分等級的／白甲在我心中，是比較bottom的存在。"
+      - "畫面標示『主播：王顯瑜』；屬截圖內部標籤，不單獨等於已驗證節目製播資訊。"
+      - "無完整連續影音，不能據此判定前後語境、原始播出日期或有無反諷。"
+  - id: S002
+    source_type: secondary
+    publisher: "壹蘋新聞網（李家穎）"
+    title: "平權負面教材！網抓王顯瑜節目言論「白甲是比較bottom的存在」"
+    url: "https://news.nextapple.com/politics/20261201/3165AAD516334C4DF6337651ED14C193"
+    published_at: "2026-12-01T17:31:00+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "搜尋索引可讀新聞全文摘要，直接開頁曾失敗；僅能確認媒體在該日報導及其敘述。"
+      - "報導引述網紅 Cheap 的批評，Cheap 原始貼文尚未直接核對。"
+  - id: S003
+    source_type: commentary
+    publisher: "PTT Gossiping 用戶討論（轉載鏡像）"
+    title: "[問卦] 王顯瑜：甲甲圈有分等級的？"
+    url: "https://moptt.tw/p/Gossiping.M.1796066155.A.98C"
+    published_at: "2026-12-01T03:15:53+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "此處保存 12/1 上午即有網路摘錄的時間線，不把網友引述當成完整影音。"
+  - id: S004
+    source_type: secondary
+    publisher: "NOWnews（陳韻年）"
+    title: "洋流祭用「初音」串場惹議！沈伯洋：本想推廣Miku、未來會更小心"
+    url: "https://www.nownews.com/news/6892556"
+    published_at: "2026-11-15T16:20:58+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "文中報導 11/14 活動使用被稱作初音未來的合成聲作串場；記錄不同網友對授權的不同解讀。"
+      - "11/15 沈表示團隊事前確認規範，認為單純聲音串場或可，並表示以後更小心。"
+  - id: S005
+    source_type: secondary
+    publisher: "TVBS（陳正敬）"
+    title: "使用「初音」唱順起來疑踩日本紅線　沈伯洋認了：未來更注意"
+    url: "https://news.tvbs.com.tw/politics/4050959"
+    published_at: "2026-11-15T17:19:00+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導提到 2010 年 Crypton 拒絕將初音角色名稱及插圖用於特定政治團體的案例；2010 原始來源尚待核對。"
+  - id: S006
+    source_type: secondary
+    publisher: "NOWnews（陳韻年；引述杜聖聰分析）"
+    title: "沈伯洋用初音串場惹議！學者曝3大踩線關鍵：粉絲怒火非關藍綠"
+    url: "https://www.nownews.com/news/6892561"
+    published_at: "2026-11-15T16:42:04+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "杜聖聰區分合成軟體聲音使用、角色名稱／圖像授權與公開演出等不同權利；不宜直接將爭議等同已成立侵權。"
+  - id: S007
+    source_type: secondary
+    publisher: "壹蘋新聞網（許庭豪）"
+    title: "誤認《火影忍者》台詞出處　沈伯洋道歉：選後一定複習"
+    url: "https://news.nextapple.com/politics/20261115/1550BBD5650D52C020388BEC1DFEA4AC"
+    published_at: "2026-11-15T11:05:00+08:00"
+    observed_at: "2026-12-01T22:29:43+08:00"
+    retrieval_status: reachable
+    notes:
+      - "新聞確認曾出現火影忍者台詞歸屬爭議及道歉；原始完整政見會與 Threads 貼文未收錄。"
+
+facts:
+  - id: F001
+    statement: "使用者於本次對話提供一張畫面標示『主播：王顯瑜』的截圖；其字幕呈現以『綠甲／白甲』及『bottom』描述政治認同的同志差異。"
+    status: partial
+    observed_at: "2026-12-01T22:29:43+08:00"
+    source_ids: [S001]
+    evidence_summary: "畫面可直接核對字幕，但截圖無法自行證明未剪接之發言、原始節目出處與完整語境。"
+    excerpt: "我之前在節目上講說我是綠甲／在甲甲圈、同志圈，是有分等級的／白甲在我心中，是比較bottom的存在"
+    verification_notes:
+      - "此 excerpt 為使用者提供圖片之畫面文字轉錄，不是由官方逐字稿驗證。"
+      - "圖片 SHA-256 與原檔尺寸已登記；原圖二進位尚未同步至 repo。"
+    tags: ["王顯瑜", "截圖", "政治認同", "同志"]
+  - id: F002
+    statement: "2026-12-01 壹蘋新聞報導，王顯瑜節目畫面有『白甲是比較 bottom 的存在』說法，Cheap 對依政黨立場區分同志高低提出批評。"
+    status: verified
+    observed_at: "2026-12-01T22:29:43+08:00"
+    source_ids: [S002, S003]
+    evidence_summary: "可證明 12/1 新聞與此前網路討論如何報導、轉述該片段；不能替代原始完整節目。"
+    verification_notes:
+      - "verified 僅指報導與流傳確實出現，不表示完整前後語境已核查。"
+    tags: ["王顯瑜", "報導", "Cheap"]
+  - id: F003
+    statement: "2026-11-14 沈伯洋競選活動『洋流祭』播放被報導為初音未來合成聲的競選歌曲串場片段，引起動漫迷質疑文化尊重與使用授權。"
+    status: verified
+    observed_at: "2026-12-01T22:29:43+08:00"
+    source_ids: [S004, S005, S006]
+    evidence_summary: "多家媒體有一致的活動與爭議報導，屬活動與爭議出現的確認；授權合法性尚未確定。"
+    verification_notes:
+      - "不將新聞標題的『違規』描述視作權利人認定。"
+    tags: ["沈伯洋", "洋流祭", "初音未來", "動漫"]
+  - id: F004
+    statement: "2026-11-15 沈伯洋對初音聲音使用爭議回應，表示團隊事前確認規範，原意推廣 Miku，未來會更加小心。"
+    status: verified
+    observed_at: "2026-12-01T22:29:43+08:00"
+    source_ids: [S004, S005]
+    evidence_summary: "媒體記錄當事人回應；『團隊事前確認』是當事人主張，尚無團隊內部核查文件與權利人確認。"
+    tags: ["沈伯洋", "當事人回應", "初音未來"]
+  - id: F005
+    statement: "2026-11-15 媒體報導沈伯洋將《火影忍者》角色台詞歸屬說錯，後來公開道歉。"
+    status: partial
+    observed_at: "2026-12-01T22:29:43+08:00"
+    source_ids: [S006, S007]
+    evidence_summary: "報導互相佐證事件發生，但本次未逐秒核對政見會原片及當事人原始貼文。"
+    tags: ["沈伯洋", "火影忍者", "動漫"]
+
+claims:
+  - id: C001
+    statement: "王顯瑜畫面中把同志政治認同連結到群體高低排序，屬政治化的身分階序語言。"
+    status: supported
+    supports: [F001, F002]
+    reasoning_notes: "『有分等級』與『白甲比較 bottom』相連構成排序語言；但 bottom 在同志性角色語境不等於低賤，本結論限於此段使用方式，非對性角色本身做高低評價。完整節目仍待調閱。"
+  - id: C002
+    statement: "『不為我所用，你就是低級』是可以同時描述王顯瑜對同志、沈伯洋對宅圈的已確認共同政治意圖。"
+    status: unresolved
+    related_facts: [F001, F002, F003, F004, F005]
+    reasoning_notes: "這是使用者提出的跨事件比較假說。王的畫面直接出現政治立場高低排序；沈案則證實借用動漫文化於競選及遭遇粉絲批評，但本次沒有查到沈直接稱不支持者低級，亦未證實兩人主觀共同策略。可評估工具化效果，不能逕稱已證實共同指示或動機。"
+  - id: C003
+    statement: "沈伯洋 2026-11-14 洋流祭使用初音聲音已經確定侵權或違反 Crypton 規範。"
+    status: unresolved
+    related_facts: [F003, F004]
+    reasoning_notes: "應進一步核對 Crypton/Piapro 當時授權原文、聲音/角色區分、相關音源製作者權利、團隊使用紀錄及權利人立場；新聞爭議本身不等於侵權成立。"
+  - id: C004
+    statement: "王顯瑜一段節目發言可代表整個同志社群一致依政黨認同分等級。"
+    status: unsupported
+    related_facts: [F001, F002]
+    reasoning_notes: "個人言論不能外推至整個同志群體；『同志圈有分等級』本身是截圖人物主張，不是本資料庫的既定事實。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-01T22:29:43+08:00"
+    platform: "GitHub politics-db code search"
+    query: "王顯瑜 白甲 沈伯洋"
+    scope: "lichih/politics-db default branch"
+    result: not_found
+    notes: "此次查詢未命中相關檔案；not_found 不表示從未建檔。"
+  - id: Q002
+    observed_at: "2026-12-01T22:29:43+08:00"
+    platform: web
+    query: "王顯瑜 白甲 綠甲 bottom 同志圈 等級 2026 12 1"
+    scope: "2026-12-01 公開新聞與社群轉錄"
+    result: found
+    notes: "找到壹蘋新聞與 PTT 同日討論；未取得原始節目未剪接完整影音及播出日。"
+  - id: Q003
+    observed_at: "2026-12-01T22:29:43+08:00"
+    platform: web
+    query: "沈伯洋 洋流祭 初音 2026-11-14 2026-11-15"
+    scope: "2026-11-14 至 11-16 新聞"
+    result: found
+    notes: "找到 NOWnews 與 TVBS 的事件及回應報導；Crypton 第一手授權判斷未核實。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "本 session 目的為存證與維持後續可檢索性，並非完成 Fact 發文。"
+  - "使用者的原始比較命題：『不為我所用，你就是低級；gay 或 otaku 都一樣』；標為比較假說，不冒充當事人原話。"
+  - "更強的暫定判斷只適用王顯瑜的政治化身分排序語言；洋流祭可核對文化／授權爭議，不能直接推定其對粉絲高低評價。"
+  - "待補：王顯瑜完整節目、原始播出日期、Cheap 原貼文、沈伯洋 Threads 原文、Crypton 授權第一手版本、洋流祭片段及任何權利人正式回應。"
