@@ -1,0 +1,420 @@
+{
+  "session": {
+    "id": "2026-12-01-yangliu-criticism-identity-doublethink",
+    "project": "Politics",
+    "title": "洋流謝票「問題在對方」與李怡萱政治評論：歷史宣傳類比、服從機制及 AI 查核責任",
+    "started_at": "2026-12-01T22:50:30+08:00",
+    "updated_at": "2026-12-01T22:50:30+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "李怡萱",
+    "沈伯洋",
+    "洋流",
+    "謝票演說",
+    "納粹宣傳歷史類比",
+    "doublethink",
+    "群體認同",
+    "批評免疫化",
+    "政治宣傳",
+    "原文存證",
+    "AI檢索責任"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "李怡萱 Facebook",
+      "title": "12 月 1 日貼文：反對沈伯洋、批評蔣萬安與政治認同",
+      "url": "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl",
+      "published_at": "2026-12-01T10:08:00+08:00",
+      "observed_at": "2026-12-01T22:36:32+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 Facebook 擷取，captured_at=2026-12-01T14:36:32.450Z；同回合透過已開啟的 Facebook tab 對照原貼文字。",
+        "完整擷取（包含 2026-12-01 當時可見留言、發文者、留言時間和附圖 URL）存檔：sessions/2026-12-01-yangliu-criticism-identity-doublethink/captures/facebook-lee-yihsuan-20261201.txt。原始使用者上傳 txt 14904 bytes，SHA-256=35635a758d1500f2b656e201ab06f3d067badbe8f64b7bfed59354fd7cec1d9b。",
+        "核心原文有「我只是不願意讓沈伯洋選上」、「沈伯洋對我而言就是王莽和希特勒」、「索羅斯利用的人」、「選民愛上的是自己的深情」及「還認為主人的敵人就是自己的敵人」。",
+        "貼文附圖的 URL 在擷取檔，二進位圖像尚未進 Git；截圖顯示的評論歸於作者，不視為第三方事實認定。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "commentary",
+      "publisher": "Z9 的看板 Facebook",
+      "title": "轉錄 2026-12-01 沈伯洋關渡宮謝票發言",
+      "url": "https://www.facebook.com/zzzzzzzzz9.tw/posts/pfbid033Phev2YhYrmyoKyZWokE7x4xx9E8grpLurVAF7Bt5mQCCaEqoZd5NCZwQgeTL7B2l",
+      "published_at": "2026-12-01T22:20:00+08:00",
+      "observed_at": "2026-12-01T22:27:04+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 deterministic Facebook YAML；captured_at=2026-12-01T14:27:04.894Z，並核對已開啟 Facebook tab 的原貼內容。",
+        "核心逐字轉錄：「不要太在意對方是不是覺得我們太吵了，不用想那麼多，我們有時候我們光是站在這邊，他們就覺得我們很吵，這是真的，有時候就是這個樣子。中國每次都覺得我很吵啊，我也沒有做什麼，就做研究他也覺得我很吵，我在教大家怎麼止血，他覺得我們在挑釁，那這個問題在對方，不在我們身上啊！」",
+        "同一使用者於該文留言「恐怖的洗腦」comment_id=1488847253195924；此為使用者政治評價，不是臨床／實證效果認定。",
+        "所附壹蘋新聞截圖為使用者上傳 WebP 1280×1280，136166 bytes，SHA-256=d5ad6d07ee1d6c2abc900596a6404ca79dc8db0b55e289451dcd1121116956d3；圖片二進位尚未存入此 repo。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "secondary",
+      "publisher": "壹蘋新聞網（新聞截圖及分享網址）",
+      "title": "沈伯洋鼓勵洋流別怕被嫌吵：「問題在對方不在我們」",
+      "url": "https://news.nextapple.com/politics/20261201/7E7C8413A4F99A22B4AAA3E9E33AB5AF",
+      "published_at": "2026-12-01T20:04:00+08:00",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "新聞截圖可讀日期、記者劉育良、標題及現場照片；FB 分享鏈接指向相同報導。",
+        "直接開啟壹蘋新聞頁面回傳 Internal Error，原新聞完整本文及完整謝票演說影音未成功讀取；retrieval_status blocked 只代表本次工具受阻。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "politics-db 既有 evidence session",
+      "title": "2026-10-24 沈伯洋競辦與洋流品牌／蔣萬安比較",
+      "url": "https://github.com/lichih/politics-db/blob/main/sessions/2026-10-24-shen-campaign-branding-deification/evidence.yaml",
+      "published_at": "2026-10-24",
+      "observed_at": "2026-12-01T22:40:00+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "已讀取 main 中的完整證據 YAML：F001-F002／C001 長期品牌和支持者角色設計；F011-F016 站台者的人格、能力與使命敘事；F017-F021 蔣萬安競選比較樣本。",
+        "此為既有 evidence index 的摘要，不能把所有支持者作品視為競辦直接委託；跨候選人『造神』定量差異在原 session 尚有 unresolved。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "United States Holocaust Memorial Museum",
+      "title": "Volksgemeinschaft (People’s or National Community)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/volksgemeinschaft-peoples-or-national-community",
+      "published_at": "2024-09-23",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "歷史專論記載納粹宣傳透過民族共同體、領袖象徵、群體界線與排斥敵人建立忠誠；同時記錄種族排除、國家強制與迫害後果。",
+        "用於機制比較，不是本案個人納粹意識形態、違法或國家迫害程度的直接證據。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "primary",
+      "publisher": "United States Holocaust Memorial Museum",
+      "title": "Defining the Enemy",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/defining-the-enemy",
+      "published_at": "",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "歷史研究詳述納粹透過宣傳與法律定義敵人及排除者；此處不將現代政治選舉宣傳直接等同納粹極權國家。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "primary",
+      "publisher": "politics-db 既有 evidence session",
+      "title": "2026-11-24 索羅斯政治資助與沈伯洋民事判決",
+      "url": "https://github.com/lichih/politics-db/blob/main/sessions/2026-11-24-soros-political-influence/evidence.yaml",
+      "published_at": "2026-11-24",
+      "observed_at": "2026-12-01T22:40:00+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "既有證據包含民事判決與組織外國資金爭議；資助、個人受款、受指示／被利用是不同命題。不能否認已保存的組織資助相關資料，也不能從中直接推出個人受指示。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "李怡萱 2026-12-01 10:08 貼文稱投票原因是阻止沈伯洋當選，並對蔣萬安青山王祭造型及表演提出負面評論。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "原文經使用者擷取及 Facebook 開啟頁面對照；僅證明她公開如此表述。",
+      "tags": [
+        "發言歸屬",
+        "投票動機"
+      ],
+      "verification_notes": [],
+      "excerpt": "我只是不願意讓沈伯洋選上"
+    },
+    {
+      "id": "F002",
+      "statement": "李怡萱在同一貼文將沈伯洋與王莽、希特勒作政治類比，並轉引『奴隸…認為主人的敵人就是自己的敵人』批評群體認同。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "保存原文及歷史類比之表述；此項 verified 僅表示作者有這些言論，不是歷史類比已被證明為同一政體。",
+      "tags": [
+        "評論",
+        "歷史類比"
+      ],
+      "verification_notes": [
+        "其「索羅斯利用的人」亦是作者主張，需另查具體指揮／利益事實。"
+      ],
+      "excerpt": "奴隸的悲哀不在於他的身份，而在於奴隸本身活出了幸福感，還認為主人的敵人就是自己的敵人。"
+    },
+    {
+      "id": "F003",
+      "statement": "Z9 Facebook 轉錄的謝票發言先談有人嫌洋流吵，接以中國也嫌沈伯洋吵的例子，最後稱『問題在對方，不在我們身上』。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S002",
+        "S003"
+      ],
+      "evidence_summary": "核對 Z9 轉錄及用戶圖片，不冒稱取得完整原始影音。",
+      "tags": [
+        "政治論證",
+        "轉錄"
+      ],
+      "verification_notes": [
+        "此處 verified 為轉錄確實如此公開，原始演說完整語境尚待補。"
+      ],
+      "excerpt": "那這個問題在對方，不在我們身上啊！"
+    },
+    {
+      "id": "F004",
+      "statement": "李怡萱貼文發表在 2026-12-01 上午 10:08，早於壹蘋新聞截圖顯示當晚 20:04 的刊出時間與 Z9 22:20 貼文。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003"
+      ],
+      "evidence_summary": "以原 Facebook UTC timestamp 換算 +08:00 和截圖刊出時間比對；不能聲稱李怡萱在回應較晚刊出的該段謝票新聞。",
+      "tags": [
+        "時間順序"
+      ],
+      "verification_notes": [
+        "新聞刊出時間不等同謝票致詞實際時刻。"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "politics-db 既有資料已保存洋流長期品牌、船員／造浪者角色、政治盟友對沈伯洋的能力人格拔高原話，以及蔣萬安競選宣傳作為比較基準。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S004"
+      ],
+      "evidence_summary": "確認既有 evidence YAML 的 F001/F002/F011-F021 和多個 sources；本次未逐條重新開啟各原始新聞。",
+      "tags": [
+        "既有資料",
+        "再利用"
+      ],
+      "verification_notes": [
+        "既有 session 保留正式競辦與自主支持者責任邊界，也未對『誰更造神』作完整定量結論。"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "美國大屠殺紀念館的歷史研究記錄納粹宣傳營造民族共同體、領袖象徵與群體敵人界線。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S005",
+        "S006"
+      ],
+      "evidence_summary": "專論可支撐歷史宣傳機制的存在，不能直接支撐沈伯洋／洋流的國家強制、種族排除或納粹政體等同性。",
+      "tags": [
+        "歷史研究",
+        "比較基準"
+      ],
+      "verification_notes": []
+    },
+    {
+      "id": "F007",
+      "statement": "politics-db 既有資料已保存 2026 年 7 月臺北地院沈伯洋民事判決及索羅斯相關資金議題，並區分組織資金與具體個人受指揮的證據門檻。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S007"
+      ],
+      "evidence_summary": "2026-11-24 session 的 F007 和 C006 等項可追溯。",
+      "tags": [
+        "資金",
+        "來源邊界"
+      ],
+      "verification_notes": []
+    },
+    {
+      "id": "F008",
+      "statement": "使用者提供之李怡萱貼文文字原上傳檔與壹蘋新聞截圖已計算 SHA-256 與圖片尺寸，以供日後同一性檢查。",
+      "status": "verified",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "source_ids": [
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "文字 14904 bytes、SHA-256 35635a758d1500f2b656e201ab06f3d067badbe8f64b7bfed59354fd7cec1d9b；WebP 136166 bytes 1280×1280、SHA-256 d5ad6d07ee1d6c2abc900596a6404ca79dc8db0b55e289451dcd1121116956d3。",
+      "tags": [
+        "附件",
+        "雜湊"
+      ],
+      "verification_notes": [
+        "WebP 原圖二進位仍未存 Git；原文文字快照已入 Git，不能混稱圖片永久保存。"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "李怡萱與使用者關於納粹宣傳、doublethink、政治服從的比較，有可核對的群體身份建構、領袖英雄化與敵我框架等機制素材；屬機制類比而非政體等同性證明。",
+      "status": "supported",
+      "supports": [
+        "F002",
+        "F003",
+        "F005",
+        "F006"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F001",
+        "F004"
+      ],
+      "reasoning_notes": "歷史宣傳的種族／極權要件不能抹去；但社群短篇也不需先證明全盤等同才能提出具體機制類比。"
+    },
+    {
+      "id": "C002",
+      "statement": "單靠 2026-12-01 的轉錄即可確證沈伯洋故意訓練所有支持者服從且已達成洗腦效果。",
+      "status": "unresolved",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F003",
+        "F005"
+      ],
+      "reasoning_notes": "可分析言論的批評免疫化功能，但主觀策略、實施行動、支持者接受程度與因果結果需不同證據。未找到完整影音時尤其不可把轉錄視作全部。"
+    },
+    {
+      "id": "C003",
+      "statement": "將中國對沈伯洋的敵意直接套到所有台灣社會批評，足以認定每位批評者都錯。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F003"
+      ],
+      "reasoning_notes": "不同來源的批評仍須逐項檢驗。從中國對其工作的反應，不會邏輯上推出台灣民眾每個反感都是錯的。"
+    },
+    {
+      "id": "C004",
+      "statement": "現有材料證實沈伯洋及其支持者已符合 Orwell doublethink 的嚴格全部心理要件。",
+      "status": "unresolved",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F002",
+        "F003",
+        "F005",
+        "F006"
+      ],
+      "reasoning_notes": "納粹群體宣傳機制與 Orwell 文學用語不等同。使用者的概念偏向認知閉環，但仍缺支持者內化互相矛盾判準的直接樣本。"
+    },
+    {
+      "id": "C005",
+      "statement": "因李怡萱社群貼文未逐一附歷史論證，AI 就可不查自己已有的 politics-db 材料，而責怪她沒有把數百字寫成長篇論文。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F002",
+        "F005",
+        "F006"
+      ],
+      "reasoning_notes": "此為本次已確認的工作方法錯置：AI 在未讀 repo 前指責作者沒有證據，把主觀未知冒充作者舉證不足。修正方法是 repo-first、找反證，合理理解比喻的論證功能；不等於免除可客觀驗證嚴重指控之相應查核。"
+    },
+    {
+      "id": "C006",
+      "statement": "組織曾有資助關係，可直接證明李怡萱所稱『索羅斯利用沈伯洋』屬已證實個人受指揮事實。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F002",
+        "F007"
+      ],
+      "reasoning_notes": "資助與控制須分別查；前者已有部分來源證據不等於後者得到證明。"
+    },
+    {
+      "id": "C007",
+      "statement": "相似政治宣傳元素已證實現代洋流與納粹德國在種族迫害、政體及國家強制程度上相同。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F003",
+        "F005",
+        "F006"
+      ],
+      "reasoning_notes": "現有材料只支持傳播結構比較，不能把歷史類比寫成完整政體或迫害程度的等同。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "platform": "Browser / Facebook tab",
+      "query": "李怡萱與 Z9 原貼 FB URL",
+      "result": "found",
+      "scope": "使用者提供的兩個 Facebook 頁面、擷取貼文",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "notes": "兩篇根貼文均與使用者提供之內容一致；李怡萱全文擷取已入 Git。"
+    },
+    {
+      "id": "Q002",
+      "platform": "GitHub connector",
+      "query": "lichih/politics-db branding & Soros evidence；PR 搜尋李怡萱／謝票／doublethink",
+      "result": "found",
+      "scope": "main evidence YAML／PR search",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "notes": "找到 10/24 品牌研究及 11/24 索羅斯研究；未找到相同 12/1 李怡萱獨立紀錄，故新建本 session。"
+    },
+    {
+      "id": "Q003",
+      "platform": "web",
+      "query": "壹蘋 2026-12-01 新聞原文 URL",
+      "result": "partial",
+      "scope": "原新聞頁面",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "notes": "開啟失敗；目前以使用者截圖與 Z9 引文保存，而未聲稱完成原片查核。"
+    },
+    {
+      "id": "Q004",
+      "platform": "web",
+      "query": "USHMM Volksgemeinschaft; Defining the Enemy",
+      "result": "found",
+      "scope": "USHMM 歷史文章",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "notes": "可確認歷史宣傳構成材料，不等於當代個案直接證明。"
+    },
+    {
+      "id": "Q005",
+      "platform": "conversation attachments",
+      "query": "Lee full text capture plus NextApple screenshot SHA-256",
+      "result": "found",
+      "scope": "使用者本次附件",
+      "observed_at": "2026-12-01T22:50:30+08:00",
+      "notes": "檔案 HASH 與圖片尺寸已記錄；WebP 二進位尚未寫入 repo。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "任務：依使用者『存證』要求，不只留聊天印象；原始李怡萱 FB 文字及當時留言以 captures/ 存檔，事件與判斷分層在 evidence.yaml。",
+    "使用者主張：即使僅看原始截圖，也能從批評→外敵類比→責任推到對方觀察到政治宣傳／服從的機制；短篇人類評論無義務為 AI 的知識與檢索缺口撰寫五萬字考證。",
+    "先前 AI 錯誤：在未讀 politics-db 時評論李怡萱『本文沒有提出事證』，將自己的主觀未知錯置為作者的舉證不足；本次已讀既有品牌與 Soros 案資料，修正此工作缺口並保留可追溯的查詢結果。",
+    "必須分別核對：現代競選品牌的人格及情緒操作、外部批評合理性、支持者的獨立判斷、嚴格 Orwell doublethink、納粹民族共同體宣傳及其特有的種族迫害／國家強制。類比與等同不是同一命題。",
+    "李怡萱貼文較晚間新聞早；不能把兩則材料寫成直接因果／回應。",
+    "本次未取得謝票原始完整影片；未上傳新聞截圖及李怡萱附圖的二進位到 Git。原附件的 sha256 已記錄，原始文字擷取已寫入 Git；不可宣稱圖片完成永久封存。",
+    "原始文中對人物『索羅斯利用的人』、與希特勒／王莽比較，需標示作者主張與評論。民事判決或組織資金關係不等於個人受指示之已證實事實。",
+    "此為證據庫存證，不等於 Fact 發文，不代表使用者必然接受本檔所有 competing claims 的判斷。"
+  ]
+}

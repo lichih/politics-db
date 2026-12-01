@@ -1,0 +1,290 @@
+# filename: facebook-pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl.yaml
+url: https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+platform: facebook
+captured_at: "2026-12-01T14:36:32.450Z"
+items:
+  - id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    author:
+      handle: leeyihsuanclaire
+      display_name: "李怡萱"
+    timestamp: "2026-12-01T02:08:00.000Z"
+    relation: root
+    text: "我昨天寫了一篇洋流的文有人留言：那你為什麼支持蔣萬安？我很有反省能力，我誠實地說：我只是不願意讓沈伯洋選上沈伯洋對我而言就是王莽和希特勒我盡我所能想用一篇篇臉書文讓更多人知道：台灣的民主選舉不應該是用這種方法就可以贏實話說選後看到蔣萬安做個五號練習生的造型去青山王祭衝轎跑跑跑我也不爽都一樣媚俗我特別看過蘇巧慧唱粉紅超跑被神將撞斷門牙的影片很強的選舉戰將真正是臨危不亂打斷牙齒和血吞但我為台灣的宗教信仰和民主政治悲哀有宗教信仰的人是可敬的因為他們會敬天畏人敬畏天地和神明的人做人自有分寸底線因為相信舉頭三尺有神明神的名字和神的一切都是神聖的但台灣人敢在神明面前說謊在媽祖面前讓女子露胸露腿唱歌跳舞神明看著這些政治人物利用神明出巡的儀式和元素造自己的勢把神明當成演唱會背景神會怎麼想呢？沈伯洋對我來說就是大罷免主將和索羅斯利用的人如果他選個台北市長可以變成中道理性溫暖的船長那不就鬼也是你神也是你只要有利益有目標有方法台灣選民可以接受政治人物這樣玩弄自己我曾經離開過我愛的人不是因為不愛只是因為我不能接受他那樣對我我覺得台灣政治像愛情選民愛上的是自己的深情我只愛我自己PS分享一下剛看到的文：奴隸的悲哀不在於他的身份，而在於奴隸本身活出了幸福感，還認為主人的敵人就是自己的敵人。 顯示較少"
+    media:
+      - alt: null
+        kind: image
+        status: deterministic
+        url: "https://scontent-tpe5-1.xx.fbcdn.net/v/t39.99422-6/939671748_1968122153880950_5308495914993313316_n.png?stp=dst-jpg_tt6&cstp=mx1080x832&ctp=s1080x832&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lfzdJkEmDs4Q7kNvwEhpfwT&_nc_oc=Adp9hKnKFZDPwqFua19lzpcnUNlcAjNDOTKQg3MSl_VOKrV_1yWR6PGQG6jqmAdK9i4&_nc_zt=14&_nc_ht=scontent-tpe5-1.xx&_nc_gid=5ltsL3_rdeO1O3M91w6KJg&_nc_ss=7b3a8&oh=00_AQUExQrEgRu2BK3QGIhV0_5w3u5Cbf5Vn6Z31ZX7T65yBw&oe=6B14957A"
+      - alt: null
+        kind: image
+        status: deterministic
+        url: "https://scontent-tpe1-1.xx.fbcdn.net/v/t39.99422-6/935194776_1219920457028802_6123077485948561856_n.png?stp=dst-jpg_tt6&cstp=mx700x750&ctp=s700x750&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZSR5ctOuo24Q7kNvwHVX--T&_nc_oc=AdpkALwlEdx7sdvf8LCoVUVSHYQEntWAJyG-aX75tEAEwKfZmTAEkBkAnrMTrMrFrf4&_nc_zt=14&_nc_ht=scontent-tpe1-1.xx&_nc_gid=5ltsL3_rdeO1O3M91w6KJg&_nc_ss=7b3a8&oh=00_AQWf4MsH5KOSSZcjKHZzI0qg61jUKxH5hA1XxxLcib3Puw&oe=6B14B2A0"
+  - id: "1146941587928638"
+    author:
+      handle: leeyihsuanclaire
+      display_name: "李怡萱"
+    timestamp: "2026-12-01T02:08:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      希望可以找到自己的同路人和同溫層
+      
+      分享不想發公開文的內容和生活
+      
+      不會有穿睡衣吹頭髮的影片
+      
+      只有各種碎碎唸和自說自話
+      
+      想訂閱的可以到這裡看 https://www.facebook.com/leeyihsuanclaire/subscribenow......
+      
+      訂閱李怡萱
+    media:
+      - alt: null
+        kind: image
+        status: deterministic
+        url: "https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-1/867192563_4721413088096139_4708104940615386474_n.jpg?stp=dst-jpg_tt6&cstp=mx1785x1785&ctp=s200x200&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fe59b0&_nc_ohc=6x6tK2-wZ0kQ7kNvwHy_GbK&_nc_oc=AdrwLzNiXKGNXyEE5Tr27XK2C6LhGvDVzA4SkNFi6LR63tB_9FFWZ6CwJ5DEpeYY90k&_nc_zt=24&_nc_ht=scontent-tpe1-1.xx&_nc_gid=5ltsL3_rdeO1O3M91w6KJg&_nc_ss=7b3a8&oh=00_AQXcpzU0LNx6PFpXQ2rLAhIeDwaVQDsuNRieVPBl0iUSAQ&oe=6B14B0EC"
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1146941587928638"
+  - id: "1463988878520562"
+    author:
+      handle: chen.zhong.rong.4975
+      display_name: "陳忠榮"
+    timestamp: "2026-12-01T02:49:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      （我覺得台灣政治像愛情
+      
+      選民愛上的是自己的深情）
+      
+      這句話妳講的太實在了，個人深深覺得這就是目前我們台灣人的寫照，給妳按💯個讚
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1463988878520562"
+  - id: "3906590819483987"
+    author:
+      handle: yang.xuan.tai
+      display_name: "楊鉉台"
+    timestamp: "2026-12-01T04:11:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      間諜家家酒的設定：老婆是假的，女兒是領養的，然後老公是個大間諜。
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=3906590819483987"
+  - id: "987710640726988"
+    author:
+      handle: lin.tina.505
+      display_name: "Lin Tina"
+    timestamp: "2026-12-01T02:18:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      神明不可以褻瀆
+      
+      多愛自己倒是真的
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=987710640726988"
+  - id: "1125239243679914"
+    author:
+      handle: reinhardtlin
+      display_name: "林昶聿"
+    timestamp: "2026-12-01T02:22:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: "蔣萬安不錯呀！而且總統和首都市長本來就不要同黨比較好"
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1125239243679914"
+  - id: "1740714987630271"
+    author:
+      handle: chen.lexus
+      display_name: "麗舍陳"
+    timestamp: "2026-12-01T07:07:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: "請您理解：蔣萬安五號練習生，因為要配合部分媚俗選民的造型.....高雄柯志恩也是！這是貼近年輕選民的展演，很多選民是沒在關心政見的，洋流就是個例子"
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1740714987630271"
+  - id: "1094349886961448"
+    author:
+      handle: bmwjoy
+      display_name: "Joy Chou"
+    timestamp: "2026-12-01T06:21:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      造神但顯然選舉有效，光看這次選舉全民進黨使用去民進黨顏色的方式選舉(沒綠有橘有粉紅)，去草根性打造洋流(彷彿國民黨從前)溫暖寶寶(還埋抗中保台偉人的梗)，跟經紀公司打造舞台無異，不怪乎簡中人說台灣政治飯圈化XD
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1094349886961448"
+  - id: "1486801223549650"
+    author:
+      handle: ye.jia.quan.738508
+      display_name: "葉佳全"
+    timestamp: "2026-12-01T02:34:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      你這篇我喜歡
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1486801223549650"
+  - id: "1820588412523936"
+    author:
+      handle: li.da.wei.342045
+      display_name: "李大偉"
+    timestamp: "2026-12-01T02:40:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: "相信舉頭三尺有神明，卻敢在神明面前說謊，不就表示神明可欺？"
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1820588412523936"
+  - id: "29350475091313163"
+    author:
+      handle: stella.zhang.236862
+      display_name: "Tella Nu"
+    timestamp: "2026-12-01T03:44:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      間諜家家酒那個 奶茶差點噴出來
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=29350475091313163"
+  - id: "1192972393395074"
+    author:
+      handle: taipeiyork
+      display_name: "劉家銘"
+    timestamp: "2026-12-01T06:42:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      人間清醒
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1192972393395074"
+  - id: "1706306631201164"
+    author:
+      handle: chen.shao.fu.749744
+      display_name: "陳少甫"
+    timestamp: "2026-12-01T02:39:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: "蔣的問題只是大家不想掀開。畢竟在野所剩的不多了。蔣要嘗試進步。"
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1706306631201164"
+  - id: "2371999746966333"
+    author:
+      handle: johnson.chiu.161
+      display_name: "Johnson Chiu"
+    timestamp: "2026-12-01T02:37:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      很棒的分享，
+      
+      忠於理想，
+      
+      堅持所愛。
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=2371999746966333"
+  - id: "2172671579993791"
+    author:
+      handle: fang.ruo.yi.2025
+      display_name: "方若懿"
+    timestamp: "2026-12-01T03:41:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      超愛你這篇文章❤️❤️
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=2172671579993791"
+  - id: "28873739652328898"
+    author: "李繼林"
+    timestamp: "2026-12-01T02:23:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      頭腦有夠清晰
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=28873739652328898"
+  - id: "1189828886898120"
+    author:
+      handle: EmmaHsieh0610
+      display_name: "Emma Hsieh"
+    timestamp: "2026-12-01T10:37:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      人間清醒
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1189828886898120"
+  - id: "1183569747685650"
+    author:
+      handle: chen.yi.liu.629125
+      display_name: "陳一流"
+    timestamp: "2026-12-01T05:36:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      邏輯清楚 中肯 給讚！
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1183569747685650"
+  - id: "1978633073265089"
+    author:
+      handle: bird.chiu.1
+      display_name: "Bird Chiu"
+    timestamp: "2026-12-01T06:33:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      支持本篇🙌🙌🙌
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1978633073265089"
+  - id: "1167024359618574"
+    author:
+      handle: shi.w.ming
+      display_name: "施威名"
+    timestamp: "2026-12-01T08:17:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      王莽被黑得最慘的一回😂
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1167024359618574"
+  - id: "1126685276793623"
+    author:
+      handle: jie.e.si
+      display_name: "劉祐嘉"
+    timestamp: "2026-12-01T06:41:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl
+    text: |
+      作者說讚
+      
+      內容說的真好
+    url: "https://www.facebook.com/leeyihsuanclaire/posts/pfbid02gzX5cKkPbNWddGWwJPM8xBPpHsAbT6x9csNdfL4a4WD4ewhCS8LPmcEbAywAhQZYl?comment_id=1126685276793623"
