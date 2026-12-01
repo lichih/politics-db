@@ -152,15 +152,45 @@ sources:
     notes:
       - "黃國昌本人發布當日院會經濟組施政總質詢影片；與中央社和公報對時轉錄一致。"
 
+  - id: S013
+    source_type: primary
+    publisher: "立法院全球資訊網"
+    title: "第9屆立法委員名錄（2016-02-01至2020-01-31）"
+    url: "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1885"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "列第9屆任期及黃國昌委員。"
+
+  - id: S014
+    source_type: primary
+    publisher: "立法院全球資訊網"
+    title: "第11屆黃國昌立法委員資料"
+    url: "https://www.ly.gov.tw/Pages/List.aspx?nodeid=46832"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "立法院第11屆委員資料明載到職日期113年2月1日及辭職資訊。"
+
+  - id: S015
+    source_type: primary
+    publisher: "立法院議案關係文書"
+    title: "第11屆第4會期第19次會議：黃國昌等6位自115年2月1日起辭去立法委員"
+    url: "https://ppg.ly.gov.tw/ppg/download/agenda1/02/pdf/11/04/19/LCEWA01_110419_00188.pdf"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "立法院人事處函所載辭職生效日；2026-02-01後不再核算其第11屆第5會期。"
+
 facts:
   - id: F001
     statement: "黃國昌歷任第9屆與第11屆立委，2026年2月1日卸任；2016至2020四年、2024至2026兩年，合計12個會期。"
     status: verified
     observed_at: "2026-12-01T19:28:45+08:00"
-    source_ids: [S004, S005, S009]
-    evidence_summary: "本次任期及會期口徑依立法院屆期、所列IVOD第9及11屆和2026年初辭職實際時間；需留意第11屆並未任滿。"
+    source_ids: [S013, S014, S015]
+    evidence_summary: "立法院第9屆名錄、第11屆委員頁及正式辭職文書交叉確認任期。"
     verification_notes:
-      - "任期起迄與辭職生效日期在前次查核另有立法院名錄資料，宜補入直接的任免原始文件以確保自足。"
+      - "第11屆只計算任職至2026年1月31日止的四個完整會期，不計其後會期。"
     tags: ["黃國昌", "任期"]
 
   - id: F002
