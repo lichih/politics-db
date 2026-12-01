@@ -1,0 +1,325 @@
+session:
+  id: "2026-12-01-huang-kuochang-plenary-interpellation-audit"
+  project: Politics
+  title: "黃國昌第9屆、第11屆院會施政總質詢時間對照：個人口頭額度與額外書面質詢的區別"
+  started_at: "2026-12-01T19:25:57+08:00"
+  updated_at: "2026-12-01T19:28:45+08:00"
+  status: active
+
+topics:
+  - "黃國昌"
+  - "立法院"
+  - "院會施政總質詢"
+  - "口頭質詢"
+  - "書面質詢"
+  - "第9屆"
+  - "第11屆"
+  - "個人質詢時間30分鐘"
+  - "政治論述事實查核"
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "全國法規資料庫"
+    title: "立法院職權行使法：個人施政質詢兩議題、合計30分鐘"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020058"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "第20條涉及院會對行政院施政報告的個人質詢，最多二議題、合計不逾30分鐘；分兩議題每題不逾15分鐘。"
+      - "此處只核算個人施政口頭質詢，與委員會詢答或官員承諾日後書面答覆完全不同。"
+
+  - id: S002
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2019-03-12 第9屆第7會期黃國昌院會個人施政質詢"
+    url: "https://ivod.ly.gov.tw/Demand/ListCommittee/ListVideo/19/2019-03-12?page=1"
+    published_at: "2019-03-12"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方列表載委員黃國昌、院會、第9屆第7會期、16:33:22至16:49:19、影片15分57秒；會議事由為對行政院院長施政報告繼續質詢。"
+
+  - id: S003
+    source_type: primary
+    publisher: "立法院公報"
+    title: "第9屆第7會期2019-03-15院會司法及法制組施政總質詢"
+    url: "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/108/22/LCIDC01_1082201.pdf"
+    published_at: "2019-03-15"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "公報記載黃國昌在個人質詢司法及法制組提出施政質詢；此前查核的當日IVOD單段約16分鐘。"
+      - "當日IVOD片段尚未取得可直接定位的片段網址，因此影片精確秒數保留近似。"
+
+  - id: S004
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2024-02-20 第11屆第1會期黃國昌院會施政質詢"
+    url: "https://ivod.ly.gov.tw/Play/Clip/1M/149112"
+    published_at: "2024-02-20"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方列11:28:30至11:59:27，影片長度30分57秒；會議事由為行政院長施政方針及施政報告並備質詢。"
+
+  - id: S005
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2024-09-20 第11屆第2會期黃國昌院會施政質詢"
+    url: "https://ivod.ly.gov.tw/Play/Clip/1M/154858"
+    published_at: "2024-09-20"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方列15:04:16至15:35:09，影片長度30分53秒；會議事由為行政院長施政報告並備質詢。"
+
+  - id: S006
+    source_type: secondary
+    publisher: "國會在幹嘛（引用立法院IVOD與公報）"
+    title: "2025-04-25 黃國昌院會經濟組施政質詢（IVOD 160685）"
+    url: "https://openlawmaker.org/s/160685"
+    published_at: "2025-04-25"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "具體會議為第11屆第3會期第9次院會，引用原始IVOD片段ID 160685，顯示口頭問答至約15分鐘。"
+      - "本次直接讀取官方片段https://ivod.ly.gov.tw/Play/Clip/1M/160685返回存取錯誤，故以可閱讀的公報對時轉錄、中央社報導、黃國昌本人當日公開影音交叉核對。"
+
+  - id: S007
+    source_type: secondary
+    publisher: "中央社"
+    title: "黃國昌指安控國家隊變中國貼牌隊 卓榮泰允2週內徹查"
+    url: "https://www.cna.com.tw/news/aipl/202504250305.aspx"
+    published_at: "2025-04-25"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "獨立新聞確認2025-04-25黃國昌當天確實在院會對行政院長進行施政總質詢。"
+
+  - id: S008
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2025-05-06 第11屆第3會期黃國昌院會司法及法制組施政質詢"
+    url: "https://ivod.ly.gov.tw/Play/Clip/1M/160962"
+    published_at: "2025-05-06"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方列11:41:13至11:56:49，影片15分36秒；與同會期4月25日另組口頭質詢形成二議題對照。"
+
+  - id: S009
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2025-10-14 第11屆第4會期黃國昌院會施政質詢"
+    url: "https://ivod.ly.gov.tw/Play/Clip/1M/164073"
+    published_at: "2025-10-14"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方列10:33:54至11:05:15，影片31分21秒；會議事由為對行政院長施政報告繼續質詢。"
+
+  - id: S010
+    source_type: primary
+    publisher: "立法院議事轉播 IVOD"
+    title: "2017-10-20 第9屆第4會期院會影片"
+    url: "https://ivod.ly.gov.tw/Demand/ListCommittee/ListVideo/19/2017-10-20?page=1"
+    published_at: "2017-10-20"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "前輪查核曾找到黃國昌院會單段14分24秒；未完成同會期其他議題組別與加總，本次將此作為待複核線索，不當作已證明整會期只用14分鐘。"
+
+  - id: S011
+    source_type: primary
+    publisher: "Threads 原始留言"
+    title: "2026-12-01 網友主張黃國昌過去也曾使用書面質詢"
+    url: "https://www.threads.com/@seirios1978/post/DgZnoa_oyNw"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "原留言未附具體屆期、會期、日期或院會議事紀錄；不能單憑陳述確定所稱書面質詢的程序類型。"
+
+  - id: S012
+    source_type: primary
+    publisher: "黃國昌 YouTube"
+    title: "2025-04-25 黃國昌院會經濟組總質詢影片"
+    url: "https://www.youtube.com/watch?v=ho3maxqMwdk"
+    published_at: "2025-04-25"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "黃國昌本人發布當日院會經濟組施政總質詢影片；與中央社和公報對時轉錄一致。"
+
+  - id: S013
+    source_type: primary
+    publisher: "立法院全球資訊網"
+    title: "第9屆立法委員名錄（2016-02-01至2020-01-31）"
+    url: "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1885"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "列第9屆任期及黃國昌委員。"
+
+  - id: S014
+    source_type: primary
+    publisher: "立法院全球資訊網"
+    title: "第11屆黃國昌立法委員資料"
+    url: "https://www.ly.gov.tw/Pages/List.aspx?nodeid=46832"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "立法院第11屆委員資料明載到職日期113年2月1日及辭職資訊。"
+
+  - id: S015
+    source_type: primary
+    publisher: "立法院議案關係文書"
+    title: "第11屆第4會期第19次會議：黃國昌等6位自115年2月1日起辭去立法委員"
+    url: "https://ppg.ly.gov.tw/ppg/download/agenda1/02/pdf/11/04/19/LCEWA01_110419_00188.pdf"
+    observed_at: "2026-12-01T19:28:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "立法院人事處函所載辭職生效日；2026-02-01後不再核算其第11屆第5會期。"
+
+facts:
+  - id: F001
+    statement: "黃國昌歷任第9屆與第11屆立委，2026年2月1日卸任；2016至2020四年、2024至2026兩年，合計12個會期。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S013, S014, S015]
+    evidence_summary: "立法院第9屆名錄、第11屆委員頁及正式辭職文書交叉確認任期。"
+    verification_notes:
+      - "第11屆只計算任職至2026年1月31日止的四個完整會期，不計其後會期。"
+    tags: ["黃國昌", "任期"]
+
+  - id: F002
+    statement: "2019年第9屆第7會期，黃國昌至少有3月12日與3月15日兩次各約15分鐘的院會個人施政口頭質詢，不能只看3月15日而認定他只使用15分鐘。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S002, S003]
+    evidence_summary: "3月12日官方IVOD片段15分57秒；3月15日官方公報載司法及法制組口頭質詢；兩者屬同會期不同質詢日。"
+    verification_notes:
+      - "IVOD片段時長含程序轉換時間，應以約兩段15分鐘稱之，不把15分57秒直接當成法定口頭額度精確使用秒數。"
+    tags: ["第9屆第7會期", "2019", "兩個議題"]
+
+  - id: F003
+    statement: "2024年第11屆第1會期，黃國昌2月20日參加院會施政口頭質詢，官方影片長度30分57秒。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S004]
+    evidence_summary: "IVOD官方原始記錄有日期、會期、姓名、起訖與影片時長。"
+    tags: ["第11屆第1會期", "口頭質詢"]
+
+  - id: F004
+    statement: "2024年第11屆第2會期，黃國昌9月20日參加院會施政口頭質詢，官方影片長度30分53秒。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S005]
+    evidence_summary: "IVOD官方原始記錄有日期、會期、姓名、起訖與影片時長。"
+    tags: ["第11屆第2會期", "口頭質詢"]
+
+  - id: F005
+    statement: "2025年第11屆第3會期，黃國昌4月25日與5月6日分別進行院會施政口頭質詢，兩個議題各約15分鐘。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S006, S007, S008, S012]
+    evidence_summary: "4月25日為經濟組院會施政總質詢，公報對時轉錄與新聞及本人影片吻合；5月6日官方IVOD為司法及法制組15分36秒。"
+    verification_notes:
+      - "4月25日官方IVOD片段直接讀取曾失敗；保留具體片段ID 160685供再驗證。"
+    tags: ["第11屆第3會期", "兩個議題"]
+
+  - id: F006
+    statement: "2025年第11屆第4會期，黃國昌10月14日參加院會施政口頭質詢，官方影片長度31分21秒。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S009]
+    evidence_summary: "IVOD官方原始記錄有日期、會期、姓名、起訖與影片時長。"
+    tags: ["第11屆第4會期", "口頭質詢"]
+
+  - id: F007
+    statement: "2026年12月1日Threads網友主張『黃國昌自己都曾經用過書面質詢』，但未提出具體同類院會施政總質詢場次。"
+    status: verified
+    observed_at: "2026-12-01T19:28:45+08:00"
+    source_ids: [S011]
+    evidence_summary: "記錄公開原始留言文字及其缺少具體日期、會期的事實；不因未舉證而判定黃從未書面質詢。"
+    tags: ["待查", "Threads", "原始主張"]
+
+claims:
+  - id: C001
+    statement: "黃國昌第11屆任內四個會期均有使用約30分鐘的院會個人施政口頭質詢紀錄。"
+    status: supported
+    supports: [F003, F004, F005, F006]
+    contradicts: []
+    related_facts: [F002]
+    reasoning_notes: "兩個會期單段約30分鐘，另一會期兩段各約15分鐘，第四會期單段約30分鐘。這是第11屆四會期的部分完整核對成果，並非第9屆八會期全數結論。"
+
+  - id: C002
+    statement: "黃國昌兩屆任內共12個會期，全部都曾用滿院會施政總質詢30分鐘。"
+    status: unresolved
+    supports: [F002, F003, F004, F005, F006]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "已核對5個會期支持此方向，但第9屆其餘7個會期尚未逐會期完成口頭/書面類型、議題總數與總分鐘數查核；不可從5個會期外推為12個都已證實。"
+
+  - id: C003
+    statement: "黃國昌曾在院會施政總質詢使用書面質詢，因而代表他當會期放棄了口頭質詢的30分鐘。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F007, F003, F004, F005, F006]
+    reasoning_notes: "『有額外書面質詢』與『用書面取代口頭質詢額度』不是相同命題。即使以後找到黃曾提交書面，也須查明該會期口頭是否已用滿，再判定是否真屬替代。"
+
+  - id: C004
+    statement: "2017年第9屆第4會期因為找到一段14分24秒IVOD，即可推定該會期黃國昌只使用14分24秒而沒有用滿。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "單段影片不能代表整個會期；需查所有議題及日期。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-01T19:28:45+08:00"
+    platform: web
+    query: "site:ivod.ly.gov.tw 黃國昌 2024-02-20 2024-09-20 2025-04-25 2025-05-06 2025-10-14"
+    scope: "立法院IVOD原始片段、中央社、OpenLawmaker對照"
+    result: found
+    notes: "第11屆四會期各取得約30分鐘口頭或兩段15分鐘的證據。"
+
+  - id: Q002
+    observed_at: "2026-12-01T19:28:45+08:00"
+    platform: web
+    query: "黃國昌 2019-03-12 2019-03-15 院會施政總質詢"
+    scope: "立法院IVOD / 公報"
+    result: found
+    notes: "確認同會期兩個日期分別口頭質詢，不以單段15分鐘誤判整個會期。"
+
+  - id: Q003
+    observed_at: "2026-12-01T19:28:45+08:00"
+    platform: web
+    query: "黃國昌 第9屆 2016 2017 2018 2019 各會期 施政總質詢 30分鐘"
+    scope: "公開IVOD及可索引公報"
+    result: partial
+    notes: "本輪補查部分2017、2019資料，但尚未完整覆蓋第9屆八個會期；其他七個會期是模型尚未完成查核，不是客觀無證據。"
+
+  - id: Q004
+    observed_at: "2026-12-01T19:28:45+08:00"
+    platform: web
+    query: "黃國昌 院會施政總質詢 書面質詢 具體會期"
+    scope: "公開搜尋及Threads留言"
+    result: partial
+    notes: "原始Threads留言未提供具體場次，本輪沒有取得可確認其屬院會施政總質詢改書面的例子；不等於絕對不存在。"
+
+promotion:
+  cases: []
+  comparators:
+    - proposed: "2026-12-01-legislative-interpellation-dpp-practice"
+  research: []
+
+notes:
+  - "將本session與既有 sessions/2026-12-01-legislative-interpellation-dpp-practice/evidence.yaml 對照閱讀。"
+  - "黃國昌第11屆四會期：2024-02-20=30:57、2024-09-20=30:53、2025-04-25與2025-05-06各約15分、2025-10-14=31:21；影片長度不是法定額度精確使用分鐘數。"
+  - "2019年第9屆第7會期也有3月12日與15日兩個口頭議題；其餘第9屆七會期尚未完成全面核實。"
+  - "『使用書面質詢』應先判別院會、委員會、書面追問或官員事後書面答覆，再判斷是否取代法定口頭額度。"
+  - "研究上的主觀未知，不得表述為證據不存在；單次搜尋未找到黃國昌書面質詢不能宣稱從未提出。"
