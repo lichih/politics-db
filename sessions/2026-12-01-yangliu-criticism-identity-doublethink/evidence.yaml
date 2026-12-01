@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流謝票「問題在對方」與李怡萱政治評論：歷史宣傳類比、服從機制及 AI 查核責任",
     "started_at": "2026-12-01T22:50:30+08:00",
-    "updated_at": "2026-12-01T23:17:00+08:00",
+    "updated_at": "2026-12-01T23:14:22+08:00",
     "status": "active"
   },
   "topics": [
@@ -133,7 +133,7 @@
       "source_type": "primary",
       "publisher": "Q塔 Queenta Facebook（使用者提供之截圖）",
       "title": "2026-11-28 選後評論「不是沈伯洋不夠好，而是人民的水準跟不上」",
-      "published_at": "2026-11-28（依2026-11-29新聞報導為前晚發文；原文精確時刻待核）",
+      "published_at": "2026-11-28",
       "observed_at": "2026-12-01T23:11:00+08:00",
       "retrieval_status": "reachable",
       "notes": [
@@ -191,7 +191,7 @@
       "title": "2026-11-30 反諷 Q塔對沈伯洋支持者／台北選民水準之評價",
       "url": "https://www.facebook.com/rossfeingold.international/posts/pfbid02emKiKLFuVTB1nHGrSG6u8WFzUWemdW2j3oBC1Mz5k1W8kbf8V3ZjdipqMvs7HFeNl",
       "published_at": "2026-11-30T23:49:00+08:00",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "retrieval_status": "reachable",
       "notes": [
         "使用者 supplied deterministic capture，captured_at 2026-12-01T15:11:05.184Z，並由已開啟 Facebook tab 直接比對根貼文。",
@@ -207,7 +207,7 @@
       "title": "這次選舉的競選攻擊策略──蔣萬安與沈伯洋究竟在爭什麼？",
       "url": "https://www.mirrordaily.news/story/99636",
       "published_at": "2026-11-25T06:30:00+08:00",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "retrieval_status": "reachable",
       "notes": [
         "作者依 2026/9/29 至 11/19 公開發言及事件紀錄辨識 148 筆負面攻擊：蔣陣營79、沈陣營69；涵蓋候選人、競辦及相關助選者，不能全部視為候選人個人說的話。",
@@ -222,7 +222,7 @@
       "title": "萬安拉警報？沈伯洋轟蔣「拒不認錯」：他心繫2028總統位",
       "url": "https://news.tvbs.com.tw/politics/4021486",
       "published_at": "2026-09-13T09:45:00+08:00",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "retrieval_status": "reachable",
       "notes": [
         "報導沈伯洋接受廣播《台灣羚聲》訪談，質疑蔣萬安不檢討、不認錯，並推論對方因有意 2028 總統選舉而將爭議壓下去。",
@@ -450,7 +450,7 @@
       "id": "F013",
       "statement": "方恩格 11/30 Facebook 以 781,000／665,000 票的概數反諷 Q塔的「選民水準跟不上」，並問支持者是否要搬去其他 11 個「有水準」縣市。",
       "status": "verified",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "source_ids": [
         "S012",
         "S011"
@@ -470,7 +470,7 @@
       "id": "F014",
       "statement": "2026/11/25 鏡報評論作者整理 9/29～11/19 選戰公開攻防，辨識沈陣營 69 筆、蔣陣營 79 筆負面攻擊（兩陣營共 148 筆）。",
       "status": "verified",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "source_ids": [
         "S013"
       ],
@@ -488,7 +488,7 @@
       "id": "F015",
       "statement": "2026/9/13 TVBS 報導沈伯洋在專訪中批評蔣萬安不喜歡認錯，並推論其心繫 2028 總統選舉而可能壓下市政爭議。",
       "status": "verified",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "source_ids": [
         "S014"
       ],
@@ -506,7 +506,7 @@
       "id": "F016",
       "statement": "方恩格貼文下可見有人直接質疑 Q塔的『正面溫暖、不回擊只防守』，也有留言以人身辱罵替代證據論證。",
       "status": "verified",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "source_ids": [
         "S012"
       ],
@@ -789,7 +789,7 @@
     },
     {
       "id": "Q009",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "platform": "Browser / Facebook open tab",
       "query": "https://www.facebook.com/rossfeingold.international/posts/pfbid02emKiKLFuVTB1nHGrSG6u8WFzUWemdW2j3oBC1Mz5k1W8kbf8V3ZjdipqMvs7HFeNl",
       "scope": "使用者提供 URL，優先讀取目前已開啟的 Facebook 頁面",
@@ -798,7 +798,7 @@
     },
     {
       "id": "Q010",
-      "observed_at": "2026-12-01T23:17:00+08:00",
+      "observed_at": "2026-12-01T23:14:22+08:00",
       "platform": "web",
       "query": "2026 倪世傑 鏡報 蔣萬安 沈伯洋 148筆 79 69 負面攻擊 2026/9/29-11/19；沈 2026/9/13 2028 總統位",
       "scope": "2026/11/25 鏡報研究評論；2026/9/13 TVBS 訪談新聞",
