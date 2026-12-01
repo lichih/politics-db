@@ -1,0 +1,56 @@
+# 原始內容：Facebook deterministic capture（使用者 2026-12-01 轉入對話）
+# 記錄用途：保存發言及同時間可見留言，不作留言真實性、代表性或作者認同之推定
+url: https://www.facebook.com/rossfeingold.international/posts/pfbid02emKiKLFuVTB1nHGrSG6u8WFzUWemdW2j3oBC1Mz5k1W8kbf8V3ZjdipqMvs7HFeNl
+platform: facebook
+captured_at: "2026-12-01T15:11:05.184Z"
+root:
+  id: pfbid02emKiKLFuVTB1nHGrSG6u8WFzUWemdW2j3oBC1Mz5k1W8kbf8V3ZjdipqMvs7HFeNl
+  author_handle: rossfeingold.international
+  author_display_name: "Ross Feingold on International Politics 國際政治觀察家 方恩格律師"
+  timestamp: "2026-11-30T15:49:00.000Z"
+  text: "原來，#台北市 781,000選民水準跟不上 #沈伯洋，只跟得上 蔣萬安。665,000跟得上沈伯洋水準的選民，會想搬去11個選民有水準的縣市嗎?38,000追蹤她的網民，水準應該非常高。"
+  media:
+    image_url: "https://scontent-sin11-2.xx.fbcdn.net/v/t39.99422-6/923185202_1465190768378425_3368920159424522606_n.png?stp=dst-jpg_tt6&cstp=mx960x1263&ctp=s960x1263&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sxOJ8cmZQ2cQ7kNvwFWBUNN&_nc_oc=AdpITiaj8EN1XPYb0BwKpQs4vBaSxQXBzNY512wDpWr0mR68KNzhyIAZWtGsJaPuXOs&_nc_zt=14&_nc_ht=scontent-sin11-2.xx&_nc_gid=SWRp9ROc_dl9VMjNjF6w8Q&_nc_ss=7b3a8&oh=00_AQUZhNhGS9o052EVATRtcSRZNUaTR4A2HuoW1KTPaQPBHg&oe=6B14A72E"
+comments:
+  - id: "1811664160046423"
+    author: "吳小喬"
+    timestamp: "2026-11-30T16:09:00.000Z"
+    text: "台灣竟然這麼多sb"
+  - id: "1155796854034136"
+    author: "Yang Mien"
+    timestamp: "2026-11-30T17:17:00.000Z"
+    text: "這Q塔是個傻婢"
+  - id: "1037628342725329"
+    author: "Koki Chen"
+    timestamp: "2026-12-01T02:19:00.000Z"
+    text: "哪來的智x啊"
+  - id: "28233162762960156"
+    author: "Don Di"
+    timestamp: "2026-12-01T04:28:00.000Z"
+    text: "世界怎麼跟的上台灣2.0"
+  - id: "4677986415751517"
+    author: "Donald Wen"
+    timestamp: "2026-12-01T00:40:00.000Z"
+    text: "那來的Q智障"
+  - id: "1470082981151437"
+    author: "Justin Wu"
+    timestamp: "2026-11-30T16:23:00.000Z"
+    text: "攻擊成這樣還說沒有真的想吐"
+  - id: "2116700502384776"
+    author: "Mark Lin"
+    timestamp: "2026-11-30T22:35:00.000Z"
+    text: "我是大學教授，我就是她口中沒水準那個，那請問她為什麼不是大學教授"
+  - id: "1164325862749445"
+    author: "Ebba Pan"
+    timestamp: "2026-11-30T19:23:00.000Z"
+    text: "正面溫暖？？ 不回擊只防守？？\n\n我們是在不同時空嗎🫠🫠🫠"
+  - id: "1510957920957008"
+    author: "Pinkdaddy Chen"
+    timestamp: "2026-11-30T22:06:00.000Z"
+    text: "感受到媒體洗腦的力量，難怪綠圾黨的支持者鐵到不行！！！"
+  - id: "2326075515455400"
+    author: "TJ Kao"
+    timestamp: "2026-11-30T22:25:00.000Z"
+    text: "如果沈這麼好，那就出來選總統吧！"
+# 補註：頁面 2026-12-01 由已開啟的 browser tab 再查得根貼文同一內容。
+# 原始 Q塔 圖像 SHA-256=b7aceb093385ba1b76b2808a5a4c4fe1de5d6f3df0b72865ee982ac0258271f8，位元組尚未入庫。
