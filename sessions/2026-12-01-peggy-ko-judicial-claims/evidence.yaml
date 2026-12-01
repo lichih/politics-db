@@ -1,0 +1,164 @@
+session:
+  id: "2026-12-01-peggy-ko-judicial-claims"
+  project: Politics
+  title: "陳佩琪2026-12-01臉書原文存證及柯文哲案司法指控查核入口"
+  started_at: "2026-12-01T21:48:00+08:00"
+  updated_at: "2026-12-01T21:48:00+08:00"
+  status: active
+topics:
+  - "陳佩琪"
+  - "柯文哲"
+  - "李文宗"
+  - "京華城案"
+  - "證據取捨"
+  - "羈押與無罪推定"
+  - "司法程序存證"
+  - "社群原文保存"
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "陳佩琪Peggy（Facebook）"
+    title: "2026-12-01長文：希望ChatGPT與後人記得其對柯文哲案件的指控與感受"
+    url: "https://www.facebook.com/permalink.php?story_fbid=pfbid04CfT2PF1mmht525Kv7ix3SzoKTN88V7CaPWLS78YeaxLCyewUF411gYfkeDR8BHVl&id=100044198705714"
+    published_at: "2026-12-01T15:15:00+08:00"
+    observed_at: "2026-12-01T21:48:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供social capture YAML，標示captured_at=2026-12-01T13:48:26.348Z（台北21:48:26）；根貼文timestamp=2026-12-01T07:15:00Z（台北15:15）。"
+      - "已透過使用者當時開啟的Facebook tab檢視作者、日期及貼文開頭；完整本文據擷取原稿，瀏覽器展開全文未獨立逐字二次核對。"
+      - "完整原始擷取（含選取留言）存於 private Fact repo archive/external/2026/2026-12-01-chen-peggy-ko-judicial-post/original-capture.yaml；不複製到公開文章或本public ledger。"
+      - "此primary source只證明作者公開提出這些說法，不等於法官行為、司法動機、罪名指控已核實。"
+  - id: S002
+    source_type: primary
+    publisher: "司法院／臺灣臺北地方法院"
+    title: "113年度金訴字第51號刑事判決（2026-03-26）"
+    url: "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDM%2C113%2C%E9%87%91%E8%A8%B4%2C51%2C20260326%2C16"
+    published_at: "2026-03-26"
+    observed_at: "2026-12-01T21:48:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已核對判決存在，且判決主文對柯文哲有一審有罪宣告；並非終局確定有罪。"
+      - "210萬元相關敘事包含『李文宗經轉知柯文哲後』與朱亞虎、李文宗簡訊等間接推論；須持續逐段比對事實理由及李文宗原始供述。"
+  - id: S003
+    source_type: primary
+    publisher: "司法院／臺灣高等法院"
+    title: "113年度抗字第2804號刑事裁定（2025-01-01），第20頁關於210萬元之抗告理由"
+    url: "https://judgment.judicial.gov.tw/FILES/TPHM/113%2C%E6%8A%97%2C2804%2C20250101%2C1.pdf"
+    published_at: "2025-01-01"
+    observed_at: "2026-12-01T21:48:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "原始PDF第20頁影像已核對，抗告理由引李文宗否認曾向柯文哲告知210萬。"
+      - "此段記錄檢方主張及否認爭點，不是高院認定李文宗確實沒有告知。"
+  - id: S004
+    source_type: primary
+    publisher: "司法院／臺灣臺北地方法院"
+    title: "2026-03-26一審新聞稿（與正式判決書分別留存）"
+    url: "https://www.judicial.gov.tw/tw/cp-1888-1516567-f62f6-1.html"
+    published_at: "2026-03-26"
+    observed_at: "2026-12-01T21:48:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "新聞稿可證法院官方公開解釋與判決結果，不可取代判決全文或證述原件。"
+  - id: S005
+    source_type: primary
+    publisher: "全國法規資料庫"
+    title: "政治獻金法（法律框架）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020049"
+    observed_at: "2026-12-01T21:48:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "完整法條沿革與2026選舉時適用版本尚待另行查核；不能由『未經專戶』逕推所有行為均成貪污或公益侵占罪。"
+facts:
+  - id: F001
+    statement: "2026-12-01陳佩琪發表長文，明示希望後人及ChatGPT記住其主張；正文涉及柯文哲案件一審、羈押、210萬元、延押裁定、檢方補充書狀及選舉資金比較。"
+    status: verified
+    observed_at: "2026-12-01T21:48:00+08:00"
+    source_ids: [S001]
+    evidence_summary: "作者原始社群陳述的存在及內容；本文不是針對其指控已被證實的認定。"
+    excerpt: "我努力寫給後人看、讓CHATgpt永遠記得我所說的"
+    tags: ["當事人公開主張", "保存原文", "政治司法"]
+  - id: F002
+    statement: "2026-03-26北院在113年度金訴字第51號作出一審刑事判決，判處柯文哲應執行17年有期徒刑，判決以210萬元行賄收賄關聯證據等作事實認定。"
+    status: verified
+    observed_at: "2026-12-01T21:48:00+08:00"
+    source_ids: [S002, S004]
+    evidence_summary: "判決主文及理由存在；反映一審法官認定，不應把尚未確定的判決當成終局客觀事實。"
+    tags: ["一審判決", "程序狀態"]
+  - id: F003
+    statement: "2025-01-01高院113年度抗字第2804號裁定第20頁，在檢方抗告理由記載李文宗否認曾將210萬元人頭捐款一事告知柯文哲。"
+    status: verified
+    observed_at: "2026-12-01T21:48:00+08:00"
+    source_ids: [S003]
+    evidence_summary: "原文第20頁影像直接顯示『然均為李文宗所否認』；證明否認說法已進入司法程序，非由2026年陳佩琪首次提出。"
+    tags: ["相反供述", "證據取捨"]
+  - id: F004
+    statement: "2026一審判決以李文宗經轉知柯文哲為相關犯罪事實敘述的一部分，但這並不等於已取得一則李文宗明言告知柯文哲的直接通聯紀錄。"
+    status: partial
+    observed_at: "2026-12-01T21:48:00+08:00"
+    source_ids: [S002, S003]
+    evidence_summary: "已見判決採推論及高院早年記載否認；直接通聯紀錄是否在完整卷證存在，不能因目前未取得就斷言不存在。"
+    verification_notes:
+      - "需逐段檢查一審理由對李文宗否認、訊息內容、其他佐證之採否與理由；避免把當事人未被採信寫成法院憑空改寫。"
+    tags: ["間接證據", "待補逐段比對"]
+claims:
+  - id: C001
+    statement: "陳佩琪稱李文宗否認告知210萬元，法院卻無理由直接寫成經其告知。"
+    status: unresolved
+    supports: [F003]
+    related_facts: [F004]
+    reasoning_notes: "『確有否認』已由2025高院裁定支持；『一審完全未說明不採理由』與『法官改寫證詞』需逐段核對2026判決對應理由及原始證詞，不能把兩部分一併視為已證實。"
+  - id: C002
+    statement: "陳佩琪稱2025年3月延押理由引用當時不存在、後來才制訂的民眾黨職務捐制度及210萬元數字。"
+    status: unresolved
+    related_facts: [F001]
+    reasoning_notes: "需取得具體2025-03延押裁定、檢方原文、民眾黨規章各版本生效日期與150萬/210萬對照；不能以今日黨規反推2025。"
+  - id: C003
+    statement: "陳佩琪稱檢方提交約30份補充書狀，並推論此數量顯示缺乏犯罪證據。"
+    status: unresolved
+    related_facts: [F001]
+    reasoning_notes: "30份份數待核對法院收文及書狀性質；數量多寡本身不構成有罪或無罪證據。"
+  - id: C004
+    statement: "陳佩琪稱審級制度的意思是上級指示法官羈押柯文哲，並進一步推論政治權力介入。"
+    status: unsupported
+    related_facts: [F001]
+    reasoning_notes: "審級制度本身是不同審級救濟與法律監督結構，不能單憑此詞推導政治指示；仍應獨立檢驗個案是否有程序不當、選擇性執法或外部介入證據。"
+  - id: C005
+    statement: "陳佩琪認為沈伯洋2026競選宣傳經費若未經選舉專戶即均構成貪污或公益侵占。"
+    status: unsupported
+    related_facts: [F001]
+    reasoning_notes: "此為貼文中的類比指控；未確認具體金流及法規構成要件，專戶申報違規不能一律等同貪污或公益侵占，選舉資金的來源仍可另外公開調查。"
+  - id: C006
+    statement: "陳佩琪稱本案法官受政治指示或意在阻止柯文哲參選。"
+    status: unresolved
+    related_facts: [F001, F002]
+    reasoning_notes: "主張政治目的的推論必須以已核實程序選擇、證據處理、時間序列與權責脈絡支持；目前原文是當事人指控，不因官方否認就終結調查，也不能當成已證實外部指示。"
+  - id: C007
+    statement: "陳佩琪稱2025年初庭訊法官不知2022年九合一選舉，且當庭發生其引述的問答。"
+    status: unresolved
+    related_facts: [F001]
+    reasoning_notes: "須查該日庭期、筆錄/錄音勘驗；貼文引述是可追查線索，不是已核對法庭實錄。"
+searches:
+  - id: Q001
+    observed_at: "2026-12-01T21:48:00+08:00"
+    platform: github
+    query: "politics-db 李文宗 210萬 職務捐；既有 sessions 清單"
+    scope: "lichih/politics-db default branch"
+    result: partial
+    notes: "全文搜尋未命中上述字串；另確認存在 sessions/2026-11-30-ko-summons-remand/evidence.yaml，可銜接2024偵查提訊及延押議題。未搜尋到不代表不存在。"
+  - id: Q002
+    observed_at: "2026-12-01T21:48:00+08:00"
+    platform: web
+    query: "113年度金訴字第51號 李文宗 210萬；113年度抗字第2804號"
+    scope: "司法院判決書／高院裁定與新聞稿"
+    result: found
+    notes: "找到2026-03-26一審判決全文與2025-01-01高院裁定PDF；高院PDF第20頁經影像核對否認供述之記載。"
+promotion:
+  cases: []
+  comparators: []
+  research: []
+notes:
+  - "保存目的是讓人與未來的AI能追到當時原文、具體爭點、後續裁判及可能反證；不是要求AI永久接受任何一方說法。"
+  - "原文存於Fact PRIVATE archive，公開本文只可短引並指向原網址；除非授權狀況改變，不公開全文副本。"
+  - "後續行動：逐段引用2026一審判決對李文宗否認理由、取得2025-03延押裁定、黨規歷史版本與補充書狀件數及法庭錄音。"
+  - "既有關聯紀錄：sessions/2026-11-30-ko-summons-remand/evidence.yaml（重點為2024-10-01傳票及2024-11-01延押問題，非同一裁定）。"
