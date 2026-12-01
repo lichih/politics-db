@@ -1,0 +1,373 @@
+session:
+  id: "2026-12-01-legislative-interpellation-dpp-practice"
+  project: Politics
+  title: "施政總質詢口頭與書面安排：民進黨團縮時慣例及2026年12月1日沈伯洋、蘇巧慧爭議"
+  started_at: "2026-12-01T13:10:40+08:00"
+  updated_at: "2026-12-01T13:12:06+08:00"
+  status: active
+
+topics:
+  - "立法院"
+  - "院會施政總質詢"
+  - "民進黨黨團"
+  - "口頭質詢"
+  - "書面質詢"
+  - "沈伯洋"
+  - "蘇巧慧"
+  - "王美惠"
+  - "黃國昌"
+  - "質詢時間減半"
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "全國法規資料庫"
+    title: "立法院職權行使法第18至23條"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020058"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "第18條規範口頭質詢即問即答；第20條個人質詢最多二議題，總詢答不逾30分鐘、二議題各不逾15分鐘。"
+      - "第19條另定政黨質詢；不應將政黨質詢、個人質詢、委員會詢答混為一談。"
+      - "法條未要求立委只能一組口頭、一組書面。"
+
+  - id: S002
+    source_type: secondary
+    publisher: "中央社"
+    title: "讓執政團隊專心防疫 民進黨團擬縮短成員質詢時間"
+    url: "https://www.cna.com.tw/news/aipl/202002190056.aspx"
+    published_at: "2020-02-19"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "時任民進黨團幹事長鄭運鵬受訪，表示將建議黨團成員將施政總質詢30分鐘縮為15分鐘，理由為讓行政團隊專心防疫。"
+      - "這是當時公開提出的建議，不等於已獨立證實提案獲通過或每人均照辦。"
+
+  - id: S003
+    source_type: secondary
+    publisher: "太報"
+    title: "改書面質詢遭諷「綠色巨嬰」！林楚茵反擊是藍色恐懼 王世堅籲時間減半可檢討"
+    url: "https://dev.taisounds.news/news/content/71/115782"
+    published_at: "2024-03-22"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導把執政黨立委質詢時間減半描述為長期黨團慣例。"
+      - "王世堅當日公開反對質詢時間減半，表示質詢權不能自我放棄。"
+      - "同日報導有七名綠委採書面質詢，對改書面有不同政治解釋。"
+
+  - id: S004
+    source_type: secondary
+    publisher: "NOWnews"
+    title: "加快立院開會速度！綠委出招不只質詢時間砍半 今高達8人改書面"
+    url: "https://www.nownews.com/news/6550278"
+    published_at: "2024-10-11"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導稱2024年第二會期民進黨團曾向議事處表達政黨質詢只用15分鐘的安排。"
+      - "報導2024-10-11經濟組有八名民進黨立委改書面：邱志偉、莊瑞雄、賴瑞隆、陳亭妃、吳琪銘、張雅琳、陳俊宇、劉建國。"
+      - "此來源對黨團與議事處互動屬媒體採訪結果，尚未取得該次黨團決議與議事處原始來文。"
+
+  - id: S005
+    source_type: primary
+    publisher: "立法院全球資訊網"
+    title: "115年12月1日第11屆第6會期第8次會議院會發言名單"
+    url: "https://www.ly.gov.tw/Pages/MeetInfo.aspx?InfoType=speakers&nodeid=45028"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "當日兩議題組共有19筆質詢安排，內政組蘇巧慧及外交國防組沈伯洋註記（書面）；其餘17筆沒有書面標示。"
+      - "同一名單黃仁內政組、外交國防組各有一筆15分鐘口頭安排；高金素梅列30分鐘。"
+      - "公開發言名單不包含原始登記時間與變更歷史，不能用來確認何時改書面。"
+
+  - id: S006
+    source_type: primary
+    publisher: "黃國昌 Facebook"
+    title: "2026-12-01 黃國昌對施政總質詢名單之批評"
+    url: "https://www.facebook.com/kcfor2016/posts/pfbid02auDxoTYNUYUJnSyYbWMycdAeMVJ7o1Y3uTfrtNN8wtYsnkfZDHhMhyGFe295yMbel"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "直接貼出12月1日施政總質詢順序，以王美惠當日仍列現場質詢，對比沈伯洋、蘇巧慧改書面。"
+      - "其『忘了還在領立委薪水』為政治評價，不宜視作已確認的主觀動機。"
+
+  - id: S007
+    source_type: primary
+    publisher: "黃國昌 Facebook"
+    title: "2026-12-01 黃國昌續批書面質詢，附沈伯洋回應截圖"
+    url: "https://www.facebook.com/kcfor2016/posts/pfbid03ezY1cNNYQxL88w6e7r5cWBvBxZACKBNZhFdFSvgF7MLmgbhcw5dk3NZwxSaF2Ccl"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "黃主張書面質詢通常與偷懶或外務有關，這是經驗與動機概括主張，非單靠名單可證。"
+      - "附沈伯洋所稱『一個委員會相關的書面，一個委員會相關的口頭』及『我的口頭在12月中』之回覆截圖；截圖為對方轉貼，尚非沈原貼文直接連結。"
+
+  - id: S008
+    source_type: primary
+    publisher: "林佳瑋 Facebook"
+    title: "2026-12-01 林佳瑋談院會質詢黨團安排及質詢時間減半"
+    url: "https://www.facebook.com/lin.jia.wei.591334/posts/pfbid0367BYvGsiFyTs7Bq2GUCvYyLeRSqNPJF1GF5hpZNyPAZK3YmLgtbeVzd1od2YBq4ql"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "林自述曾在立法院工作，稱民進黨團按黨內機制安排總質詢順位、要求黨籍立委縮短質詢，並批評將黨團做法含糊稱為『我們的規定』。"
+      - "這是作者的原始證詞；2026本會期內規、黨團決議或沈個案是否受指示，仍待獨立證實。"
+      - "林稱其任內時代力量立委不採書面屬個人歷史證詞，尚未逐會期驗證，不應轉作已核實事實。"
+
+  - id: S009
+    source_type: secondary
+    publisher: "聯合報"
+    title: "蘇巧慧、沈伯洋今質詢改為書面 黃國昌嘆：忘了自己還在領立委薪水"
+    url: "https://udn.com/news/story/6656/9912126"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:10:40+08:00"
+    retrieval_status: reachable
+    notes:
+      - "使用『改為書面』報導兩人，並對照王美惠當日口頭質詢安排。"
+      - "新聞文字未附原始登記表、變更申請及時間戳，尚不能單獨確證原曾登記口頭。"
+
+  - id: S010
+    source_type: primary
+    publisher: "立法院議事攻防技術 Facebook"
+    title: "2026-12-01 質詢潛規則及歷史截圖四張"
+    url: "https://www.facebook.com/konyawoyaru/posts/pfbid0e5gTpzBsvivRCbByMJzzBKezUUtgnCTEydM4FkVSzkP7dQXro4WKSvyoCrpUNwaEl"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-01T13:12:06+08:00"
+    retrieval_status: reachable
+    notes:
+      - "貼文稱民進黨總質詢存在「要嘛書面，要嘛只能用15分鐘，不能用滿半小時」的非正式慣例，並附四張歷史截圖。"
+      - "林佳瑋在該貼文回覆『嗨 是的 版主說的沒錯』，屬公開交叉確認，但不是黨團內部書面文件。"
+      - "四張圖片的原始版面與上游出處尚須逐張追溯；不能把截圖標題直接當獨立證據。"
+      - "圖片原始 Facebook photo IDs: 1819486540186144,1819486573519474,1819486623519469,1819486653519466。"
+
+  - id: S011
+    source_type: secondary
+    publisher: "太報"
+    title: "質詢權遭剝奪到底誰出包？立院議事處時間軸還原始末"
+    url: "https://www.taisounds.com/news/content/71/114971"
+    published_at: "2024-03-18"
+    observed_at: "2026-12-01T13:12:06+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導記載2024年3月15日議事處還原陳亭妃口頭更改書面、其辦公室回覆及後續質詢順序變動流程。"
+      - "這僅說明『改書面』在歷史上有實際作業和時間戳可查，不代表2026年12月1日沈、蘇也循相同流程或改於選後。"
+
+facts:
+  - id: F001
+    statement: "施政總質詢個人質詢每人最多兩個議題，總詢答時間不逾30分鐘；分兩議題則每題不逾15分鐘，法條沒有強制採一口頭、一書面。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S001]
+    evidence_summary: "職權行使法第20條明定兩議題及30分鐘額度；第18條明定口頭質詢的即問即答方式。"
+    verification_notes:
+      - "區分院會政黨質詢、院會個人質詢、委員會詢答三種不同程序。"
+    tags: ["法規", "總質詢", "30分鐘"]
+
+  - id: F002
+    statement: "2020年2月，民進黨團幹事長鄭運鵬公開提出建議黨團成員將施政總質詢從30分鐘縮為15分鐘，以讓行政團隊專心防疫。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S002]
+    evidence_summary: "中央社直接引述鄭運鵬受訪，證實建議確曾公開提出。"
+    verification_notes:
+      - "只能證明公開建議，不能由此單獨證明黨團正式採納或2026年仍在執行。"
+    tags: ["2020", "民進黨黨團", "縮時"]
+
+  - id: F003
+    statement: "2024年3月22日，王世堅對民進黨立委施政總質詢時間減半的做法公開提出反對，認為不應放棄質詢權。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S003]
+    evidence_summary: "太報記錄黨團大會和王世堅會後受訪；呈現執政黨內部對縮時慣例的不同意見。"
+    tags: ["2024", "王世堅", "縮時"]
+
+  - id: F004
+    statement: "2024年10月11日，NOWnews報導民進黨團曾向議事處表達只用15分鐘政黨質詢的安排，且當天經濟組八名民進黨立委改採書面質詢。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S004]
+    evidence_summary: "報導明列八名立委姓名及同日經濟組議程，並引述對黨團縮時做法的採訪資訊。"
+    verification_notes:
+      - "此事實證明媒體於2024如此報導；黨團與議事處溝通的完整原始紀錄未取得。"
+    tags: ["2024", "民進黨黨團", "書面質詢"]
+
+  - id: F005
+    statement: "2026年12月1日院會施政總質詢順序表共19筆質詢安排，其中只有蘇巧慧（內政組）及沈伯洋（外交及國防組）標為書面質詢，王美惠列內政組口頭質詢。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S005, S006]
+    evidence_summary: "立法院公開名單與黃國昌張貼的同日名單一致；其餘17筆沒有書面註記。"
+    verification_notes:
+      - "這是質詢安排名單，不等於證明每一位口頭質詢者已完成實際發言；更不能直接證明兩位書面者當日整天缺席。"
+    tags: ["2026", "12月1日", "施政總質詢"]
+
+  - id: F006
+    statement: "2026年12月1日院會順序表顯示黃仁分別列內政組及外交及國防組，各15分鐘，均未標示書面，具體顯示同一立委可在兩議題組別採口頭質詢。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S005, S001]
+    evidence_summary: "同張官方名單即可作為『一人只能一口頭一書面』的反例。"
+    tags: ["2026", "質詢額度", "反例"]
+
+  - id: F007
+    statement: "林佳瑋於2026年12月1日公開主張，民進黨團存在按內部機制決定質詢順位與要求黨籍立委縮時的慣例，並強調不是立法院本身的規定。"
+    status: verified
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S008]
+    evidence_summary: "林本人Facebook發文與多則補充留言；可確認他提出此證詞。"
+    verification_notes:
+      - "證詞的具體黨內約束程度仍須以原始黨團文件與其他當事人交叉核對。"
+    tags: ["林佳瑋", "黨團慣例", "證詞"]
+
+  - id: F008
+    statement: "沈伯洋2026年12月1日回應截圖宣稱，自己自2024年起一組書面、一組口頭，並表示口頭質詢在12月中旬。"
+    status: partial
+    observed_at: "2026-12-01T13:10:40+08:00"
+    source_ids: [S007, S009]
+    evidence_summary: "由黃國昌貼文所附沈回覆截圖及媒體轉述確認此說法被公開傳播；本會期12月中正式登記尚未核實。"
+    verification_notes:
+      - "當事人說法不等於歷次會期均如此，更不等於2026年12月1日沒有異動。"
+    tags: ["沈伯洋", "回應", "待核實"]
+
+  - id: F009
+    statement: "2026年12月1日『立法院議事攻防技術』主張民進黨總質詢存在縮至15分鐘或改書面的潛規則；林佳瑋在其貼文留言明確表示版主所述屬實。"
+    status: verified
+    observed_at: "2026-12-01T13:12:06+08:00"
+    source_ids: [S008, S010]
+    evidence_summary: "兩個公開帳號的原貼文及留言可核對，與2020、2024年的縮時歷史報導方向一致；可證實存在此公開證詞與交叉確認，不等於正式內規文本已取得。"
+    verification_notes:
+      - "林佳瑋肯定同一則貼文的內容，雖為兩個公開帳號互相印證，但未必是完全獨立的黨團內部資料來源。"
+      - "要查清是否強制、對象、例外、持續時間及2026年的執行，仍須當期黨團文件或當事人證詞。"
+    tags: ["2026", "12月1日", "黨團慣例", "交叉印證"]
+
+  - id: F010
+    statement: "2024年3月15日曾發生院會質詢由口頭變書面而引發順序提前的議事爭議；2024年3月18日媒體根據議事處說明還原當時的電話確認流程。"
+    status: verified
+    observed_at: "2026-12-01T13:12:06+08:00"
+    source_ids: [S011]
+    evidence_summary: "太報報導議事處對陳亭妃更改書面之作業及時間序列，顯示變更過程可留下可查資料。"
+    verification_notes:
+      - "議事處說法本身亦須注意可能的機關立場；不能由2024程序直接證明2026爭議的異動細節。"
+    tags: ["2024", "登記異動", "程序"]
+
+claims:
+  - id: C001
+    statement: "立法院規定每位委員施政總質詢只能一個議題口頭、另一個議題書面。"
+    status: contradicted
+    supports: []
+    contradicts: [F001, F006]
+    related_facts: [F005]
+    reasoning_notes: "法條未有此強制限制；12月1日同日黃仁兩議題均列口頭。"
+
+  - id: C002
+    statement: "民進黨團過去曾推動或採行縮短質詢時間的安排，並有多位綠委改採書面質詢的公開紀錄。"
+    status: supported
+    supports: [F002, F003, F004]
+    contradicts: []
+    related_facts: [F007]
+    reasoning_notes: "跨2020、2024多個來源支持長期存在此作法；但2020屬提議，2024媒體資料較直接反映實務。"
+
+  - id: C003
+    statement: "2026年12月1日沈伯洋、蘇巧慧因民進黨團明確指示，才將原本口頭質詢改為書面。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F005, F007, F008]
+    reasoning_notes: "歷史黨團慣例不足以證明本次個別因果；待查2026本會期黨團決議、原始登記與異動紀錄。"
+
+  - id: C004
+    statement: "2026年12月1日的施政總質詢名單中，只有沈伯洋與蘇巧慧採書面，其餘質詢筆數列口頭。"
+    status: supported
+    supports: [F005]
+    contradicts: []
+    related_facts: [F006]
+    reasoning_notes: "此處以議題筆數計算，不等同以不重複人數計算；一人黃仁有兩筆口頭。"
+
+  - id: C005
+    statement: "2026年12月1日兩人的書面質詢，是在11月28日選舉結束之後，才由原訂口頭臨時變更。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F005, F008]
+    reasoning_notes: "媒體稱『改為書面』但未附變更時間及原始登記版本；不能逕行推出異動發生於選後。"
+
+  - id: C006
+    statement: "沈伯洋歷來採一口頭、一書面，足以證明2026年12月1日書面安排不是改動，也足以證明監督效果與口頭相同。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F001, F008]
+    reasoning_notes: "歷史使用方式、當期登記是否異動、不同質詢方式的功能等效性是不同命題，不能互相替代。"
+
+  - id: C007
+    statement: "民進黨黨團縮時是法律強制規定，而不是黨團或個別立委的選擇。"
+    status: contradicted
+    supports: []
+    contradicts: [F001, F006]
+    related_facts: [F002, F003, F004, F007]
+    reasoning_notes: "法定上限與黨團選用較短時間是不同層次；歷史資料具體顯示黨團曾主張縮時。"
+
+  - id: C008
+    statement: "林佳瑋與『立法院議事攻防技術』的2026年12月1日公開證詞，配合2020與2024年報導，足以支持民進黨團曾有縮短施政總質詢的歷史運作模式。"
+    status: supported
+    supports: [F002, F003, F004, F007, F009]
+    contradicts: []
+    related_facts: [F001, F005]
+    reasoning_notes: "支持的是歷史模式和公開證詞；不等於本會期沈伯洋個案由黨團強制改書面，不得把慣例直接推成個案指示。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-01T13:10:40+08:00"
+    platform: web
+    query: "2020 鄭運鵬 施政總質詢 從30分鐘減為15分鐘 2024 民進黨團"
+    scope: "中央社、太報及歷史新聞"
+    result: found
+    notes: "2020中央社公開提議；2024太報王世堅反對縮時作法。"
+
+  - id: Q002
+    observed_at: "2026-12-01T13:10:40+08:00"
+    platform: web
+    query: "2024年10月11日 經濟組 8名綠委 書面 民進黨團 議事處 15分鐘"
+    scope: "NOWnews"
+    result: found
+    notes: "找到具名八位綠委改書面及黨團向議事處表達縮時安排的報導。"
+
+  - id: Q003
+    observed_at: "2026-12-01T13:10:40+08:00"
+    platform: web
+    query: "115年12月1日 第11屆第6會期第8次會議 沈伯洋 蘇巧慧 王美惠 黃仁"
+    scope: "立法院官方發言名單 / 黃國昌Facebook / 聯合報"
+    result: found
+    notes: "找到原始名單、當事人貼文及媒體報導。"
+
+  - id: Q004
+    observed_at: "2026-12-01T13:10:40+08:00"
+    platform: web
+    query: "2026第6會期 沈伯洋 原始質詢登記 12月1日 改書面 變更時間 黨團決議"
+    scope: "公開發言名單及已檢索新聞"
+    result: partial
+    notes: "本次未取得原始登記及異動歷史，也未取得本會期黨團內規；not_found不代表不存在。"
+
+  - id: Q005
+    observed_at: "2026-12-01T13:12:06+08:00"
+    platform: browser_and_web
+    query: "立法院議事攻防技術 2026-12-01 總質詢潛規則 15分鐘 書面 林佳瑋；2024-03-15 議事處 變更書面"
+    scope: "公開Facebook原貼文及留言、太報2024-03-18歷史報導"
+    result: found
+    notes: "找到同日公開交叉確認及2024異動程序的新聞來源。仍未找到2026年原始黨團規定、質詢登記異動紀錄。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "對外可核實的核心證據鏈：法律規定個人質詢最多30分鐘且未要求一口頭一書面；2020公開縮時提案；2024王世堅公開反對縮時、10月8名綠委改書面；2026-12-01名單顯示19筆中僅沈與蘇書面。"
+  - "不能從上述證據直接推出2026年12月1日沈、蘇的內心動機、黨團個別指令，或原訂口頭在敗選後才變更。"
+  - "公開內容應優先引用中央社、太報、NOWnews、立法院官網及當事人原始貼文；本文只保存事實與主張對照，不把動機推論當作既定事實。"
+  - "2026-12-01補入林佳瑋在『立法院議事攻防技術』留言的交叉確認，與2024年議事異動作業流程，仍不推定2026的變更時點。"
