@@ -1,0 +1,603 @@
+{
+  "session": {
+    "id": "2026-12-02-huang-nvidia-us-congress-inquiry",
+    "project": "Politics",
+    "title": "黃國昌以黃仁勳美國國會詢問比較台灣憲判9號：傳喚、偽證與調查權實效",
+    "started_at": "2026-12-02T09:57:48.262+08:00",
+    "updated_at": "2026-12-02T09:57:48.262+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "黃國昌",
+    "黃仁勳",
+    "Nvidia",
+    "美國國會調查權",
+    "藐視國會",
+    "國會虛偽陳述刑責",
+    "113年憲判字第9號",
+    "立法院職權行使法",
+    "跨國制度比較",
+    "宣誓來源衝突"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "黃國昌 Facebook",
+      "title": "2026-12-02 黃國昌貼文：以黃仁勳美國國會訪談比較台灣國會改革",
+      "url": "https://www.facebook.com/kcfor2016/posts/pfbid099n3rS5cJ14T5qhmGCaA8Cx83kgu3Bmdf651jytZJXZdR47To9P2wiiEsK7pgkKFl",
+      "published_at": "2026-12-02T00:00:00Z",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供原始社群資料擷取：captured_at 2026-12-02T01:45:13.014Z；作者帳號 kcfor2016。",
+        "原文主張三委員會參與、宣誓、最多五年刑責，進而批判台灣113憲判9；其政治動機指控是待查 claim，不作事實權威。"
+      ],
+      "captured_text": "黃仁勳在美國國會聽證程序宣誓作證\n\nNvidia執行長黃仁勳稍早結束在眾議院舉辦的閉門會議，這場閉門會議由外交委員會、美中戰略競爭特別委員會、情報委員會舉行，是針對Nvidia晶片出口管制安排以及黃仁勳的婚外情是否損害國安對黃仁勳進行約談，根據外電報導，外交委員會發言人向媒體表示，黃仁勳出席閉門會議必須要宣誓作證（under oath），這也代表如果有虛偽不實的陳述，黃仁勳最高可能面臨5年的監禁。後天，黃仁勳也將到參議院銀行委員會的聽證會作證，並將全程直播。\n\n黃仁勳怎麼沒有說青鳥會飛出來？美國國會怎麼可以大剌剌調查Nvidia晶片的商業秘密？怎麼可以處罰對國會說謊的人？怎麼可以要求「社會上有關係人員」出席聽證會？2024年立法院推動國會改革時民進黨是怎麼恐嚇台灣人民的，現在要不要對美國國會說一次？\n\n綠色大法官為了遂行綠色獨裁，閹割了國會，導致國會失去本應擁有的正常調查權，並且讓官員在國會說謊不用付出任何代價，民進黨獲得了失去制衡的權力，帶給台灣的傷害實在是太大了！\n\n如今黃仁勳依法出席、配合調查，也再次重重賞了民進黨一個耳光！當初造謠的民進黨，什麼時候要出來說一句道歉？"
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "使用者提供截圖／Cloudflare R2",
+      "title": "黃國昌原貼文截圖：縮限國會調查權.webp",
+      "url": "https://media.fact.4649.tw/upload/2026-12-02-huang-kuochang-congress-investigation.webp",
+      "published_at": "2026-12-02",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "R2 bucket=fact-media，key=upload/2026-12-02-huang-kuochang-congress-investigation.webp。",
+        "2026-12-02 上傳並以 R2 List Objects 讀回確認；size=152396 bytes, etag=e887a35e813b986da02f33e67f0ed5e7 (與原始檔 MD5 一致)。",
+        "原始本地檔 SHA-256=d9ba5b083eb0e21b38f252daba735f340606c901d36c09808f69906cf70f87e4；圖片為作者言論的一手影像證據，不證明貼文中的事實主張。"
+      ],
+      "sha256": "d9ba5b083eb0e21b38f252daba735f340606c901d36c09808f69906cf70f87e4",
+      "size_bytes": 152396
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "U.S. House Foreign Affairs Committee",
+      "title": "2026-11-12 Chairmen letter requesting Jensen Huang transcribed interview",
+      "url": "https://foreignaffairs.house.gov/sites/evo-subsites/republicans-foreignaffairs.house.gov/files/evo-media-document/11.12.26-chairmen-letter-to-mr-jensen-huang.pdf",
+      "published_at": "2026-11-12",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "信函第33-36行：請求12/1閉門逐字紀錄訪談，要求11/13前確認；不配合將發 subpoena 強制證言。",
+        "函由外交、美中戰略競爭特別及情報委員會三位主席署名；這證明原先三會聯名要求，不等於12/1三會均實際參加。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "U.S. House Foreign Affairs Committee",
+      "title": "Media advisory: Jensen Huang to appear before House Foreign Affairs and Select Committee on CCP",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "published_at": "2026-11-30",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "正式活動公告寫明外交委員會與中國特別委員會兩個委員會領導層舉行 closed-door, transcribed interview，12月1日。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "U.S. House Foreign Affairs Committee",
+      "title": "Jensen Huang and Nvidia agree to appear before Congress",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
+      "published_at": "2026-11-17",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "確認黃仁勳已同意12/1出席、Nvidia法務長 Tim Teter 12/2出席；有 subpoena 威脅，不代表最後確實曾向黃仁勳發出傳票。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "primary",
+      "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "截至2026-12-02尚未舉行。官方排程：12/3 10:00 AM 美國東岸，Dirksen Senate Office Building 106；證人 Jensen Huang。",
+        "公開聽證排程並非已舉行的事證；直播可用性須以當日實際紀錄再查。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "secondary",
+      "publisher": "Reuters",
+      "title": "Nvidia CEO Jensen Huang’s congressional interview to be under oath",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-ceo-jensen-huangs-congressional-interview-to-be-under-oath-5057008",
+      "published_at": "2026-11-30",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "路透報導引眾院外交委員會發言人，稱12/1閉門詢問將會 under oath；這是訪談前的預告與機關主張，仍需實際宣誓紀錄確認。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "secondary",
+      "publisher": "CNN（經 Yahoo 轉載）",
+      "title": "Mast and Khanna disagree on whether Jensen Huang would be under oath",
+      "url": "https://www.aol.com/articles/nvidia-jensen-huang-faces-congress-144804000.html",
+      "published_at": "2026-12-01",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導紀錄外交委員會主席 Mast 表示會宣誓、中國特別委員會民主黨議員 Ro Khanna 表示不會；兩方說法矛盾。",
+        "CNN live update 另記 Khanna 說未宣誓仍可能違反美國對國會說謊的法律。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "secondary",
+      "publisher": "Associated Press",
+      "title": "Nvidia’s Jensen Huang tells House panels he did not believe affair partner was a spy",
+      "url": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
+      "published_at": "2026-12-01",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "AP記錄12/1由外交與中國特別委員會領袖閉門詢問逾八小時；情報委員會未加入。",
+        "AP仍使用 expected to be under oath 及 transcript could be released，不能當作實際宣誓的最終證據。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "primary",
+      "publisher": "Office of the Law Revision Counsel, U.S. House",
+      "title": "18 U.S.C. §1001 — Statements or entries generally",
+      "url": "https://uscode.house.gov/us/usc/119-124/t18/s1001/",
+      "published_at": "2026-10-15",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "§1001(a)涵蓋明知、故意的重要虛偽陳述；§1001(c)(2)明確規範符合國會規則的委員會調查與審查。",
+        "此罪一般不以宣誓為要件；適用仍須符合重大性、主觀故意及法定範圍，最高刑通常5年，依法有例外。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "primary",
+      "publisher": "Office of the Law Revision Counsel, U.S. House",
+      "title": "2 U.S.C. §192 — Refusal of witness to testify or produce papers",
+      "url": "https://uscode.house.gov/us/usc/t2/s192/",
+      "published_at": "2026-11-10",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "針對依法召喚的證人故意不到場、不提出資料或拒絕回答與調查有關問題，規定國會藐視罪，最高12個月徒刑與法定罰金；有適用條件及司法程序。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "primary",
+      "publisher": "中華民國憲法法庭",
+      "title": "113年憲判字第9號判決全文（主文與理由）",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=52&id=352966",
+      "published_at": "2024-10-25",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "主文對2024年立法院職權行使法第45、47、48、50-1、59-5等多處宣告失效或限縮；對刑法141-1全條宣告失效。",
+        "判決第242段容許立法對無故拒絕出席調查證言者以院會決議裁罰鍰，但不會自動創設新罰則。",
+        "第387至389段對政府官員國會虛偽陳述刑罰採政治責任論，並不只是一項技術性修法要求。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "中華民國憲法法庭／蔡彩貞大法官",
+      "title": "蔡彩貞大法官113年憲判字第9號部分協同部分不同意見書（張瓊文、朱富美加入）",
+      "url": "https://cons.judicial.gov.tw/download/download.aspx?id=487266",
+      "published_at": "2024-10-25",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "不同意全部排除國會聽證中的故意重大虛偽陳述刑責；指出聽證有特定主題，事實與意見可以區分，故意不實資訊有損國會職權有效行使。",
+        "不同意見特別提出政治責任可能無法追究離任者或基層公務員；並以日本議院證言法作比較，不代表台灣修法全部合憲。"
+      ]
+    },
+    {
+      "id": "S014",
+      "source_type": "primary",
+      "publisher": "全國法規資料庫",
+      "title": "立法院職權行使法（修正日期民國113年6月24日）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020058",
+      "published_at": "2024-06-24",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "2026-12-02檢索網站仍標示最後修正日期2024-06-24；未見替代113憲判9所宣告失效條文的後續已公布修法。",
+        "法規頁仍顯示已遭違憲失效之舊條文原文字，必須搭配判決主文讀取，不可把顯示等同現行有效。"
+      ]
+    },
+    {
+      "id": "S015",
+      "source_type": "primary",
+      "publisher": "Nvidia CEO Jensen Huang（經Reuters全文刊載）",
+      "title": "Jensen Huang prepared opening statement to U.S. House committees",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
+      "published_at": "2026-12-01",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "黃仁勳的預備發言述及與 Alice Huang 往來、否認自己認為對方為間諜，並稱未收到美政府防禦性情報簡報。",
+        "證明本人陳述，不證明是否確有洩密或違反出口管制。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "2026-12-02黃國昌公開貼文援引黃仁勳12/1美國眾院詢問，主張台灣113憲判9實質閹割國會調查與處罰國會說謊之權力。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "使用者提供Facebook貼文原文及截圖，截圖已存R2。",
+      "verification_notes": [
+        "此事實只證明黃國昌說過這些話；其對美國程序、台灣判決及政治動機的解讀須另查。"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "黃國昌貼文截圖已以原始152396位元組WebP上傳R2，MD5與來源檔相同。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S002"
+      ],
+      "evidence_summary": "R2上傳後List Objects讀回key、contentType、size=152396與etag=e887a35e813b986da02f33e67f0ed5e7。",
+      "verification_notes": []
+    },
+    {
+      "id": "F003",
+      "statement": "美國眾院原先由三個委員會主席聯名要求黃仁勳出席，但2026-12-01實際閉門訪談由外交及中國特別委員會主持，情報委員會未參加。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S003",
+        "S004",
+        "S009"
+      ],
+      "evidence_summary": "11/12三主席聯名信與後續官方活動通知、AP當日報導相互對照。",
+      "verification_notes": []
+    },
+    {
+      "id": "F004",
+      "statement": "11/12委員會信函表示黃仁勳不配合即發傳票；11/17官方聲明確認黃仁勳同意出席12/1閉門逐字紀錄訪談。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S003",
+        "S005"
+      ],
+      "evidence_summary": "正式信函包含subpoena威脅，後續公告載明其同意出席。",
+      "verification_notes": [
+        "不應把受傳喚威脅後同意出席直接寫成已被正式傳喚或被判定藐視國會。"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "12/1眾院閉門訪談的實際宣誓狀態在截至2026-12-02上午的已取得公開報導中存在來源衝突。",
+      "status": "disputed",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S007",
+        "S008",
+        "S009"
+      ],
+      "evidence_summary": "外交委員會發言人及主席說將宣誓；同場議員Ro Khanna說不會；AP仍稱expected to be under oath。",
+      "verification_notes": [
+        "未取得逐字稿開場、宣誓紀錄或正式會議紀錄；不能聲稱已證實黃仁勳當場宣誓。"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "參議院銀行委員會官方排定2026-12-03上午10時（美東）舉行公開聽證，列黃仁勳為證人。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S006"
+      ],
+      "evidence_summary": "參院官方hearings頁直接列示時間、主題、地點及證人。",
+      "verification_notes": [
+        "2026-12-02查核時仍是未來排程，不能寫成已舉行或保證全程直播。"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "美國18 U.S.C. §1001(a)(c)(2)在符合國會委員會權限與規則的調查或審查中，對明知故意的重大虛偽陳述可課刑事責任，通常不以宣誓為必要條件。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S010"
+      ],
+      "evidence_summary": "法條將legislative branch的特定committee investigation納入刑事規範；需符合法定構成要件。",
+      "verification_notes": []
+    },
+    {
+      "id": "F008",
+      "statement": "美國2 U.S.C. §192就被合法傳喚的證人故意缺席、拒絕提供文件或拒答相關問題，設國會藐視罪責任。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S011"
+      ],
+      "evidence_summary": "聯邦法直接規定拒絕依法傳喚或回答的法律後果。",
+      "verification_notes": [
+        "不表示任何委員都能任意傳喚任何私人，仍有管轄權、程序與合法拒答理由。"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "113憲判9保留特定條件下的立法院調查委員會與詢問權，但宣告調查專案小組、強制私人提供文件及多項罰鍰規範失效或受限。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S012",
+        "S014"
+      ],
+      "evidence_summary": "判決主文第45、47、48、50-1及59-5條等之處分效果；政府機關的特定資料請求與私人的文件義務須分開。",
+      "verification_notes": []
+    },
+    {
+      "id": "F010",
+      "statement": "2024修訂《刑法》第141條之1原本只針對公務員在立法院聽證或質詢就重要事項虛偽陳述科刑，113憲判9宣告全條失效。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S012",
+        "S014"
+      ],
+      "evidence_summary": "判決主文第七項與理由第387-389段，和原刑法條文及職權法內容對照。",
+      "verification_notes": [
+        "與美國§1001可以追究接受國會調查的私人企業負責人，主體範圍不同。"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "113憲判9理由第242段雖容許立法對人民無故拒絕出席調查程序作證者處罰鍰，但該判決本身不是可直接執行的罰則。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S012"
+      ],
+      "evidence_summary": "判決明示『得以法律明定』，不等於宣告失效罰則自動恢復。",
+      "verification_notes": []
+    },
+    {
+      "id": "F012",
+      "statement": "蔡彩貞、張瓊文、朱富美等不同意見主張國會聽證部分的重大故意不實陳述可以有刑責，對多數見解將其一律視為政治責任提出實質反駁。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S013"
+      ],
+      "evidence_summary": "蔡彩貞不同意見書以聽證議題可特定、事實陳述可區別、離任官員政治問責缺口等論證。",
+      "verification_notes": []
+    },
+    {
+      "id": "F013",
+      "statement": "截至2026-12-02所核對的全國法規資料庫，《立法院職權行使法》最後修正仍列為2024-06-24。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S014"
+      ],
+      "evidence_summary": "當日全國法規資料庫頁的修正日期顯示113年6月24日。",
+      "verification_notes": [
+        "網站顯示失效條文原文字；若日後修法，須按新公布日期重查，不以單次未找到推論永遠不會再立法。"
+      ]
+    },
+    {
+      "id": "F014",
+      "statement": "黃仁勳12/1預備聲明否認主觀認為Alice Huang是間諜及提供敏感資訊，相關國安指控尚不能由國會約談這件事認定成立。",
+      "status": "verified",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "source_ids": [
+        "S015",
+        "S009"
+      ],
+      "evidence_summary": "當事人公開聲明與新聞交叉確認僅有否認及調查；沒有認定違法的程序結果。",
+      "verification_notes": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "2024年憲判9號使台灣國會調查強制執行與國會虛偽陳述制裁能力較2024修法設計明顯縮減。",
+      "status": "supported",
+      "supports": [
+        "F009",
+        "F010",
+        "F011",
+        "F013"
+      ],
+      "contradicts": [],
+      "related_facts": [],
+      "reasoning_notes": "判決的法律效果是具體罰則和調查手段失效，不能只引『法院仍承認調查權』便否認制度性削弱。"
+    },
+    {
+      "id": "C002",
+      "statement": "美國國會在符合法定調查與傳喚程序時，具備可追究拒絕依法配合和故意重大不實陳述的法定刑事制裁。",
+      "status": "supported",
+      "supports": [
+        "F007",
+        "F008"
+      ],
+      "contradicts": [],
+      "related_facts": [],
+      "reasoning_notes": "§1001和§192各有不同要件，與宣誓偽證罪§1621不得混同。"
+    },
+    {
+      "id": "C003",
+      "statement": "黃仁勳2026-12-01實際接受三個眾院委員會共同的閉門詢問。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F003"
+      ],
+      "related_facts": [],
+      "reasoning_notes": "原始三委員會聯名要求不等於實際到場者；官方12/1公告與AP顯示僅兩個委員會參與。"
+    },
+    {
+      "id": "C004",
+      "statement": "黃仁勳2026-12-01當場已確定宣誓作證。",
+      "status": "unresolved",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F005"
+      ],
+      "reasoning_notes": "有外交委員會官員預告，但同場議員相反說法；尚缺正式逐字稿或宣誓確認紀錄。"
+    },
+    {
+      "id": "C005",
+      "statement": "既然美國能調查黃仁勳，台灣2024年遭違憲宣告的每一條國會改革修法必然全部合憲。",
+      "status": "unsupported",
+      "supports": [
+        "F007",
+        "F008"
+      ],
+      "contradicts": [
+        "F009"
+      ],
+      "related_facts": [
+        "F010"
+      ],
+      "reasoning_notes": "比較可支持調查及法律制裁的政策必要性，但兩國法治結構、程序、主體範圍及各項具體規定仍需逐項比較；不會自動證明修法各條均合憲。"
+    },
+    {
+      "id": "C006",
+      "statement": "台灣2024憲判後所有國會調查權被完全取消，立法院不能以任何形式調查。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F009"
+      ],
+      "related_facts": [],
+      "reasoning_notes": "調查委員會與特定詢問權仍存，真正問題是可強制執行的調查手段、民間資訊義務及刑事裁罰多項失效。"
+    },
+    {
+      "id": "C007",
+      "statement": "台灣2024修法的國會說謊刑責已失效；因此官員在國會說謊在任何情況下都不會負法律責任。",
+      "status": "unsupported",
+      "supports": [
+        "F010"
+      ],
+      "contradicts": [],
+      "related_facts": [],
+      "reasoning_notes": "第141條之1失效是事實；個案是否還觸犯偽造文書等其他犯罪或另有行政紀律，須分別看法條與構成要件。不能由單一特別罪失效推導出所有可能法律責任都不存在。"
+    },
+    {
+      "id": "C008",
+      "statement": "憲法法庭係接受賴清德或民進黨指示，以黨意而非法律見解作成判決。",
+      "status": "unresolved",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F009",
+        "F010",
+        "F012"
+      ],
+      "reasoning_notes": "判決確有削弱強制監督的法律效果，且總統亦為聲請人；法律效果不自動證明個別大法官收受指示或串通。政治目的推論須另研究成員公開言論、判決推論結構及反覆行為模式。"
+    },
+    {
+      "id": "C009",
+      "statement": "台灣與美國國會制裁能力有實質差距，不能用『法院也承認調查權』作為差距不存在的證據。",
+      "status": "supported",
+      "supports": [
+        "F007",
+        "F008",
+        "F009",
+        "F010",
+        "F011"
+      ],
+      "contradicts": [],
+      "related_facts": [],
+      "reasoning_notes": "比較焦點在可強制要求資料與證人配合、法律後果、假證言成本，而不是名目上是否稱為調查權。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "web",
+      "query": "2026-12-01 Jensen Huang under oath Ro Khanna House Foreign Affairs Reuters CNN AP",
+      "scope": "外交委員會說法、議員說法及外電",
+      "result": "partial",
+      "notes": "宣誓預告與不同意見互有衝突，尚未取得宣誓原始紀錄；追蹤逐字稿及正式新聞稿。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "web",
+      "query": "site:foreignaffairs.house.gov Jensen Huang November 12 17 30 December 1 2026",
+      "scope": "美國眾院原始信函與正式公告",
+      "result": "found",
+      "notes": "找出11/12三委員會主席信函和subpoena威脅，11/17同意出席，11/30活動公告僅兩委員會。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "web",
+      "query": "18 USC 1001(c)(2) 2 USC 192 congressional false statements contempt of congress",
+      "scope": "美國聯邦法條官方編纂",
+      "result": "found",
+      "notes": "找到不要求宣誓的§1001與拒絕作證/文件的§192。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "web",
+      "query": "113憲判9 45 47 48 50-1 59-5 141-1 蔡彩貞 不同意見",
+      "scope": "憲法法庭判決/不同意見及法規資料庫",
+      "result": "found",
+      "notes": "判決保留名義調查權，但實質強制手段與虛偽陳述刑責多項失效；核對不同意見。"
+    },
+    {
+      "id": "Q005",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "web",
+      "query": "立法院職權行使法 2025 2026 最後修正 刑法141-1 替代修法",
+      "scope": "現行全國法規資料庫及公開搜尋",
+      "result": "partial",
+      "notes": "本輪全國法規庫顯示最後修正2024-06-24，未發現後續已公布修法，但仍須以新立法動態追蹤。"
+    },
+    {
+      "id": "Q006",
+      "observed_at": "2026-12-02T09:57:48.262+08:00",
+      "platform": "GitHub",
+      "query": "lichih/politics-db sessions/2026-10-23-huang-2024-parliamentary-reform-sunflower-comparison/evidence.yaml",
+      "scope": "沿用既有2024國會改革基礎證據",
+      "result": "found",
+      "notes": "既有session已整理黃國昌、2024原草案、共提動議及113憲判9，可對照但不直接重複複製其原始證據。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [
+      {
+        "proposed": "US House congressional investigation versus Taiwan 113-Hsien-Pan-9 operational enforcement comparison"
+      }
+    ],
+    "research": []
+  },
+  "notes": [
+    "比較重點：國會權力不是只有名義授權，須拆成發動調查、要求證人與資料、合法拒絕、強制執行、違反後果、司法救濟六個層面。",
+    "113憲判9的政治效果可由已確認的法律效果進行批評；『黨意操控』『受誰指示』是不同層次的外部事實主張，不能由效果直接當成已證實。",
+    "美國12/1是兩委員會領導人的closed-door transcribed interview，和台灣一般委員會聽證、調查委員會詢問、院會質詢不是完全同一程序；但§1001及§192的強制執行制度是真實存在。",
+    "隨後可補2026-12-03參院正式聽證影片/逐字稿，以及12/1眾院訪談逐字稿是否有宣誓、是否出具傳票、適用法律條件；不以搜尋尚未取得冒充客觀不存在。",
+    "圖片證據來源使用者原始附件，2026-12-02已上傳R2並以ETag/MD5核對完整相同。暫存轉送所用Google Drive檔案於R2確認後已永久刪除。",
+    "既有政治資料庫比較：sessions/2026-10-23-huang-2024-parliamentary-reform-sunflower-comparison/evidence.yaml；不要將程序正當性比較與本次監督權實質效力混為一談。"
+  ]
+}
