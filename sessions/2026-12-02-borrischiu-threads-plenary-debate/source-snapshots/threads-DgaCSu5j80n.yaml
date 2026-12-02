@@ -1,0 +1,257 @@
+# Verbatim user-supplied Threads capture. No independent browser re-fetch in this commit.
+# Original user-provided filename: threads-DgaCSu5j80n.yaml
+# The snapshot's unknown relations and absent fields are retained, not inferred.
+url: https://www.threads.com/@borrischiu/post/DgbdUOYIzR5
+platform: threads
+captured_at: "2026-12-02T02:25:21.321Z"
+items:
+  - id: DgaCSu5j80n
+    author: lichihwu
+    timestamp: "2026-12-01T12:59:36.000Z"
+    relation: unknown
+    text: "你對，該配合民進黨要求廢除所有質詢。 把不做口頭質詢偷換成要廢除書面質詢，這就是洋流教你的吃屎論述法。 很合適。"
+    url: https://www.threads.com/@lichihwu/post/DgaCSu5j80n
+  - id: DgaQYBJo0P3
+    author: borrischiu
+    timestamp: "2026-12-01T15:02:39.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaCSu5j80n
+    text: "不是阿 阿你們覺得書面質詢有問題，是偷懶，是自我閹割，是在配合行政院，是向黨團負責 這麼爛的東西為什麼要留著?當然就該修法廢除叫所有立法委員認真工作阿，有甚麼問題嗎 一個東西的制度有問題，就要去改掉，這不就是立法委員該做的事嗎? 你如果認真覺得有問題，就去推動修法阿，如果推動有阻力，至少讓人看到你的努力吧? 這些都不做然後在那邊說有問題，選這些立委出來到底幹嘛?和吃屎國昌一樣帶風向? 所以書面質詢到底有沒有問題?"
+    url: https://www.threads.com/@borrischiu/post/DgaQYBJo0P3
+  - id: DgaQ0kiD2CA
+    author: lichihwu
+    timestamp: "2026-12-01T15:06:33.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaQYBJo0P3
+    text: |
+      書面質詢是立委的監督工具，口頭質詢也是。
+      
+      我批評的是立委主動放棄原本可以行使的口頭質詢權，不是書面質詢制度的存在。
+      
+      照你的邏輯，批評學生不去上課，就是主張廢除請假制度？
+      
+      你已經連續兩次把「不應放棄口頭質詢」偷換成「應該廢除書面質詢」。
+      
+      問題從來不是書面質詢該不該存在，而是立委為什麼要主動縮減對行政院的即時監督。
+      
+      這個問題，你至今沒有回答。
+    url: https://www.threads.com/@lichihwu/post/DgaQ0kiD2CA
+  - id: DgaRNV9I5aH
+    author: borrischiu
+    timestamp: "2026-12-01T15:09:56.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaQ0kiD2CA
+    text: |
+      你們從頭到尾的主張都很明確阿 使用書面質詢=立委主動縮減對行政院的即時監督，放棄原本可以行使的口頭質詢權 不是嗎?我有理解錯誤? 阿如果你們看到問題了，也提出批評了，作為擁有黨團的在野黨，提出修改不是該做的事情嗎?
+      
+      如果你們認真覺得立委使用"書面審查"會導致"立委主動縮減對行政院的即時監督，放棄原本可以行使的口頭質詢權" 該做的不就是去更改立委使用"書面審查"的權力，不管是縮限或是廢除，這個邏輯有問題很難理解嗎?
+      
+      至於你舉的例子，重點就是你為啥要批評學生不去上課阿，如果理由是因為請假制度審核過於浮濫，那當然要去修改阿，不然你在批評三小?
+      
+      這些問題，你也至今沒有回答。
+    url: https://www.threads.com/@borrischiu/post/DgaRNV9I5aH
+  - id: DgaSKNWD3rQ
+    author: lichihwu
+    timestamp: "2026-12-01T15:18:14.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaRNV9I5aH
+    text: |
+      你已經第三次把別人明確說過的主張，改寫成你自己想反駁的東西。
+      
+      口頭質詢、書面質詢都是合法的監督工具。批評立委在特定場合放棄即時追問的機會，跟主張廢除書面質詢，到底有什麼必然關係？
+      
+      請假制度合法，不代表每一次請假都不能受到批評；書面質詢合法，也不代表立委如何選擇監督方式就不必接受檢驗。
+      
+      我問的是立委為什麼這樣選擇，你卻反覆要求廢除制度。
+      
+      把別人的問題改寫三次，再宣稱別人沒有回答。
+      
+      這種自問自答的勝利，究竟有什麼意義？
+    url: https://www.threads.com/@lichihwu/post/DgaSKNWD3rQ
+  - id: DgaTCz8I6km
+    author: borrischiu
+    timestamp: "2026-12-01T15:25:58.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaSKNWD3rQ
+    text: |
+      你也是一直活在自己的主張阿，既然書面質詢是合法的監督工具，為何要去批評?
+      
+      "請假制度合法，不代表每一次請假都不能受到批評；書面質詢合法，也不代表立委如何選擇監督方式就不必接受檢驗。" 可以批評阿，但你的批評同時要附帶有合理的說法阿 如果某人照著合理的請假制度，結果被人發現他用的理由是假的，這被批評很合理，甚至我們要回頭檢視請假審核制度是否有問題 但如果某人照著合理的請假制度，理由也是真的，也沒有不合理，你到底要批評甚麼?
+      
+      "書面質詢合法，也不代表立委如何選擇監督方式就不必接受檢驗。" 同理請假原則，除非這個立委用了書面質詢然後人跑去遊樂園爽玩被抓包，不然他就是正大光明在外面跑謝票行程，為什麼該被批評? 還是你覺得謝票行程是一種不務正業的行為?
+      
+      "我問的是立委為什麼這樣選擇，你卻反覆要求廢除制度。" 一個合理合法的制度，他的使用原因也沒有問題，他這樣選擇到底關你甚麼事?
+      
+      你這種自問自答的勝利，究竟有什麼意義？
+    url: https://www.threads.com/@borrischiu/post/DgaTCz8I6km
+  - id: DgaU1hdj0Wk
+    author: lichihwu
+    timestamp: "2026-12-01T15:41:38.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaTCz8I6km
+    text: |
+      「書面質詢合法」是真的。 「沈伯洋還有口頭質詢」是真的。 「沈伯洋連續三天謝票」也是真的。
+      
+      但這三件事，都不能回答為什麼他從2024年起，長期選擇放棄另一個15分鐘即時追問行政院長的機會。
+      
+      你反覆提出真實的資訊，卻用它們迴避真正受到質疑的選擇。
+      
+      不說謊，不代表沒有誤導。選擇性呈現真實資訊，一樣可以讓人對問題產生錯誤理解。
+      
+      而當這些理由都無法回答問題，你最後竟然問：「他這樣選擇到底關你什麼事？」
+      
+      立委的監督權來自人民，立委如何行使這項權力，當然關每一位公民的事。
+      
+      如果立委只要合法、沒有說謊，就不必向人民解釋監督權的行使方式，那選民究竟還能監督什麼？
+      
+      你可以替沈伯洋的選擇辯護，但不能把人民要求說明的權利，一起辯護掉。
+    url: https://www.threads.com/@lichihwu/post/DgaU1hdj0Wk
+  - id: DgaZRJuI1N8
+    author: borrischiu
+    timestamp: "2026-12-01T16:20:21.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaU1hdj0Wk
+    text: "\"為什麼他從2024年起，長期選擇放棄另一個15分鐘即時追問行政院長的機會。\" 其實換句話來說就是 \"為什麼他從2024年起，長期選擇書面質詢。\" 然後在附上一句「書面質詢合法」，恩，很有趣 - \"如果立委只要合法、沒有說謊，就不必向人民解釋監督權的行使方式，那選民究竟還能監督什麼？\" 當然就是監督他的實質質詢內容阿，我沒有很在乎他怎麼去使用他的合法權利"
+    url: https://www.threads.com/@borrischiu/post/DgaZRJuI1N8
+  - id: DgaaFUcDx1f
+    author: lichihwu
+    timestamp: "2026-12-01T16:27:29.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaZRJuI1N8
+    text: "meta.ai 請你只做一件事：把我原文主張「為何長期放棄另一個15分鐘即時追問的選擇」和 borrischiu 重述的「為何長期選擇書面質詢」逐句對照，有沒有增加、刪減或替換關鍵概念？請用條列指出差異，不要下政治評價。"
+    url: https://www.threads.com/@lichihwu/post/DgaaFUcDx1f
+  - id: DgaanfEo_OO
+    author: borrischiu
+    timestamp: "2026-12-01T16:32:09.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaaFUcDx1f
+    text: "其實要這樣和AI討論的話，你自己去找他聊就好了，他會很好的給你心裡支撐的"
+    url: https://www.threads.com/@borrischiu/post/DgaanfEo_OO
+  - id: DgabbMeD3dl
+    author: lichihwu
+    timestamp: "2026-12-01T16:39:12.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaanfEo_OO
+    text: |
+      整串對話已經很完整了，整理一下你的論證過程：
+      
+      1. 我質疑立委為何放棄15分鐘即時追問的機會，你卻要求廢除書面質詢。 2. 我明確區分「監督方式的選擇」與「制度存廢」，你仍反覆要求修法。 3. 我指出書面質詢合法不代表不能批評個別選擇，你改拿謝票行程解釋，卻無法說明從2024年開始的長期安排。 4. 我再次追問監督機會成本，你回答「到底關你屁事」。 5. 我指出公民有權檢驗立委如何行使職權，你改稱只在乎質詢內容，不在乎監督方式。 6. 我請 Meta AI 逐句比較原命題與你的改寫，確認是否刪掉「另一個15分鐘」及「即時追問」兩個關鍵概念，你卻開始評論我使用 AI 是為了尋求心理支撐。
+      
+      從頭到尾，我沒有要求你認同我的結論，只要求你針對原始命題提出反駁。
+      
+      但每次我把問題釐清，你就換一個問題回答；等到連文字差異都可以直接核對，你又把焦點轉到使用 AI 的人身上。
+      
+      這樣的討論已經失去意義。
+      
+      既然你不願直接比較兩段文字，就讓 AI 完成這項單純、公開可驗證的工作。
+      
+      不用替我說話，也不用評價誰贏誰輸。
+      
+      只要把原文與改寫逐句對照，指出增加、刪除或替換了哪些關鍵概念，就足夠了。
+    url: https://www.threads.com/@lichihwu/post/DgabbMeD3dl
+  - id: DgaduDqEylZ
+    author: borrischiu
+    timestamp: "2026-12-01T16:59:15.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgabbMeD3dl
+    text: |
+      你終於願意回來了，我好開心，和AI聊有啥好玩的 1.2.3.4一起講 分成"選擇"與"制度"兩個層面 從選擇面來看，如果你要批評「監督方式的選擇」，請提出一個合理的原因 如果是這次的單一事件，謝票這個理由在我眼中很合理 到長期安排，立委正常使用其職權與規則，也很合理 如果你要一直提出沒有原因的批評-「關你屁事」
+      
+      從制度面來看，如果你是要質疑立委為何要「放棄15分鐘即時追問的機會」意即質疑為何要使用"書面審查"此制度，換句話說就是在質疑書面審查這個制度的存在，請提出修法
+      
+      5. 如果他行使職權的方式合理合法合規，我真的沒很在乎 我舉一個經典案例 前立委張慶忠30秒通過服貿，這就是一個該被檢視的立委如何行使職權 但一個立委使用書面審查，我不覺得該進到檢視行使職權的層面
+    url: https://www.threads.com/@borrischiu/post/DgaduDqEylZ
+  - id: DgbXBNrj5kJ
+    author: lichihwu
+    timestamp: "2026-12-02T01:19:57.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgaduDqEylZ
+    text: |
+      1. 連續六次將「放棄15分鐘即時追問」偷換成「反對書面質詢制度」，即使明確澄清，仍反覆要求修法。
+      
+      2. 以合法合規作為合理性的充分理由，把法律當成公共責任與道德評價的上限。
+      
+      3. 主張立委依法選擇監督方式不值得批評，卻又引用張慶忠30秒服貿，承認立委行使職權的方式應受檢驗。
+      
+      4. 從制度存廢、謝票行程、合法合規，到只看質詢內容，理由不斷改變，維護沈伯洋的結論始終不變。
+      
+      沈伯洋主導的選戰，造勢現場留下垃圾，水上應援船向河川撒金紙，涉及法律禁止的廢棄物棄置行為；更在未提出明確統計依據的情況下，以「台北兒虐不當事件六都之首」攻擊對手施政。
+      
+      這時候，合法合規不再是問題，連未經充分舉證的指控也不妨礙你繼續支持沈伯洋。
+      
+      面對公民監督，你反覆改寫問題，最後甚至以「關你屁事」否定他人批評的正當性。
+      
+      從這套論證呈現的判準來看，決定什麼值得批評的，不是法律、事實或公共責任，而是政治立場。
+      
+      當陣營先於原則，思考就不再用來檢驗結論，而只剩下替結論辯護。
+    url: https://www.threads.com/@lichihwu/post/DgbXBNrj5kJ
+  - id: DgbaoiNo2ZW
+    author: borrischiu
+    timestamp: "2026-12-02T01:51:32.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgbXBNrj5kJ
+    text: |
+      你一直想強調我改問題改理由，想藉此強調你的論述正當性 但我一直有提出說明和舉例並逐句回覆，看來你好像不想聽 我也懶得繼續回你了，留個我自己的邏輯總結看你有沒有想認真回覆吧 --- 邏輯：如果一個人合理、合乎道德地使用合法制度卻被批評，那只有兩種可能—不是制度有問題，就是批評的人有問題。 套用此邏輯的兩個面向
+      
+      1.沈伯洋書面質詢 書面與口頭並用本就是立院常態，口頭質詢也早依議程排定在兩週後，現在你罵他「放棄15分鐘即時追問」，那請問： 是「放棄15分鐘即時追問」的制度有問題？有問題請去修法。 還是你有問題？請說清楚批評的標準。
+      
+      2.對照張慶忠30秒服貿案 就算退一萬步用當年國民黨的視角看，他「合法合規」使用了召委職權；但正因為多數公民認為此舉嚴重違反審議民主的「政治道德」，才引爆太陽花學運。
+    url: https://www.threads.com/@borrischiu/post/DgbaoiNo2ZW
+  - id: Dgbcbyzj25x
+    author: lichihwu
+    timestamp: "2026-12-02T02:07:16.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: DgbaoiNo2ZW
+    text: |
+      「合理、合乎道德」是需要證明的結論，不是可以預先塞進前提的事實。
+      
+      你拿張慶忠30秒服貿為例，承認合法行使職權仍可能違反政治道德。
+      
+      輪到沈伯洋，卻直接預設他的選擇合理且合乎道德，再宣布不是制度有問題，就是批評者有問題。
+      
+      你不是用證據證明結論，而是用結論證明結論。
+    url: https://www.threads.com/@lichihwu/post/Dgbcbyzj25x
+  - id: DgbdUOYIzR5
+    author: borrischiu
+    timestamp: "2026-12-02T02:14:58.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: Dgbcbyzj25x
+    text: "所以你該做的不就是論述為何你覺得沈伯洋使用書面審查不合理或是不合道德嗎? 這就是我一直在問你的原因阿 我覺得沈伯洋使用書面審查不好(X) 我覺得沈伯洋使用書面審查不好，因為XXXXXX，所以我覺得不合理/不合道德(O) 阿我先講喔，拜託你不要說 「我覺得沈伯洋使用書面審查不好，因為會放棄15分鐘即時追問的權利，所以我覺得不合理」 我真的挺怕你這樣回覆的，這樣回覆在我看來就是「我覺得沈伯洋請假不好，因為這樣他會不來學校」 好了，請詳述你的原因，順便也可以附上如果是藍白用書面審查你的看法就更好了"
+  - id: Dgbd6JIjz5g
+    author: lichihwu
+    timestamp: "2026-12-02T02:20:09.000Z"
+    relation: unknown
+    text: |
+      2018年柯建銘宣布民進黨團決議縮減總質詢；2020年鄭運鵬公開提出縮時，理由是讓行政團隊專心防疫。
+      
+      我批評的是執政黨團主動縮減立委監督行政院的機會。
+      
+      你卻一次又一次改寫成「反對立委使用書面質詢」，現在甚至要求我回答藍白立委使用書面質詢的問題。
+      
+      連批評的對象、行為與責任都替換掉，再要求我證明自己沒有雙標。
+      
+      你不是在反駁我的論點，而是在要求我對你捏造的論點負責。
+    url: https://www.threads.com/@lichihwu/post/Dgbd6JIjz5g
+  - id: DgbeMC6I7fF
+    author: borrischiu
+    timestamp: "2026-12-02T02:22:35.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: Dgbd6JIjz5g
+    text: "正想說你正常了點，結果又回來了，好吧🤷🤷🤷"
+    url: https://www.threads.com/@borrischiu/post/DgbeMC6I7fF
