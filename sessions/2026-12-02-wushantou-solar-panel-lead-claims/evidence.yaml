@@ -1,0 +1,325 @@
+session:
+  id: 2026-12-02-wushantou-solar-panel-lead-claims
+  project: Politics
+  title: 烏山頭水庫光電板鉛溶出：黃柏叡指控、江明宗中性水數據與環境部回應
+  started_at: '2026-12-02T19:34:40+08:00'
+  updated_at: '2026-12-02T19:34:40+08:00'
+  status: active
+topics:
+- 烏山頭水庫光電
+- 破碎光電板浸泡實驗
+- 鉛溶出與水質標準
+- 社群指控的原圖查核
+- 江明宗／黃柏叡貼文對照
+sources:
+- id: S001
+  source_type: primary
+  publisher: 柏叡黃（Facebook 帳號 bairuih）
+  title: 2026-12-02：指控江明宗刪除環境部表格中浸泡條件
+  url: https://www.facebook.com/bairuih/posts/pfbid03n6JmFhvZpBEn4rQxfWEQwAwBuyEdjY8SZcj5WNV1o1vwy4LEU7Aes8Q77ENLjRTl
+  published_at: '2026-12-02T12:00:00+08:00'
+  observed_at: '2026-12-02T19:29:14+08:00'
+  retrieval_status: reachable
+  notes:
+  - 根據使用者提供的 2026-12-02 擷取 YAML；本次未獨立取得 FB 原頁、兩張隨附圖片的可保存原檔。reachable 代表使用者擷取時可取得，非本次登入驗證。
+  - author_timestamp 由使用者資料 2026-12-02T04:00:00.000Z 換算為臺灣時間。
+  - '擷取貼文全文（包含擷取末尾「顯示較少」介面字樣）：
+
+    這是一個非常典型的抹黑案例，台南老草江明宗貼環境部的檢驗報告，但刻意抹掉光電板泡在不同液體的資訊。在一般水並沒有出現過高的鉛，泡在PH2.8才會超過警戒值。但你喝的是這種酸度跟清潔劑差不多的水嗎？江明宗後來不敢再回這則留言了，但他到處貼，效果就已經達到了。———原串的留言如下：沒錯！絕對不會是從蟲洞跑出來的。只是不知道您有沒有注意到您貼的表格有兩排「一個月、三個月」的數據？前面一組數字相當低。右邊另一組相當高。光看鉛的值，右邊一組超標了！這也是您的論點依據吧！但是，為什麼同樣是三個月，會有兩組數據？為什麼要做兩次，答案還差這麼多？表格上面「様品名稱」右邊為什麼有兩個空白的大格子？因為，他們把那兩格的字塗掉了！因為本來的報告上面左空格寫著：「浸泡試劑水（PH
+    6-7)」，右邊空格寫著「浸泡TCLP萃取液（PH2.8)酸性」。也就是說在正常水中浸泡三個月，鉛含量仍是遠低於警戒值（左邊那一組）。但是在強酸浸泡三個月後鉛的釋出量會超過警戒值（右邊那一組）。如果我們會喝到這種溶量的鉛水，我想您會同意，在鉛害死我們之前，我們已經因爲喝了PH2.8的水泡的茶、煮的湯，沒兩天就進醫院了。這酸性相當於市場上洗浴室鈣垢的清潔劑了。水庫的水有這樣酸性嗎？而且光電板不是整天泡在水中發電，一直釋放鉛等重金屬。你要耽心的是你家大樓的舊水管。如果仍是鉛管，那就真的是大量鉛整天泡在水裏直接泡茶了！所以，我不認同他們為了選舉，不擇手段。
+    顯示較少'
+  - 附圖一（Facebook CDN，網址可能過期）：https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-6/935937525_29267686399509015_5063108708440666426_n.jpg
+  - 附圖二（Facebook CDN，網址可能過期）：https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-6/936889427_29267686416175680_2701934468847298724_n.jpg
+  - 其留言提供 Threads 分享入口 https://www.threads.com/share/_1qP08Xut；未找到/核對被指修改圖的獨立原始貼文。
+- id: S002
+  source_type: primary
+  publisher: 江明宗（Facebook Reel）
+  title: 2026-12-01：明確引用中性水鉛溶出一個月與三個月數值
+  url: https://www.facebook.com/reel/1182943224257808
+  published_at: '2026-12-01T09:23:54+08:00'
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 使用者於 2026-12-02 擷取提供影片說明文字，非本次逐格檢視影片；原文完整保存如下。
+  - '擷取原文：
+
+    陳亭妃市長，請看環境部自己的數據。
+
+
+    光電板泡在中性水裡：
+
+    🔴 1 個月，鉛溶出 0.00076
+
+    🔴 3 個月，鉛溶出 0.0298
+
+    三個月增加約 39 倍。
+
+
+    這不是強酸實驗，而是一般中性的水。烏山頭水庫是台南人的水源，光電板泡得越久，溶出的鉛就越多。
+
+
+    這個數字台南市民不安心。
+
+    你打算什麼時候移除烏山頭水庫光電板？
+
+
+    #烏山頭水庫 #水庫零光電 #台南 #飲用水安全'
+  - 數字原文未附 mg/L 單位；與環境部實驗表對照，實驗數值的單位為 mg/L。
+- id: S003
+  source_type: primary
+  publisher: 環境部（FB @MOENV.TW，在江明宗 Reel 下的留言）
+  title: 環境部留言指實驗使用破碎光電板、不是水庫實際水質
+  url: https://www.facebook.com/reel/1182943224257808/?comment_id=30536221389311154
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 來源是使用者提供擷取的留言，published_at 未附，原文末尾已截斷，不得視為完整回應。
+  - '擷取可得留言：
+
+    環境部提醒，引用科學實驗數據，必須完整說明實驗條件及背景，不能混為一談。該數據是環境部針對「破碎光電板」在極端條件下進行長時間浸漬的實驗結果，目的是了解光電板在受損情況下可能產生的環境風險，並非正常使用中的光電板檢測數據，更不是烏山頭水庫的實際水質監'
+- id: S004
+  source_type: primary
+  publisher: 環境部國家環境研究院
+  title: 國環院澄清網傳訊息光電板水質超過飲用水標準 請勿錯引標準
+  url: https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2069
+  published_at: '2025-11-14'
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 2025 年 11 月 14 日官方稿明確轉述江明宗當時引用「pH 6–7、浸泡三個月 0.0298 mg/L」並比較處理後飲用水 0.01 mg/L；此稿證明機關曾作該記載，未獨立取得江當年原貼原圖。
+  - 官方指水庫是未處理原水應比 0.05 mg/L；官方實驗與解釋不因此免於獨立核對。
+- id: S005
+  source_type: secondary
+  publisher: 台灣事實查核中心
+  title: 網傳「環境部破碎光電板實驗，鉛含量遠超過飲用水、灌溉水標準」？（報告 3884）
+  url: https://tfc-taiwan.org.tw/fact-check-reports/taiwan-epa-solar-panel-test-lead-levels-meet-water-quality-standards/
+  published_at: '2025-11-04'
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 第三方對照實驗數據與處理前後水質標準。
+  - 中性水（pH6–7）一個月 0.00076 mg/L、三個月 0.0298 mg/L；酸性（pH2.88）一個月 0.686 mg/L、三個月 1.91 mg/L。
+  - 未處理水源標準 0.05 mg/L、處理後飲水標準 0.01 mg/L；TCLP 應對有害廢棄物認定，不可與飲用水標準直接比較。
+- id: S006
+  source_type: primary
+  publisher: 環境部國家環境研究院
+  title: 極端情境模擬，請勿錯引標準
+  url: https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2117
+  published_at: '2025-10-22'
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 環境部表示試驗粉碎破損面板，分別在純水與酸液浸泡 1–3 個月；TCLP 溶出與水質比較分別有不同目的。
+  - 官方聲明須按其內容及證明力使用，不等同獨立證明所有場域風險為零。
+- id: S007
+  source_type: secondary
+  publisher: 環境資訊中心（鄒敏惠）
+  title: 烏山頭水庫光電爭議 候選人喊「拆定了」：一再被澄清的說法，如何從議會質詢走入地方選戰
+  url: https://e-info.org.tw/node/244107
+  published_at: '2026-11-20'
+  observed_at: '2026-12-02T19:34:40+08:00'
+  retrieval_status: reachable
+  notes:
+  - 調查報導整理江明宗曾比較處理後飲水與原水、引用 39 倍、反覆要求拆除；並引述 R+A 抽樣 15 則未提工研院 2026-05-13 未檢出鉛的採樣。
+  - 「未提」限於該研究所檢視 15 則，非全數貼文；媒體的「曲解／謠言」定性是該媒體判斷，應拆解成可逐一驗證的事實。
+facts:
+- id: F001
+  statement: 黃柏叡在 2026-12-02 貼文指控江明宗貼環境部表格但刻意遮掉 pH6–7 與 pH2.8 浸泡條件。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S001
+  evidence_summary: 使用者提供一手貼文擷取，確實載有該指控；僅證明他提出指控。
+  verification_notes:
+  - 兩張圖片本次未直接與環境部原報及江明宗原帖影像比對。
+  - 不能將作者指控當成江明宗確實改圖的既成事實。
+  tags:
+  - 光電板
+  - 烏山頭
+  - 貼文指控
+- id: F002
+  statement: 江明宗 2026-12-01 Reel 明確寫「中性水」、「這不是強酸實驗」及 0.00076、0.0298、約 39 倍。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S002
+  evidence_summary: 使用者提供原貼文文字，逐項載明中性水、1 與 3 個月數字。
+  verification_notes:
+  - 一手擷取證明該特定貼文內容；尚未直接讀取影片影像。
+  tags:
+  - 光電板
+  - 中性水
+  - 江明宗
+- id: F003
+  statement: 公開環境部實驗資料顯示破碎光電板浸泡中性水（pH6–7）1 個月及 3 個月的鉛檢出濃度分別為 0.00076 與 0.0298 mg/L；酸性液 pH2.88 對應 0.686 與 1.91
+    mg/L。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S005
+  - S006
+  evidence_summary: 第三方查核中心核對環境部簡報數值；環境部也說明試驗目的。
+  verification_notes:
+  - 本次未對原始實驗完整方法、重複數與不確定度逐頁核對。
+  - 實驗對象為預先破碎的光電板，不是烏山頭水庫現場採樣。
+  tags:
+  - 實驗數據
+  - 鉛
+  - pH
+- id: F004
+  statement: 0.0298/0.00076 = 約 39.21，故江明宗所稱「約 39 倍」在數學上正確。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S002
+  - S005
+  evidence_summary: 按已公開的兩個數值直接計算，約為 39.21 倍。
+  verification_notes:
+  - 39 倍是兩個浸泡時間點濃度之比，不是超過水質標準 39 倍。
+  - 兩個點無法證明在所有後續時間或實際水庫皆單調增加。
+  tags:
+  - 算術
+  - 實驗數據
+- id: F005
+  statement: 環境部 2025-11-14 的官方澄清已明確記載江明宗當時引用 pH6–7 中性水 3 個月 0.0298 mg/L 的數據。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S004
+  evidence_summary: 官方稿全文直接轉述江氏的當年引用內容。
+  verification_notes:
+  - 是強力的歷史反證，削弱「他到 2026-12-01 才改談中性水」的說法。
+  - 仍應另取 2025-11-14 江氏當日原文，核對是否有斷章取義。
+  tags:
+  - 時間線
+  - 中性水
+- id: F006
+  statement: 中性水三個月鉛 0.0298 mg/L，低於水源原水 0.05 mg/L、但高於處理後飲用水 0.01 mg/L 標準。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S004
+  - S005
+  evidence_summary: 兩個用途不同的飲用水標準與中性試驗結果數值對照。
+  verification_notes:
+  - 不應由實驗燒杯濃度直接認定實際水庫污染。
+  - 指標達標不等於未來一切風險不存在。
+  tags:
+  - 水質標準
+  - 比較基準
+- id: F007
+  statement: 環境部在江氏 2026-12-01 Reel 留言回應「破碎光電板」「極端條件」「不是實際水質」。
+  status: partial
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S003
+  evidence_summary: 使用者擷取之官方帳號回應片段；尾部遭截斷。
+  verification_notes:
+  - 無法核定完整語意及發布時間。
+  - 其確實說明樣本條件，但未直接否認數值存在。
+  tags:
+  - 官方回應
+- id: F008
+  statement: 環境資訊中心 2026-11-20 報導江氏曾用 0.0298 mg/L 與處理後飲用水 0.01 mg/L 比較，並引用未檢出鉛的實際採樣。
+  status: verified
+  observed_at: '2026-12-02T19:34:40+08:00'
+  source_ids:
+  - S007
+  - S004
+  evidence_summary: 報導逐項記載江氏 2025–2026 的說法，官方 2025-11-14 澄清稿亦支持其中錯用標準的段落。
+  verification_notes:
+  - 此處 verified 僅指報導內容與部分官方紀錄可核對，不等於採納報導所有價值定性。
+  tags:
+  - 歷史比較
+  - 媒體查核
+claims:
+- id: C001
+  statement: 江明宗曾刻意遮掉環境部表格的中性與酸性浸泡欄位，藉以欺騙讀者。
+  status: unresolved
+  supports: []
+  contradicts: []
+  related_facts:
+  - F001
+  - F002
+  - F005
+  reasoning_notes: 黃柏叡有具體指控，但需要江明宗被指那張原始圖及環境部完整版對比，並核對貼文時間；他另曾明確引用中性數據，不足以證明或否定特定圖片有無改動或意圖。
+- id: C002
+  statement: 江明宗只會引用酸性 pH2.88 之鉛溶出實驗，並未引用中性水數據。
+  status: contradicted
+  supports: []
+  contradicts:
+  - F002
+  - F005
+  related_facts:
+  - F003
+  reasoning_notes: 2026-12-01 貼文明列中性水數據；2025-11-14 官方稿更記載江當時已引用中性水。此命題如限縮為「某特定圖」需另查。
+- id: C003
+  statement: 破碎光電板中性水實驗中，三個月鉛濃度高於一個月。
+  status: supported
+  supports:
+  - F003
+  - F004
+  contradicts: []
+  related_facts: []
+  reasoning_notes: 在公布的兩個觀察時點支持；不等於所有時間皆持續增加，也不等於正常完整面板在水庫中發生同樣現象。
+- id: C004
+  statement: 上述溶出實驗已證明烏山頭水庫實際鉛污染超標。
+  status: unsupported
+  supports: []
+  contradicts: []
+  related_facts:
+  - F003
+  - F006
+  reasoning_notes: 不同實驗場域且非實際水庫採樣；需獨立檢測證據。2025 查核中心援引當時實測未超標，但不能推為永久零風險。
+- id: C005
+  statement: pH 約 2.8 的飲用液體本身必然使飲用者在兩天內住院。
+  status: unsupported
+  supports: []
+  contradicts: []
+  related_facts:
+  - F001
+  reasoning_notes: 黃柏叡以此類比酸洗劑並推論急性損害，沒有給出成分與酸量等必要條件；pH 數字不能單獨推論腐蝕性與臨床後果。待另以化學／醫學資料核對。
+- id: C006
+  statement: 江明宗引用的數據準確，所以水庫光電板應立即拆除。
+  status: unresolved
+  supports:
+  - F002
+  - F003
+  - F004
+  contradicts: []
+  related_facts:
+  - F006
+  - F008
+  reasoning_notes: 科學實驗數據與拆除政策必要性是兩個命題。政策選擇尚須破損機率、長期監測、成本、替代方案與風險治理證據。
+searches:
+- id: Q001
+  observed_at: '2026-12-02T19:34:40+08:00'
+  platform: GitHub（politics-db connector）
+  query: 光電板、烏山頭、江明宗
+  scope: lichih/politics-db default branch 的文字搜尋
+  result: not_found
+  notes: 三組關鍵字此輪未返回結果；不代表 repo 裡絕無相關檔案或其他寫法。
+- id: Q002
+  observed_at: '2026-12-02T19:34:40+08:00'
+  platform: Web search + 開頁
+  query: 環境部 光電板 破碎 中性水 0.00076 0.0298；江明宗 2025-11-14
+  scope: 環境部官網、台灣事實查核中心、環境資訊中心
+  result: found
+  notes: 找到了 S004–S007，核對試驗數字、比較標準與 2025 年已公開引用中性水的時間線。
+- id: Q003
+  observed_at: '2026-12-02T19:34:40+08:00'
+  platform: 本輪媒體來源／社群擷取
+  query: 黃柏叡指稱江明宗刪除 pH 欄位的原始圖片版本
+  scope: 兩個使用者提供的擷取來源、公開文章與查核報導
+  result: partial
+  notes: 見到黃柏叡指控和兩張圖片的暫時性 URL，但未取得被指原始圖與環境部完整版逐像素比對；不能斷言有無故意刪除。
+promotion:
+  cases: []
+  comparators: []
+  research: []
+notes:
+- 這是保存來源、時間線與可重用之查核結論的 session evidence，不是對任一人物動機/違法的定論。
+- 首要待查：比對黃柏叡所指江明宗「抹掉兩欄」的特定原圖與環境部原表；核實是否同一貼文、是否後續更正及圖片時間。
+- 應補查完整實驗原報（樣本重量、破碎程度、水體體積、浸泡方法、測量不確定度）、烏山頭各期原水點位採樣與破損事件；不把「目前未檢出」當成「永久安全」。
+- 關鍵修正：2026-12-01 江明宗影片與 2025-11-14 環境部澄清共同反駁了「江明宗從未使用中性水數據」；但不直接反駁某次發圖是否故意遮蓋欄位。
+- 這份檔案中，使用者提供的 FB 文字是可核對的擷取證言；原頁與原始圖片尚待另行取證。
