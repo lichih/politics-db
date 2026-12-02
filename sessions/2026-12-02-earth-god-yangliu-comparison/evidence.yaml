@@ -1,0 +1,414 @@
+session:
+  id: "2026-12-02-earth-god-yangliu-comparison"
+  project: Politics
+  title: "新莊土地公與洋流：陳世軒選服、沈伯洋問政及造神類比查核"
+  started_at: "2026-12-02T15:15:00+08:00"
+  updated_at: "2026-12-02T15:15:00+08:00"
+  status: active
+topics: ["陳世軒", "新莊土地公", "沈伯洋", "洋流", "造神", "施政總質詢", "口頭質詢", "選民服務", "品牌敘事", "雙重標準"]
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "Threads @a_1b_2c_383"
+    title: "2026-12-02 將洋流造神與新莊土地公並置之原貼文"
+    url: "https://www.threads.com/@a_1b_2c_383/post/DgbnaWxEUv4"
+    published_at: "2026-12-02T11:43:11+08:00"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["使用者提供deterministic Threads YAML與部分回覆；並已讀取開啟分頁確認根貼文。"]
+  - id: S002
+    source_type: primary
+    publisher: "全國法規資料庫"
+    title: "立法院職權行使法第18、20、22、23條"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020058"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["法定個人質詢至多兩議題合計30分鐘；口頭即問即答；書面回覆原則15日；無一口頭一書面強制限制。"]
+  - id: S003
+    source_type: primary
+    publisher: "立法院"
+    title: "2026-12-01院會施政總質詢發言名單"
+    url: "https://www.ly.gov.tw/Pages/MeetInfo.aspx?InfoType=speakers&nodeid=45028"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["既有politics-db查核十九筆安排中沈伯洋、蘇巧慧註記書面，黃仁兩個議題均口頭，高金素梅30分鐘；名單不等於實際發言分鐘。"]
+  - id: S004
+    source_type: primary
+    publisher: "沈伯洋（新聞引述本人留言）"
+    title: "沈伯洋稱自2024年起每次個人質詢固定一口頭一書面"
+    url: "https://news.tvbs.com.tw/politics/4058830"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["本人稱2026-12-01是書面、12月中另有口頭；尚未逐會期獨立核算全部實際分鐘。"]
+  - id: S005
+    source_type: primary
+    publisher: "公民監督國會聯盟"
+    title: "2025-10-29立院質詢再現烏龍球：即時口頭對答與書面差異"
+    url: "https://ccw.org.tw/news/20251029"
+    published_at: "2025-10-29"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["公督盟肯定口頭現場對答、追問與承諾，批評部分立委過度依賴書面；其口頭率屬委員會母體，不能與院會分鐘數混用。"]
+  - id: S006
+    source_type: primary
+    publisher: "新北市議會議案系統"
+    title: "陳世軒案號30624：福營路綠色行人標線提案未獲採納"
+    url: "https://bms.ntp.gov.tw/NewTCAV/BillQuery/BillQuery_Form_Context.aspx?BillNO=30624"
+    published_at: "2024-02-27"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["市府回覆因路幅不足而維持現況；搜尋索引載明案由及回覆，原始頁面另行開啟曾受阻。"]
+  - id: S007
+    source_type: primary
+    publisher: "新北市議會議案系統"
+    title: "陳世軒案號31283：新莊至中和公車增班提案"
+    url: "https://bms.ntp.gov.tw/NewTCAV/BillQuery/BillQuery_Form_Context.aspx?BillNO=31283"
+    published_at: "2024-07-30"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["市府回覆982公車由88增至96再至114班次，背景包括地震造成環狀線停駛；不能把結果獨歸陳世軒。"]
+  - id: S008
+    source_type: primary
+    publisher: "新北市議會議案系統"
+    title: "陳世軒案號34420：中港國小YouBike斜停提案"
+    url: "https://bms.ntp.gov.tw/NewTCAV/BillQuery/BillQuery_Form_Context.aspx?BillNO=34420"
+    published_at: "2025-10-23"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["市府當時回覆預計2025-11-04會勘；不等於方案完工。"]
+  - id: S009
+    source_type: secondary
+    publisher: "報導者觀測站"
+    title: "2025-06-25陳世軒新北市政總質詢逐字稿"
+    url: "https://lawmaker.twreporter.org/council/a/new-taipei-6a5140f55e-3"
+    published_at: "2025-06-25"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["市長侯友宜與交通、消防、教育等局長列席，陳世軒當場問答。"]
+  - id: S010
+    source_type: secondary
+    publisher: "報導者觀測站"
+    title: "2025-11-26陳世軒審查委員會社安網預算質詢逐字稿"
+    url: "https://lawmaker.twreporter.org/council/a/new-taipei-e3bd4b5625-2"
+    published_at: "2025-11-26"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["陳詢問衛生局服務量目標下降與預算增加之關係，官員現場回答。"]
+  - id: S011
+    source_type: secondary
+    publisher: "三立新聞（Yahoo轉載）"
+    title: "2026-09新莊公園路坑洞：陳回應與原陳情者確認修復"
+    url: "https://tw.news.yahoo.com/台灣人反映路上大洞-點名議員-秒處理-中國網友好羨慕-下巴掉了-080200699.html"
+    published_at: "2026-09-15"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["媒體記載3小時回應、4天回報修復、原陳情者確認；尚缺市府工程工單。"]
+  - id: S012
+    source_type: secondary
+    publisher: "NOWnews"
+    title: "選後陳世軒18分鐘回覆景觀湖問題；報導整理八千件宣稱"
+    url: "https://www.nownews.com/amp/news/6896813"
+    published_at: "2026-11-30"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["湖面事件只核到回覆與交辦；8000選服和1000交通改善主要源自評論粉專彙整，未取得外部逐案去重審計。"]
+  - id: S013
+    source_type: secondary
+    publisher: "國會在幹嘛"
+    title: "沈伯洋國會質詢、法案與官員承諾索引"
+    url: "https://openlawmaker.org/l/shen-pao-yang"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["目前索引257段質詢發言、41法案、1案到三讀；不可與議員不同平台統計直接比較。"]
+  - id: S014
+    source_type: secondary
+    publisher: "國會在幹嘛"
+    title: "沈伯洋2026-11-11外交及國防委員會問政內容"
+    url: "https://openlawmaker.org/l/shen-pao-yang/speeches"
+    published_at: "2026-11-11"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["詢問軍醫院資安與軍中借貸等，國防部與軍醫局有具體答覆及承諾；承諾尚非完成。"]
+  - id: S015
+    source_type: secondary
+    publisher: "天下雜誌"
+    title: "沈伯洋如何造洋流：198天品牌戰"
+    url: "https://www.cw.com.tw/article/5143220"
+    published_at: "2026-10-08"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["引述綠營幕僚描述大型行銷計畫；不能因此說明洋流最早全由競辦發明。"]
+  - id: S016
+    source_type: primary
+    publisher: "民主進步黨"
+    title: "2026-09-30正式洋流號與船員、造浪者行動"
+    url: "https://www.dpp.org.tw/media/contents/11790"
+    published_at: "2026-09-30"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["可證明正式黨與競選組織使用品牌，不等於其對候選人能力的人格評價是真實事實。"]
+  - id: S017
+    source_type: secondary
+    publisher: "中央社"
+    title: "洋流初由支持者自發創作，後獲競辦及民進黨吸納"
+    url: "https://www.cna.com.tw/news/aipl/202611280212.aspx"
+    published_at: "2026-11-28"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["支持者先行與官方後續吸納是不同時間階段。"]
+  - id: S018
+    source_type: primary
+    publisher: "沈伯洋競選官網"
+    title: "洋流歌曲共創平台293首"
+    url: "https://puma.taipei/songs"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["已由2026-10-24既有evidence核對；廣泛收錄不代表競辦逐首創作或背書。"]
+  - id: S019
+    source_type: secondary
+    publisher: "民視"
+    title: "馬郁雯：沈伯洋還有什麼不會的"
+    url: "https://www.ftvnews.com.tw/video/detail/pYMDLie5R48"
+    published_at: "2026-09-06"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["具體有限表現被同黨候選人外推為泛化能力，不等於競辦本人原話。"]
+  - id: S020
+    source_type: secondary
+    publisher: "民視"
+    title: "蔡其昌：百年難得一見的練武奇才"
+    url: "https://sport.ftvnews.com.tw/news/detail/2026A09W0437"
+    published_at: "2026-10-09"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["蔡其昌同黨政治盟友的公開讚語，媒體選材傳播；不能混同為客觀能力評鑑。"]
+  - id: S021
+    source_type: primary
+    publisher: "陳世軒社群影片"
+    title: "2026-11-25新莊土地公KUSO平安符活動"
+    url: "https://www.youtube.com/watch?v=Czmppnu2NcM"
+    published_at: "2026-11-25"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["陳世軒已把自發暱稱轉化為自身行銷，不可稱完全沒有政治人物偶像化。"]
+  - id: S022
+    source_type: primary
+    publisher: "politics-db既有查核"
+    title: "沈伯洋品牌與造神文本事證"
+    url: "https://github.com/lichih/politics-db/blob/main/sessions/2026-10-24-shen-campaign-branding-deification/evidence.yaml"
+    published_at: "2026-10-24"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["先前已逐項核對政治盟友、官方和媒體不同主體；尚無同母體全量量化差異。"]
+  - id: S023
+    source_type: primary
+    publisher: "politics-db既有查核"
+    title: "民進黨歷史縮時與2026-12-01沈伯洋書面質詢"
+    url: "https://github.com/lichih/politics-db/blob/main/sessions/2026-12-01-legislative-interpellation-dpp-practice/evidence.yaml"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["2020有縮時提議、2024有反對縮時及書面慣例；沒有取得2026沈個案受黨團命令的直接文件。"]
+  - id: S024
+    source_type: primary
+    publisher: "politics-db既有查核"
+    title: "洋流選後批評免疫與沈本人反向表態"
+    url: "https://github.com/lichih/politics-db/blob/main/sessions/2026-12-01-yangliu-criticism-identity-doublethink/evidence.yaml"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T15:15:00+08:00"
+    retrieval_status: reachable
+    notes: ["Q塔將敗選歸責選民水準，沈本人11/28則曾要求勿檢討台北人；不能歸為同一人說法。"]
+facts:
+  - id: F001
+    statement: "原Threads貼文僅將洋流造神與新莊土地公稱號並列，沒有提出同一批人雙標的具體成對案例。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S001]
+    evidence_summary: "原文與回覆可核對，所指『草』是概括群體而非具名paired evidence。"
+  - id: F002
+    statement: "立法委員個人施政總質詢兩議題合計不超過30分鐘，分二議題每題至多15分鐘；口頭即問即答，法無一口頭一書面之強制。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S002]
+    evidence_summary: "法條第18、20條明文；書面回覆另見第23條。"
+  - id: F003
+    statement: "沈伯洋公開表示從2024年起個人施政總質詢固定一口頭一書面；2026-12-01官方名單註記其書面。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S003, S004]
+    evidence_summary: "本人自述與院會名單吻合；歷史全部會期仍應逐期獨立核對。"
+  - id: F004
+    statement: "公督盟公開肯定即時口頭對答並批評過度倚賴書面質詢。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S005]
+    evidence_summary: "2025-10-29公督盟原文；此處不把委員會口頭率當院會分鐘數。"
+  - id: F005
+    statement: "陳世軒曾提設行人標線未獲採納、曾提公車增班而市府回覆有增班、曾提YouBike斜停待會勘。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S006, S007, S008]
+    evidence_summary: "原始議案系統搜尋索引載明案由及市府各種結果，不能將提案一律計入完成。"
+  - id: F006
+    statement: "陳世軒確有2025年市政總質詢及審查委員會對社安網預算與績效現場追問。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S009, S010]
+    evidence_summary: "報導者觀測站提供時間、參與人員與問答逐字稿。"
+  - id: F007
+    statement: "2026年9月公園路坑洞事件可追蹤陳回應、四日後修復回報、原陳情者確認。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S011]
+    evidence_summary: "媒體保存前後順序與居民確認；施工工單尚未取得。"
+  - id: F008
+    statement: "選後景觀湖事件陳18分鐘內回覆交辦，尚不代表已完工。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S012]
+    evidence_summary: "回應與行政完工是不同事實。"
+  - id: F009
+    statement: "八千件選服、一千件交通改善尚未取得逐案清單、去重及完成率的外部審計。"
+    status: partial
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S012]
+    evidence_summary: "數字有新聞及粉專傳播，但未核實統計方法；未找到資料不等於不存在。"
+  - id: F010
+    statement: "沈伯洋確有委員會問政與法案紀錄，包含2026-11-11國防資安、軍中借貸質詢。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S013, S014]
+    evidence_summary: "索引257段發言、41件法案；不得稱他完全沒問政，也不得把官員承諾直接視為完成。"
+  - id: F011
+    statement: "洋流由支持者創意發展、後續被正式競辦及民進黨吸收成船員造浪者與長期品牌戰。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S015, S016, S017]
+    evidence_summary: "同時保留民間發端與正式組織後期推廣的時間序列。"
+  - id: F012
+    statement: "沈伯洋競選生態可確認官方歌曲平台與盟友的泛化能力、稀有性稱讚。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S018, S019, S020, S022]
+    evidence_summary: "候選人、官方、政治盟友與媒體責任分層，不混算。"
+  - id: F013
+    statement: "陳世軒本人曾使用土地公KUSO平安符作為政治宣傳。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S021]
+    evidence_summary: "可觀察陳方也將稱號轉成候選人符號。"
+  - id: F014
+    statement: "已有支持者將沈敗選歸因選民水準的理想化樣本，且沈本人敗選當晚公開反對責怪選民。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S024]
+    evidence_summary: "支持者反應是存在性樣本，不能直接歸責候選人下令。"
+  - id: F015
+    statement: "歷史可證民進黨團曾公開提議縮時及有書面慣例，但2026沈個別黨團指令未取得。"
+    status: verified
+    observed_at: "2026-12-02T15:15:00+08:00"
+    source_ids: [S023]
+    evidence_summary: "歷史模式與特定人具體指令屬不同命題。"
+claims:
+  - id: C001
+    statement: "兩者都存在政治人物的形象行銷或符號吸收現象。"
+    status: supported
+    supports: [F011, F013]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "這只證明品牌共同特徵，不能推出崇拜型態同一。"
+  - id: C002
+    statement: "光靠土地公神明字眼，就能證明陳世軒的造神與洋流等量或程度更高。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F005, F007, F011, F012, F013]
+    reasoning_notes: "需要評估績效可核性、人格無上限化、組織吸收和批評免疫，而非字面相似。"
+  - id: C003
+    statement: "陳世軒宣稱的所有八千件選服均已完成且全屬本人功勞。"
+    status: unsupported
+    supports: []
+    contradicts: [F005]
+    related_facts: [F007, F008, F009]
+    reasoning_notes: "部分案未採納，改善還涉及市府與其他民代；整體件數未經逐案審計。"
+  - id: C004
+    statement: "沈伯洋完全沒有立法與問政活動。"
+    status: contradicted
+    supports: []
+    contradicts: [F010]
+    related_facts: []
+    reasoning_notes: "已有具體委員會問政、法案及承諾紀錄。"
+  - id: C005
+    statement: "一口頭一書面相較可用兩議題共30分鐘口頭，會減少一個議題可當場追問行政院長的機會。"
+    status: supported
+    supports: [F002, F003, F004]
+    contradicts: []
+    related_facts: [F015]
+    reasoning_notes: "批評的是即時監督機會自我縮限，非禁止書面制度或宣稱全部無問政。"
+  - id: C006
+    statement: "縮減口頭即時追問有降低同黨行政院長當場接受監督壓力的客觀效果，得據此評價政治責任。"
+    status: supported
+    supports: [F002, F003, F004, F015]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "是公開制度安排的政治功能推論，不等於受特定指令或掩護特定弊案。"
+  - id: C007
+    statement: "2026沈伯洋依黨團具體命令縮時以掩護某件弊案已被證實。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F003, F015]
+    reasoning_notes: "需具體指令、協議或所掩護案件資料。"
+  - id: C008
+    statement: "原貼文已舉證同一批小草一面反洋流造神、一面對陳世軒的同型造神免責。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F001]
+    reasoning_notes: "原貼文僅對群體貼標籤，欠缺同帳號、同判準的成對比對。"
+  - id: C009
+    statement: "已知個案顯示陳世軒有可核對的地方服務與議會監督；洋流另有正式品牌與泛化能力敘事，兩者不可只憑暱稱推定相等。"
+    status: supported
+    supports: [F005, F006, F007, F010, F011, F012]
+    contradicts: []
+    related_facts: [F008, F009, F013, F014]
+    reasoning_notes: "這是現有樣本的質性差異，不是雙方完整績效及全體支持者比例的定量結論。"
+searches:
+  - id: Q001
+    observed_at: "2026-12-02T15:15:00+08:00"
+    platform: "GitHub"
+    query: "沈伯洋 洋流 造神 縮時"
+    scope: "politics-db、Fact既有session與文章"
+    result: found
+    notes: "重用10/24品牌、12/1縮時及支持者反應證據。"
+  - id: Q002
+    observed_at: "2026-12-02T15:15:00+08:00"
+    platform: web
+    query: "陳世軒 8000 1000 共同提案 新北市議會 行政回覆"
+    scope: "新北市議會、報導者觀測站、新聞與Threads"
+    result: partial
+    notes: "取得未採納及有回覆個案；尚未取得完整案件清單及統計定義。"
+  - id: Q003
+    observed_at: "2026-12-02T15:15:00+08:00"
+    platform: web
+    query: "沈伯洋2026-12-01書面原稿及2024-2026各會期完整登記"
+    scope: "立院議事、公報及網路索引"
+    result: partial
+    notes: "尚未取得本次原始書面題本、異動歷史和跨會期全部使用分鐘。"
+  - id: Q004
+    observed_at: "2026-12-02T15:15:00+08:00"
+    platform: web
+    query: "新莊土地公起源 第一個命名者"
+    scope: "媒體與社群索引"
+    result: partial
+    notes: "選前已有稱號，但尚未確認首用帳號及最早日期。"
+promotion:
+  cases: []
+  comparators: []
+  research: []
+notes:
+  - "資料層級需分清：市府回函能證明機關回覆，不能憑官方身份獨立證明實際效果。"
+  - "議員與立委法定職務不同，不以民眾案件數與立院發言段數直接比較優劣。"
+  - "對外Fact文章重用既有〈30分鐘的質詢，20%的評鑑〉，不另建重複資料或把書面制度存廢偷換成縮時批評。"
