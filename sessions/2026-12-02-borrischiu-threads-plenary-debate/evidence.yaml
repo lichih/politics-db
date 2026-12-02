@@ -1,0 +1,139 @@
+session:
+  id: "2026-12-02-borrischiu-threads-plenary-debate"
+  project: Politics
+  title: "Threads施政總質詢辯論原文：書面制度、即時追問機會與黨團縮時命題之反覆對照"
+  started_at: "2026-12-02T10:25:21.321+08:00"
+  updated_at: "2026-12-02T10:25:21.321+08:00"
+  status: active
+
+topics:
+  - "Threads"
+  - "院會施政總質詢"
+  - "書面質詢"
+  - "口頭即時追問"
+  - "民進黨黨團"
+  - "論證命題對照"
+  - "政治道德"
+  - "borrischiu"
+  - "lichihwu"
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "Threads / @lichihwu、@borrischiu（使用者提供的社群擷取）"
+    title: "2026-12-01至12-02 共18則Threads回覆逐字擷取"
+    url: "https://www.threads.com/@borrischiu/post/DgbdUOYIzR5"
+    published_at: "2026-12-01/2026-12-02"
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    retrieval_status: reachable
+    snapshot_path: "sessions/2026-12-02-borrischiu-threads-plenary-debate/source-snapshots/threads-DgaCSu5j80n.yaml"
+    notes:
+      - "來源是使用者於2026-12-02提供的Threads擷取文字；captured_at=2026-12-02T02:25:21.321Z。"
+      - "逐字保存18項（含post id、author、timestamp、relation、text及原擷取有提供的url）；未提供之url及unknown relation不擅自補全。"
+      - "本次未獨立重抓Threads，因此reachable只指擷取內容由使用者提供並已留存，不代表每一篇公開網址的即時可達性已重驗。"
+      - "本擷取起點為2026-12-01T12:59:36Z，不含整個主文；原始主文另見既有的2026-12-01施政總質詢研究背景。"
+
+facts:
+  - id: F001
+    statement: "使用者提供的2026年12月2日擷取包含18則按時間排序的Threads貼文及相互回覆，起於DgaCSu5j80n，止於DgbeMC6I7fF。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "快照中依序保留各貼文id、作者、平台時間戳與原文；這是『擷取內容如此記載』的確認，不等於對平台現在狀態獨立驗證。"
+    tags: ["原始擷取", "Threads", "對話時間線"]
+
+  - id: F002
+    statement: "lichihwu在DgaQ0kiD2CA與DgaSKNWD3rQ明確區分『批評放棄口頭追問機會』與『主張廢除書面質詢制度』。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "前者寫『不是書面質詢制度的存在』，後者直接說『口頭質詢、書面質詢都是合法的監督工具』。"
+    verification_notes:
+      - "此處記錄文字主張，不據此判斷個案實際質詢表現。"
+    tags: ["原始命題", "制度存廢", "監督機會"]
+
+  - id: F003
+    statement: "borrischiu在DgaQYBJo0P3、DgaRNV9I5aH、DgaduDqEylZ三次明確要求，若批評書面質詢的選擇，應修改、縮限或廢除該制度。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "貼文保留『修法廢除』『更改立委使用書面審查的權力』『請提出修法』等原文，可與F002對照。"
+    tags: ["命題改寫", "修法要求", "原文比對"]
+
+  - id: F004
+    statement: "borrischiu在DgaZRJuI1N8說『我沒有很在乎他怎麼去使用他的合法權利』，在DgaduDqEylZ又引用張慶忠30秒服貿案作為應檢視職權行使方式的例子。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "可直接比對兩次留言的措辭；是否構成不一致須區分不同事件之實質政治道德判準，不能僅憑引用反例判定同類等同。"
+    tags: ["合法與合理", "比較案例", "張慶忠"]
+
+  - id: F005
+    statement: "borrischiu在DgbaoiNo2ZW提出『如果一個人合理、合乎道德地使用合法制度卻被批評』的二分法；lichihwu在Dgbcbyzj25x回應指『合理、合乎道德』尚須證明。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "原文完整保留雙方對前提、制度及批評標準的直接爭執。"
+    tags: ["論證前提", "政治道德", "二分法"]
+
+  - id: F006
+    statement: "borrischiu在DgbdUOYIzR5要求對方不要再以放棄15分鐘即時追問作理由，並要求對照藍白；lichihwu於Dgbd6JIjz5g重申批評對象是執政黨團縮減監督機會，非單純個別立委使用書面質詢。"
+    status: verified
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    source_ids: [S001]
+    evidence_summary: "逐字快照包含雙方兩則關鍵貼文，並保存最後一則DgbeMC6I7fF回覆『正想說你正常了點，結果又回來了，好吧🤷🤷🤷』。"
+    verification_notes:
+      - "個別立委安排與黨團決定之間的具體因果，仍須獨立取得黨團決議及當期安排，不由此對話推定。"
+    tags: ["黨團縮時", "比較基準", "最新回覆"]
+
+claims:
+  - id: C001
+    statement: "lichihwu在這串留言主張應廢除書面質詢制度。"
+    status: contradicted
+    supports: []
+    contradicts: [F002]
+    related_facts: [F003]
+    reasoning_notes: "文字明確否認此主張；此判定只針對本擷取中公開文字的命題內容。"
+
+  - id: C002
+    statement: "borrischiu於這串留言使用過制度改革、謝票、合法性、質詢內容、政治道德等不同辯護理由，且在最後仍提出個別立委使用書面質詢的比較。"
+    status: supported
+    supports: [F003, F004, F005, F006]
+    contradicts: []
+    related_facts: [F002]
+    reasoning_notes: "記錄可核對的論述時間序列，不將論點調整本身自動判作惡意或不誠實。"
+
+  - id: C003
+    statement: "borrischiu明知對方的原始命題仍故意改寫，以逃避反駁。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F002, F003, F006]
+    reasoning_notes: "可檢驗其用語與回覆結構，不能從文字改寫直接證實內心知情程度或具體故意。"
+
+  - id: C004
+    statement: "此串對話足以證明2026年沈伯洋的個別書面質詢安排，是民進黨團強制下達指示的結果。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F006]
+    reasoning_notes: "公開論戰僅證明雙方各自說法；黨團歷史縮時慣例與本次個案指示需另行取證。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-02T10:25:21.321+08:00"
+    platform: "user_supplied_capture"
+    query: "threads-DgaCSu5j80n.yaml / DgbdUOYIzR5 / 18項Threads回覆"
+    scope: "使用者提供之完整擷取內容；未於本次另行重抓社群網頁"
+    result: found
+    notes: "保留原始擷取作未來查核與論述時間序列分析起點；不將使用者擷取等同Threads官方不可篡改紀錄。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "關聯既有session：sessions/2026-12-01-legislative-interpellation-dpp-practice/evidence.yaml。2020黨團縮時公開主張、2024慣例、2026實際登記等外部事證，應以該文件與後續補證為準。"
+  - "原始快照中缺少本串根貼文DgZNiszD7br（由先前其他擷取提供），不能把此18項截取區段誤稱為所有回覆完整母體。"
+  - "原文包含情緒字眼與評論；歸檔保存不表示politics-db認同任一貼文主張。"
