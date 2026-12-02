@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "新莊土地公與洋流：陳世軒選服、沈伯洋問政及造神類比查核"
   started_at: "2026-12-02T15:15:00+08:00"
-  updated_at: "2026-12-02T15:15:00+08:00"
+  updated_at: "2026-12-02T15:23:59+08:00"
   status: active
 topics: ["陳世軒", "新莊土地公", "沈伯洋", "洋流", "造神", "施政總質詢", "口頭質詢", "選民服務", "品牌敘事", "雙重標準"]
 sources:
@@ -220,6 +220,60 @@ sources:
     observed_at: "2026-12-02T15:15:00+08:00"
     retrieval_status: reachable
     notes: ["Q塔將敗選歸責選民水準，沈本人11/28則曾要求勿檢討台北人；不能歸為同一人說法。"]
+  - id: S025
+    source_type: primary
+    publisher: "立法院IVOD"
+    title: "2025-04-25 黃國昌院會質詢安控中國貼牌監視設備、卓榮泰承諾兩週清查"
+    url: "https://ivod.ly.gov.tw/Demand/Speech/160685"
+    published_at: "2025-04-25"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["黃提出國產安控設備涉嫌中國產品改標及裝設於關鍵設施，要求行政院全面清查，卓公開承諾兩週。"]
+  - id: S026
+    source_type: secondary
+    publisher: "國會在幹嘛（引用立法院IVOD）"
+    title: "2025-05-14 黃國昌再追國防部954部設備與清查回報落差"
+    url: "https://openlawmaker.org/s/161336"
+    published_at: "2025-05-14"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["逐字紀錄黃質疑國防部已於5月2日掌握954部設備，數發部卻未收到；追問設備由誰負責、如何處理及是否由納稅人承擔。"]
+  - id: S027
+    source_type: secondary
+    publisher: "國會在幹嘛（引用立法院IVOD）"
+    title: "2025-06-25 黃國昌續追安控設備拆除及追責"
+    url: "https://openlawmaker.org/s/162846?t=322"
+    published_at: "2025-06-25"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["續追中國貼牌設備拆除與究責；此來源證明追問存在，未完成全部工程或返還款項的獨立驗證。"]
+  - id: S028
+    source_type: secondary
+    publisher: "報導者國會觀測站（逐字稿）"
+    title: "2025-03-18 沈伯洋院會質詢醫院資安及公益揭弊者保護法網站惡意程式"
+    url: "https://lawmaker.twreporter.org/congress/a/159313"
+    published_at: "2025-03-18"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["沈指出醫院資料外洩及政府指定網站被植入惡意程式問題，要求數發部提出全面解決方案，屬指向執政部門執行缺失的反例。"]
+  - id: S029
+    source_type: secondary
+    publisher: "國會在幹嘛"
+    title: "2026-07-20 沈伯洋追問反無人機採購重招標後裝備空窗"
+    url: "https://openlawmaker.org/i/9093"
+    published_at: "2026-07-20"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["依主題索引，沈要求研議縮短採購時程並盤點多層次反制缺口；不能由此推定改善已完工。"]
+  - id: S030
+    source_type: secondary
+    publisher: "國會在幹嘛"
+    title: "2026-10-12 沈伯洋追問無人載具採購延誤及官兵留營"
+    url: "https://openlawmaker.org/s/171205"
+    published_at: "2026-10-12"
+    observed_at: "2026-12-02T15:23:59+08:00"
+    retrieval_status: reachable
+    notes: ["沈對國防部詢問留營成效與無人載具採購進度延誤，屬行政執行追問而非僅宣傳行政院方向。"]
 facts:
   - id: F001
     statement: "原Threads貼文僅將洋流造神與新莊土地公稱號並列，沒有提出同一批人雙標的具體成對案例。"
@@ -311,6 +365,30 @@ facts:
     observed_at: "2026-12-02T15:15:00+08:00"
     source_ids: [S023]
     evidence_summary: "歷史模式與特定人具體指令屬不同命題。"
+  - id: F016
+    statement: "2025年黃國昌就中國貼牌監視器在4月25日院會取得行政院長兩週清查承諾，5月14日追問國防部954部設備及清查資料回報落差，6月25日續追拆除和究責。"
+    status: verified
+    observed_at: "2026-12-02T15:23:59+08:00"
+    source_ids: [S025, S026, S027]
+    evidence_summary: "跨不同日期、院會及委員會的可核對追責鏈；官員承諾與完成行政改善須分開。"
+  - id: F017
+    statement: "沈伯洋2025-03-18院會質詢指出醫院資安及公益揭弊者保護法網站惡意程式等行政執行缺口，要求數發部提出方案。"
+    status: verified
+    observed_at: "2026-12-02T15:23:59+08:00"
+    source_ids: [S028]
+    evidence_summary: "提供同樣任職於第11屆時，沈亦有針對執政部門缺失提出問題的反向證據。"
+  - id: F018
+    statement: "沈伯洋2026-07-20及10-12分別詢問國防無人機反制採購重招標的裝備空窗、無人載具採購進度延誤。"
+    status: verified
+    observed_at: "2026-12-02T15:23:59+08:00"
+    source_ids: [S029, S030]
+    evidence_summary: "證明針對行政執行進度曾提出追問，尚待核對同案後續改善閉環。"
+  - id: F019
+    statement: "陳世軒地方選民服務的工作內容主要是居民提出日常民生問題後，由議員協助找權責機關、追蹤行政處理；沈伯洋則是不分區立法委員。"
+    status: verified
+    observed_at: "2026-12-02T15:23:59+08:00"
+    source_ids: [S007, S010, S011, S013]
+    evidence_summary: "角色比較應依職務與受委託事項分類，不能以陳修坑洞數直接對比沈的國會法案數。"
 claims:
   - id: C001
     statement: "兩者都存在政治人物的形象行銷或符號吸收現象。"
@@ -375,6 +453,27 @@ claims:
     contradicts: []
     related_facts: [F008, F009, F013, F014]
     reasoning_notes: "這是現有樣本的質性差異，不是雙方完整績效及全體支持者比例的定量結論。"
+  - id: C010
+    statement: "只憑已取出的幾段問答，足以證明沈伯洋完全不追究執政部門缺失。"
+    status: contradicted
+    supports: []
+    contradicts: [F017, F018]
+    related_facts: []
+    reasoning_notes: "已找到資安疏失、國防採購延宕等直接反例；應進一步比較問答後是否跟進，而非憑不存在的絕對命題評比。"
+  - id: C011
+    statement: "黃國昌安控監視器個案已形成院會承諾、期限後發現回報落差、後續追查的可見跨會議鏈條。"
+    status: supported
+    supports: [F016]
+    contradicts: []
+    related_facts: [F017, F018]
+    reasoning_notes: "本案可作追責程序的示例，卻不能據此統計黃、沈所有問政的整體效能排名。"
+  - id: C012
+    statement: "陳世軒地方服務和沈伯洋國會問政可依相同事件件數或同一時間分母直接排名。"
+    status: contradicted
+    supports: []
+    contradicts: [F019]
+    related_facts: [F016, F017, F018]
+    reasoning_notes: "先按不同職務分流：陳用居民案件與地方行政閉環評價；立委以同類院會監督、行政缺失追責和追蹤改善比對，黃國昌提供同職務比較。"
 searches:
   - id: Q001
     observed_at: "2026-12-02T15:15:00+08:00"
@@ -404,6 +503,13 @@ searches:
     scope: "媒體與社群索引"
     result: partial
     notes: "選前已有稱號，但尚未確認首用帳號及最早日期。"
+  - id: Q005
+    observed_at: "2026-12-02T15:23:59+08:00"
+    platform: web
+    query: "黃國昌 沈伯洋 2024 2025 行政缺失 質詢 追蹤"
+    scope: "立法院IVOD、報導者國會觀測站、國會在幹嘛，同任期具體追責案例"
+    result: partial
+    notes: "已取黃安控三次追查與沈2025網站資安行政缺口、2026採購延誤反例；未完成兩人全部問答事件的系統抽樣、承諾履行率和跨會議追蹤評比。"
 promotion:
   cases: []
   comparators: []
