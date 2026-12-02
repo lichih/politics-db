@@ -1,0 +1,707 @@
+session: 
+  id: "2026-12-02-haikun-one-year-delivery-delay"
+  project: "Politics"
+  title: "海鯤號逾期一年：原定交艦、海測、違約金與2026選前後說法"
+  started_at: "2026-12-02T11:53:26+08:00"
+  updated_at: "2026-12-02T11:53:26+08:00"
+  status: "active"
+topics: 
+  - "海鯤號"
+  - "潛艦國造"
+  - "海測SAT"
+  - "交艦期限"
+  - "履約逾期"
+  - "違約金"
+  - "選舉前後訊息比較"
+sources: 
+  - 
+    id: "S001"
+    source_type: "secondary"
+    publisher: "user-upload"
+    title: "使用者提供 Yahoo!奇摩新聞社群貼文截圖"
+    url: ""
+    published_at: "2026-12-02"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "749x785 WebP，SHA256=b131d56a3415cdd60204e18c92d26338b8db1b6e9ce38b876b2286f2d5387111；新聞照片未另公開複製。"
+  - 
+    id: "S002"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤艦重量控制誤差0.5%內 絕對潛得下浮得上"
+    url: "https://www.cna.com.tw/news/aipl/202501060238.aspx"
+    published_at: "2025-01-06"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "台船董事長在當時仍預定4月海試、11月交艦。"
+  - 
+    id: "S003"
+    source_type: "primary"
+    publisher: "www.mnd.gov.tw"
+    title: "海軍司令部：海鯤HAT進度及4月SAT說明"
+    url: "https://www.mnd.gov.tw/en/Publication/84065"
+    published_at: "2025-02-25"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "海軍新聞稿表明4月依期程執行海上測試，僅證明官方當時主張。"
+  - 
+    id: "S004"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤軍艦如期如質4月起海試"
+    url: "https://www.cna.com.tw/news/afe/202502260323.aspx"
+    published_at: "2025-02-26"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "引述台船聲明保證4月起海試、依約11月交艦。"
+  - 
+    id: "S005"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "海軍：海鯤號潛艦進入海測前最後整備階段"
+    url: "https://www.cna.com.tw/news/aipl/202505060085.aspx"
+    published_at: "2025-05-06"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "海軍參謀長稱原訂9月30日完成SAT、11月交艦；若逾期則計罰。"
+  - 
+    id: "S006"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "海軍：海鯤艦於海測前最後確認 11月交艦目標不變"
+    url: "https://www.cna.com.tw/news/aipl/202505280099.aspx"
+    published_at: "2025-05-28"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "4月SAT落空後，海軍仍稱11月交艦目標不變。"
+  - 
+    id: "S007"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "海軍：海鯤艦分階段進行潛航與作戰測試"
+    url: "https://www.cna.com.tw/news/aipl/202506250107.aspx"
+    published_at: "2025-06-25"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "記錄6月17日首次SAT及原訂9/30、11月兩節點。"
+  - 
+    id: "S008"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤潛航以安全為前提 不會在9月完成海測"
+    url: "https://www.cna.com.tw/news/aipl/202509170138.aspx"
+    published_at: "2025-09-17"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "台船總經理蔡坤宗公開表明9月不可能完成SAT。"
+  - 
+    id: "S009"
+    source_type: "primary"
+    publisher: "www.mnd.gov.tw"
+    title: "海軍司令部新聞稿：潛艦國造進度狀況"
+    url: "https://www.mnd.gov.tw/news/pressrelease/85004"
+    published_at: "2025-10-13"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "僅3次浮航測試；主機與電力管理及IPMS仍待調校。"
+  - 
+    id: "S010"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "海鯤號能否如期11月交艦 顧立雄：有挑戰性"
+    url: "https://www.cna.com.tw/news/aipl/202510130044.aspx"
+    published_at: "2025-10-13"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "顧立雄坦言11月交艦挑戰很大。"
+  - 
+    id: "S011"
+    source_type: "primary"
+    publisher: "www.ly.gov.tw"
+    title: "立法院：115年度國防部主管單位預算評估報告／造艦"
+    url: "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56171&pid=256804"
+    published_at: "2025-11"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "報告記載海軍2025年8月以機密不提供細項進度，仍說交期無異動；評估認為11月交艦存疑；後續艦預算凍結10億。"
+  - 
+    id: "S012"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤艦完成浮航測試 後續實施潛航測試"
+    url: "https://www.cna.com.tw/news/aipl/202511280350.aspx"
+    published_at: "2025-11-28"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "11月27及28日才完成第4、5次浮航測試。"
+  - 
+    id: "S013"
+    source_type: "secondary"
+    publisher: "udn.com"
+    title: "海鯤艦遭爆無錨機海測 顧立雄：沒有政治性考量"
+    url: "https://udn.com/news/story/10930/9173892"
+    published_at: "2025-12-01"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "顧立雄在2025年12月1日已承認11月全部海測完成的目標做不到。"
+  - 
+    id: "S014"
+    source_type: "secondary"
+    publisher: "news.pts.org.tw"
+    title: "公視：海鯤艦測試進度落後逾2個月 每日罰台船19萬元"
+    url: "https://news.pts.org.tw/article/785297"
+    published_at: "2025-12-10"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "海軍參謀長邱俊榮記者會證實逾期計罰並由尾款扣除。"
+  - 
+    id: "S015"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤號再度執行淺水潛航測試"
+    url: "https://www.cna.com.tw/news/aipl/202601300334.aspx"
+    published_at: "2026-01-30"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "台船對外說明繼續淺水潛航測試。"
+  - 
+    id: "S016"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "顧立雄：不預先設定海鯤號交艦日期"
+    url: "https://www.cna.com.tw/news/aipl/202603200051.aspx"
+    published_at: "2026-03-20"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "選前已公開表明沒有交艦日期。"
+  - 
+    id: "S017"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "台船：海鯤艦完成操雷射擊並公布影片"
+    url: "https://www.cna.com.tw/news/aipl/202605070185.aspx"
+    published_at: "2026-05-07"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "台船於5/7稱海鯤5/6完成操雷射擊；與11/24受訪專家稱6月之日期不同。"
+  - 
+    id: "S018"
+    source_type: "secondary"
+    publisher: "news.pts.org.tw"
+    title: "公視：顧立雄強調安全品質 不設交艦時間"
+    url: "https://news.pts.org.tw/article/810948/"
+    published_at: "2026-06-01"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "6/1亦已有不設定日期的明確表述。"
+  - 
+    id: "S019"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "顧立雄：海鯤潛艦未設定交艦期限"
+    url: "https://www.cna.com.tw/news/aipl/202607200078.aspx"
+    published_at: "2026-07-20"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "7/20否認傳聞中的8月底與9月初交艦日期。"
+  - 
+    id: "S020"
+    source_type: "secondary"
+    publisher: "udn.com"
+    title: "海軍：依安全要求測試 無交艦時間表"
+    url: "https://udn.com/news/story/10930/9785378"
+    published_at: "2026-09-30"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "海軍參謀長朱惠民：不設新交艦日期、每日約19萬餘元計罰，未公布累計額。"
+  - 
+    id: "S021"
+    source_type: "secondary"
+    publisher: "udn.com"
+    title: "專家預估年底交艦；海軍仍未設期限"
+    url: "https://udn.com/news/story/10930/9790314"
+    published_at: "2026-10-02"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "紀東昀已在10/2預測2026年底前可能交艦，並非11/24首次樂觀預期。"
+  - 
+    id: "S022"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "海鯤號第26次海測 專家預測最快12月底交艦"
+    url: "https://www.cna.com.tw/news/aipl/202611240063.aspx"
+    published_at: "2026-11-24"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "第26次出海、第20次潛航；紀東昀預計2026年12月底或2027年1月交艦，非官方承諾。"
+  - 
+    id: "S023"
+    source_type: "secondary"
+    publisher: "news.pts.org.tw"
+    title: "公視：海鯤號11/24出海26次測試"
+    url: "https://news.pts.org.tw/article/837197"
+    published_at: "2026-11-24"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "公視同日報導海測事實與專家估期。"
+  - 
+    id: "S024"
+    source_type: "secondary"
+    publisher: "www.cna.com.tw"
+    title: "中央社：中選會宣布九合一選舉11月28日投票"
+    url: "https://www.cna.com.tw/news/aipl/202611270090.aspx"
+    published_at: "2026-11-27"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "核對選舉投票日2026-11-28。"
+  - 
+    id: "S025"
+    source_type: "secondary"
+    publisher: "openlawmaker.org"
+    title: "徐巧芯質詢海鯤號（國會在幹嘛，機器聽寫）"
+    url: "https://openlawmaker.org/s/172310?t=140"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "含議事錄影與機器轉錄；約5:49-7:09答覆無法設定交艦時間、海測何時完成未知。機器誤辨2025為2020，不視為可靠逐字原文。"
+  - 
+    id: "S026"
+    source_type: "secondary"
+    publisher: "udn.com"
+    title: "聯合報：12/1徐巧芯質詢顧立雄／卓榮泰答覆"
+    url: "https://udn.com/news/story/10930/9913548"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "當日報導可與質詢影像衍生逐字稿交叉確認。"
+  - 
+    id: "S027"
+    source_type: "secondary"
+    publisher: "tw.news.yahoo.com"
+    title: "Yahoo新聞：海鯤號交艦延宕滿1年"
+    url: "https://tw.news.yahoo.com/%E6%B5%B7%E9%AF%A4%E8%99%9F%E4%BA%A4%E8%89%A6%E5%BB%B6%E5%AE%95%E6%BB%BF1%E5%B9%B4-%E9%A1%A7%E7%AB%8B%E9%9B%84-%E7%9B%AE%E5%89%8D%E4%BB%8D%E7%84%A1%E6%B3%95%E8%A8%AD%E5%AE%9A%E4%BA%A4%E8%89%A6%E6%99%82%E9%96%93-081826154.html"
+    published_at: "2026-12-01"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    retrieval_status: "reachable"
+    notes: 
+      - "使用者貼文截圖內容有相同的質詢新聞主題。"
+facts: 
+  - 
+    id: "F001"
+    statement: "2025年初台船與海軍都明示4月海測、11月交艦。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S002"
+      - "S003"
+      - "S004"
+    evidence_summary: "當事廠商與海軍同期公開表示，證明當時有明確期程。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F002"
+    statement: "原規劃2025年9月30日完成SAT、11月底交艦；2025年6月17日才開始首次出海測試。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S005"
+      - "S007"
+      - "S011"
+    evidence_summary: "海軍參謀長與立院預算評估資料相互核對。契約全文及精確交付時刻尚未取得。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F003"
+    statement: "2025年5月28日即使海測延誤，海軍仍維持11月交艦目標不變。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S006"
+    evidence_summary: "公開當時原話。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F004"
+    statement: "2025年9月17日台船承認9月底無法完成海測。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S008"
+    evidence_summary: "台船總經理公開說法，與原訂9/30節點直接衝突。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F005"
+    statement: "2025年8月海軍對預算評估單位以機密拒供細項，仍答覆交期無異動；立院評估報告質疑交艦期。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S011"
+    evidence_summary: "立法院預算評估報告記載；其對官方說法的評估不等於官方主張已獨立證實。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F006"
+    statement: "2025年10月海軍仍僅完成三次浮航測試，主機電力與IPMS須持續調校。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S009"
+      - "S011"
+    evidence_summary: "海軍原始公開進度說明。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F007"
+    statement: "2025年10月13日顧立雄已公開承認11月交艦很有挑戰性。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S010"
+    evidence_summary: "11月交艦不樂觀並非2026選後才被揭露。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F008"
+    statement: "2025年11月27日及28日仍在進行浮航測試，潛航測試尚未完成。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S012"
+    evidence_summary: "台船2025年11月底報告第4、5次浮航進度。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F009"
+    statement: "2025年12月1日顧立雄公開承認11月完成全部海測的原訂目標已做不到。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S013"
+    evidence_summary: "直接反例，證明2026選後不是首次承認延期。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F010"
+    statement: "2025年12月10日海軍表示已按約每日19萬元計罰台船。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S014"
+    evidence_summary: "公視記者會錄述；2025年12月開始計罰與『11月起』等報導用詞有日界差異，須以未取得之合約核實。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F011"
+    statement: "2026年1月進行淺水潛航，2026年5月6日台船稱完成操雷射擊。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S015"
+      - "S017"
+    evidence_summary: "真實測試進展與『全部海測完成』不同。11/24受訪專家將操雷說為6月，保留日期差異。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F012"
+    statement: "2026年3月20日、6月1日、7月20日顧立雄已多次公開表示不設定交艦日期。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S016"
+      - "S018"
+      - "S019"
+    evidence_summary: "皆早於2026年11月地方選舉。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F013"
+    statement: "2026年9月30日海軍表示交艦期未定，每日仍約19萬元計罰，但未提供當時累計金額。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S020"
+    evidence_summary: "海軍參謀長對媒體公開說明。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F014"
+    statement: "2026年10月2日專家紀東昀已公開預估年底可能交艦，但海軍同期並未給日期。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S021"
+    evidence_summary: "外界預測與官方無排程可同時存在。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F015"
+    statement: "2026年11月24日執行第26次出海、第20次潛航，專家估年底或次年1月可能交艦。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S022"
+      - "S023"
+    evidence_summary: "海測次數可核對；交期僅專家主觀推估。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F016"
+    statement: "2026年11月28日地方選舉介於11月24日專家預期與12月1日部長答詢之間。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S022"
+      - "S024"
+      - "S025"
+    evidence_summary: "選舉與報導順序成立，但不足以證明政治操作。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F017"
+    statement: "2026年12月1日顧立雄面對以季度估期的追問，回答每週收到進度報告但連海測完成時間也無法預估。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S025"
+      - "S026"
+    evidence_summary: "機器轉錄誤字需排除；透過當日新聞交叉驗證關鍵答覆。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F018"
+    statement: "徐巧芯2026年12月1日提出逾期365天、累計6935萬元，算式19萬元乘365天符合。"
+    status: "partial"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S014"
+      - "S020"
+      - "S025"
+      - "S026"
+    evidence_summary: "此為立委質詢主張及算術核算，不是取得官方履約結算或扣款證明。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+  - 
+    id: "F019"
+    statement: "2025年立院已凍結後續艦部分預算10億元，海測完成並報告經同意後才可動支。"
+    status: "verified"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    source_ids: 
+      - "S011"
+      - "S025"
+    evidence_summary: "2026年徐巧芯提到的再次凍結屬未來可能，不能當成已通過的新凍結決議。"
+    verification_notes: []
+    tags: 
+      - "海鯤號"
+      - "履約"
+claims: 
+  - 
+    id: "C001"
+    statement: "海鯤號2025年11月底原訂交艦，截至2026年12月1日逾期約一年仍未交艦。"
+    status: "supported"
+    supports: 
+      - "F002"
+      - "F008"
+      - "F009"
+      - "F010"
+      - "F017"
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "9/30海測節點不等同11月底交艦節點。"
+  - 
+    id: "C002"
+    statement: "2026年11月28日選舉之後政府才首次承認海鯤號交艦跳票。"
+    status: "contradicted"
+    supports: []
+    contradicts: 
+      - "F007"
+      - "F009"
+      - "F010"
+      - "F012"
+      - "F013"
+    related_facts: []
+    reasoning_notes: "2025年及2026年3月至9月已有多次公開承認。"
+  - 
+    id: "C003"
+    statement: "選前11月24日曾有學者樂觀估年底交艦，選後12月1日部長仍表示無交期。"
+    status: "supported"
+    supports: 
+      - "F014"
+      - "F015"
+      - "F016"
+      - "F017"
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "不同發言者，專家預估不是政府保證，不能當作政府前後突然改口。"
+  - 
+    id: "C004"
+    statement: "執政當局刻意把交艦無期的事實壓到2026選後才公開，以操作選舉。"
+    status: "unresolved"
+    supports: []
+    contradicts: 
+      - "F009"
+      - "F012"
+      - "F013"
+    related_facts: []
+    reasoning_notes: "未取得官方指示、記者或受訪者協調紀錄；早先公開答覆亦削弱首次選後揭露的前提。"
+  - 
+    id: "C005"
+    statement: "截至2026年12月1日6935萬元是已經獨立結算、實際扣款的違約金。"
+    status: "unresolved"
+    supports: 
+      - "F018"
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "只有質詢數字及可驗算的日罰額，未取得正式結算明細與實際扣款資料。"
+  - 
+    id: "C006"
+    statement: "操雷射擊通過即代表SAT全科目及作戰測評全部完成。"
+    status: "contradicted"
+    supports: []
+    contradicts: 
+      - "F011"
+      - "F012"
+      - "F013"
+      - "F017"
+    related_facts: []
+    reasoning_notes: "單一測試成功不等於全部驗收或交艦條件達成。"
+searches: 
+  - 
+    id: "Q001"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "GitHub code search"
+    query: "海鯤 repo:lichih/politics-db"
+    scope: "2025-2026海鯤號"
+    result: "not_found"
+    notes: "本次未返回現存主分支匹配；搜尋索引未返回不等於全庫歷史不存在。"
+  - 
+    id: "Q002"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "海鯤 2025 4月海測 11月交艦 9月30 顧立雄"
+    scope: "2025-2026海鯤號"
+    result: "found"
+    notes: "取得海軍新聞稿、台船聲明、立院預算評估。"
+  - 
+    id: "Q003"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "海鯤 2025 12月1 承認 2026 3月 6月 7月 9月 不設定"
+    scope: "2025-2026海鯤號"
+    result: "found"
+    notes: "找到2026選後才首次坦承的直接反例。"
+  - 
+    id: "Q004"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "2026 11月24 海鯤 紀東昀 12月1 徐巧芯"
+    scope: "2025-2026海鯤號"
+    result: "found"
+    notes: "區分專家預測、選舉日期、部長本人答詢。"
+  - 
+    id: "Q005"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "海鯤完整契約 2025 11月30 違約金結算 6935萬"
+    scope: "2025-2026海鯤號"
+    result: "not_found"
+    notes: "本次沒有查獲合約全文或官方逐日計罰入帳明細；不推論檔案不存在。"
+  - 
+    id: "Q006"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "海鯤 2026選後才公開 協調曝光 內部指示"
+    scope: "2025-2026海鯤號"
+    result: "not_found"
+    notes: "本次未查獲具體時序協調證據；不排除未公開文件。"
+  - 
+    id: "Q007"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "2026年12月1日 徐巧芯 海鯤 質詢 立法院完整逐字"
+    scope: "2025-2026海鯤號"
+    result: "partial"
+    notes: "取得影片衍生自動聽寫與同日報導，聽寫辨2025為2020需另人工核對。"
+  - 
+    id: "Q008"
+    observed_at: "2026-12-02T11:53:26+08:00"
+    platform: "Web search"
+    query: "2026年12月2日 海鯤 後續艦 預算 已再凍結"
+    scope: "2025-2026海鯤號"
+    result: "not_found"
+    notes: "僅證實早期10億凍結條件和立委提出可能再次凍結，未認定新決議已通過。"
+promotion: 
+  cases: []
+  comparators: []
+  research: []
+notes: 
+  - "來源時點與事件時點分開；當事機關新聞稿只證實其公開說法，非技術全項測試已被獨立驗證。"
+  - "2025年9月30日原訂完成海測、2025年11月底原訂交艦、2026年11月28日地方選舉為三個不同節點。"
+  - "直接追問的例子：2026/12/1徐巧芯問能否估出季度，部長表示無法預估海測何時完成；仍須區分口頭質詢的個案價值與其他形式的監督效力。"
+  - "違約金6935萬元與算術相符，但不能寫成已核實的結算數；安全優先不自動免除說明、履約管理責任。"
+  - "2026/5/6台船操雷驗證與2026/11/24受訪專家提6月操雷說法有日期差異，留存待核。"
+  - "2026/11/24的年底交艦說法為學者推估，2026/12/1無交期為國防部長答覆；兩者不是同一機關改口。"
+  - "用戶上傳社群截圖已核對其標題與摘要並記錄SHA256；無公開轉載其中的新聞照片。"
+  - "後續應補：契約全文與計罰起算日、海測原始逐項節點、獨立結算帳目、質詢影片人工校對。"
