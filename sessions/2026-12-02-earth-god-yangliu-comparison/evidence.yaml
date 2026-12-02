@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "新莊土地公與洋流：陳世軒選服、沈伯洋問政及造神類比查核"
   started_at: "2026-12-02T15:15:00+08:00"
-  updated_at: "2026-12-02T17:12:00+08:00"
+  updated_at: "2026-12-02T17:14:00+08:00"
   status: active
 topics: ["陳世軒", "新莊土地公", "沈伯洋", "洋流", "造神", "施政總質詢", "口頭質詢", "選民服務", "品牌敘事", "雙重標準"]
 sources:
@@ -382,6 +382,51 @@ sources:
     observed_at: "2026-12-02T17:12:00+08:00"
     retrieval_status: reachable
     notes: ["10月25日民視與年代於相近時段播出不同沈伯洋專訪，並以收視排行作二次宣傳。"]
+  - id: S043
+    source_type: secondary
+    publisher: "民視新聞網"
+    title: "2026-10-24沈伯洋洋流聯名飄帶與多款視覺設計跨區應援"
+    url: "https://www.ftvnews.com.tw/news/detail/2026a24w0389"
+    published_at: "2026-10-24"
+    observed_at: "2026-12-02T17:14:00+08:00"
+    retrieval_status: reachable
+    notes: ["莊競程競辦公開六款聯名應援小物，含洋流小旗、主視覺與洋流飄帶；另有支持者自製程洋飄帶。設計與發放並非同一主體。"]
+  - id: S044
+    source_type: secondary
+    publisher: "NOWnews"
+    title: "2026-10-28洋流飄帶設計師證實67公分文公尺官字寓意"
+    url: "https://www.nownews.com/amp/news/6887657"
+    published_at: "2026-10-28"
+    observed_at: "2026-12-02T17:14:00+08:00"
+    retrieval_status: reachable
+    notes: ["原飄帶為設計師作品，網友全台自行印製發放；可見設計規格與社群擴散機制，不能把每批飄帶都算競選團隊出資。"]
+  - id: S045
+    source_type: secondary
+    publisher: "鏡報"
+    title: "2026-11-22沈伯洋城市行動展：六舞台任務六款飄帶與閃卡船員證"
+    url: "https://www.mirrordaily.news/story/99062"
+    published_at: "2026-11-20"
+    observed_at: "2026-12-02T17:14:00+08:00"
+    retrieval_status: reachable
+    notes: ["候選人直播公告六舞台不同活動與闖關任務，完成可集滿六款飄帶、將船員證升級閃卡，屬競辦策畫的沉浸式參與制度。"]
+  - id: S046
+    source_type: secondary
+    publisher: "民視新聞網"
+    title: "2026-10-21洋流飄帶改造成手工吊飾、玫瑰花及3D星星"
+    url: "https://sport.ftvnews.com.tw/news/detail/2026A21P08M1"
+    published_at: "2026-10-21"
+    observed_at: "2026-12-02T17:14:00+08:00"
+    retrieval_status: reachable
+    notes: ["支持者將洋流飄帶二創為吊飾並與店家合作發放，擴散程度與視覺符號再製可核對；不是證明全部受競辦指示。"]
+  - id: S047
+    source_type: secondary
+    publisher: "中時新聞與陳世軒影片索引"
+    title: "陳世軒2026-11-25土地公KUSO平安符於新莊商圈發送"
+    url: "https://youtube.observe.tw/videos/Czmppnu2NcM"
+    published_at: "2026-11-25"
+    observed_at: "2026-12-02T17:14:00+08:00"
+    retrieval_status: reachable
+    notes: ["核得陳本人明確曾將土地公稱號用於競選平安符周邊，不能聲稱連一件宣傳物都沒有。"]
 facts:
   - id: F001
     statement: "原Threads貼文僅將洋流造神與新莊土地公稱號並列，沒有提出同一批人雙標的具體成對案例。"
@@ -539,6 +584,24 @@ facts:
     observed_at: "2026-12-02T17:12:00+08:00"
     source_ids: [S040, S041]
     evidence_summary: "兩者形成可查的相似操作背景，但不能未取原始網路鑑識報告便確認10月15粉專全部歸屬，也不應因反證存在就抹去同步貼文線索。"
+  - id: F027
+    statement: "洋流飄帶有設計師定規格與寓意、支持者印製和二次創作，並有跨選區聯名款；有市民自發元素也有其他綠營候選人辦公室發放。"
+    status: verified
+    observed_at: "2026-12-02T17:14:00+08:00"
+    source_ids: [S043, S044, S046]
+    evidence_summary: "原始67公分設計、跨區聯名飄帶、手作吊飾與其他形式均有公開記錄；不能將每種製品都算沈競辦自行出資。"
+  - id: F028
+    statement: "沈伯洋競辦2026-11-22城市行動展設六舞台闖關，完成任務可得六款飄帶並升級船員證為閃卡。"
+    status: verified
+    observed_at: "2026-12-02T17:14:00+08:00"
+    source_ids: [S045]
+    evidence_summary: "此為競選團隊實際推出具有身份、任務、集章與升級機制的政治品牌互動，不只是政治人物被取綽號。"
+  - id: F029
+    statement: "截至查得案例，陳世軒確有土地公KUSO平安符等候選人本人使用的政治宣傳物；但在本次定向檢索中未查得與洋流同類的跨媒體、跨縣市、船員證任務與無人機候選人形象展演規模。"
+    status: partial
+    observed_at: "2026-12-02T17:14:00+08:00"
+    source_ids: [S021, S047, S015, S016, S035, S045]
+    evidence_summary: "可核實一件陳方周邊，以及沈方多型態活動；沒有查得陳同等工程只限本次檢索，不能宣稱世界上完全不存在任何陳方其他活動。"
 claims:
   - id: C001
     statement: "兩者都存在政治人物的形象行銷或符號吸收現象。"
@@ -659,6 +722,20 @@ claims:
     contradicts: [F022, F023]
     related_facts: []
     reasoning_notes: "無人機由競辦採購，與船隊自發可同時成立；不得用其中一種否定另一種。"
+  - id: C018
+    statement: "只要陳世軒發過土地公平安符，就證明洋流飄帶、船員證、龍舟與無人機的造勢工程與陳方無實質差別。"
+    status: contradicted
+    supports: []
+    contradicts: [F021, F022, F023, F027, F028]
+    related_facts: [F013, F029]
+    reasoning_notes: "是否有競選周邊與形象生產的組織結構、媒體參與、產製規模及身份儀式應分層比較；單一平安符只證明雙方都有部分宣傳元素。"
+  - id: C019
+    statement: "目前已找到陳世軒有與洋流同等跨媒體、跨選區及大型聲光展演的候選人造勢工程。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F029]
+    reasoning_notes: "本次沒有查得同等規模證據，但不能從本次not_found直接斷言其絕對不存在。"
 searches:
   - id: Q001
     observed_at: "2026-12-02T15:15:00+08:00"
@@ -709,6 +786,13 @@ searches:
     scope: "原始政治人物指控的新聞、反向鑑識轉述及較早境外群發歷史案例"
     result: partial
     notes: "同發線索已報導，競辦雇用、金流、帳號實際管理與中國來源鑑識報告仍待取得；不可只憑任何一方政治身分認定真偽。"
+  - id: Q008
+    observed_at: "2026-12-02T17:14:00+08:00"
+    platform: web
+    query: "洋流飄帶 67公分 設計師 六款 闖關 船員證 新莊土地公 平安符"
+    scope: "2026-10至11月民視、NOWnews、鏡報、陳世軒本人影片"
+    result: found
+    notes: "查到洋流飄帶設計與衍生、跨區聯名、6舞台6飄帶閃卡任務，以及陳方KUSO平安符。尚未進行陳方所有周邊活動的全量搜索。"
 promotion:
   cases: []
   comparators: []
