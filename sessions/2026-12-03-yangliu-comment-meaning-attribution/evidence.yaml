@@ -1,0 +1,399 @@
+{
+  "session": {
+    "id": "2026-12-03-yangliu-comment-meaning-attribution",
+    "project": "Politics",
+    "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
+    "started_at": "2026-12-03T14:57:02+08:00",
+    "updated_at": "2026-12-03T15:02:18+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "洋流",
+    "個人崇拜",
+    "政治評論",
+    "論述行為",
+    "原文與解讀",
+    "反證處理",
+    "Doublethink 類比",
+    "動機性推理",
+    "留言存證"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "吳立志原始 Facebook 貼文：洋流是否存在個人崇拜",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03T08:49:00+08:00",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 deterministic YAML capture，captured_at=2026-12-03T06:51:35.628Z；使用者原文刊出時間 2026-12-03T00:49:00.000Z。",
+        "同次調查從使用者開啟的 Facebook 分頁核對到留言串內關鍵文字；可見頁面不等於完整時間歷史記錄。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "Chen Jacky 首則回覆：能檢視洋流就不能檢視蔣家？",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423311511753",
+      "published_at": "2026-12-03T11:05:00+08:00",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "直接回覆於使用者 11:00 發表的長留言；由 deterministic YAML 與 Facebook 已開啟分頁核對。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "吳立志首則回覆：你要檢視蔣家造神，我完全贊成",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供全文；已開啟 Facebook 分頁核對同句。此評論的獨立 comment_id 本次未確定，不以根留言 ID 冒充。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "Chen Jacky 的「後來才改口」及獨裁指控",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "後續原文由使用者逐則提供，並與其截圖脈絡對照；部分留言 ID/精確發表時間仍待個別核對。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "Chen Jacky：你失智嗎，你的語意不就這樣嗎",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587597314827686",
+      "published_at": "2026-12-03T14:39:00+08:00",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 deterministic YAML，已在當前開啟的 Facebook 分頁核對此句，圖片 URL 同時由來源保存。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "吳立志：貼張圖不自動使論證成立",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587599124827505",
+      "published_at": "2026-12-03T14:41:00+08:00",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 deterministic YAML，已在 Facebook 分頁核對此句。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "primary",
+      "publisher": "爆政公社公開版 Facebook 公開貼文及留言",
+      "title": "使用者在對話中提供的兩張 Facebook 截圖（本地附件）",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "960×318 WebP（30320 bytes）SHA-256=37cf85118ada00d8dedd2f95fbce8ab176b011c08cd2f592451dd866e504721c；顯示作者『我討論洋流，你不斷把話題轉回蔣家……』。",
+        "623×385 WebP（44518 bytes）SHA-256=3a5ff71de93a9149ac2a6e07b95f29cbbe63a2185599ae63fbb13c11c3ad82a5；顯示 Chen Jacky 問句與使用者首則回覆。",
+        "兩張影像位元組未透過 GitHub 連接器寫入 repo；hash 與來源附圖位置留作日後比對，不可稱已永久保存原圖。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "primary",
+      "publisher": "Chen Jacky Facebook 公開回覆",
+      "title": "Chen Jacky 追加評論：自稱引用上文並指對方狡辯",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者於本次對話提供逐字內容；在使用者目前開啟的 Facebook 分頁交叉核對。",
+        "本次未核實此回覆獨立 comment_id 與精確時間戳，僅確認今日可見頁面內容。",
+        "原文用『章萬安』，按照來源原樣保留，不逕自替來源修正成『蔣萬安』。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "primary",
+      "publisher": "使用者提供之 deterministic Facebook YAML",
+      "title": "2026-12-03T06:58:39.653Z Facebook 根貼及九項可見留言快照",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 filename facebook-4587312098189541.yaml，逐字轉存 captures/facebook-4587312098189541-20261203T065839Z.yaml。",
+        "捕獲的 media.url 是可能過期的 Facebook CDN 圖片網址；本次沒有取回此兩張新的圖片位元組。",
+        "截圖另有兩張使用者先前在對話中上傳的不同 WebP 檔案，指紋在 S007。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "primary",
+      "publisher": "吳立志 Facebook 公開留言",
+      "title": "針對 Chen Jacky 的原文→解讀→推論缺口回應",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:02:18+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供其已發布的完整留言；同次從使用者已開啟的 Facebook 頁面核對到對應全文。",
+        "發言文字主要沿用助手先前在同一對話提出的分析，來源非獨立第三方；可記錄公開回覆與主張，但不可當作第三人觀察來驗證原有結論。",
+        "尚未確認獨立 comment_id 和精確發布時間。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "本串原始主文討論洋流個人崇拜，並區分塑造人物形象與支持者是否面對不利事證修正評價。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "使用者提供 Facebook 根貼全文；是發文主題的文字事實，不表示整個洋流已被判定為個人崇拜。",
+      "tags": [
+        "原始命題"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "Chen Jacky 首次回應以『能檢視洋流…就不能檢視蔣家…這是什麼雙標』指控作者，但沒有附上作者禁止檢視蔣家的原句。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S002"
+      ],
+      "evidence_summary": "首則留言可直接比對，不把讀者從語意得出的可能解讀誤寫為作者逐字表述。",
+      "excerpt": "能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神，這是什麼雙標？",
+      "tags": [
+        "主張歸因",
+        "雙標指控"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "吳立志第一次回覆該指控即表明同意檢視蔣家，同時要求回到洋流原始議題。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S003",
+        "S007"
+      ],
+      "evidence_summary": "已開啟的 Facebook 分頁與使用者附圖均顯示首次回覆『誰說不能檢視蔣家？你要檢視蔣家造神，我完全贊成。』",
+      "excerpt": "你要檢視蔣家造神，我完全贊成。",
+      "tags": [
+        "明確澄清",
+        "時間順序"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "在首次回覆明確贊成檢視蔣家後，Chen Jacky 仍提出『後來才改口』的指控。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S003",
+        "S004"
+      ],
+      "evidence_summary": "以兩方逐則發言時間順序交叉比對；『後來才改口』未能由所見文字順序支持。",
+      "excerpt": "你後來才改口很好喔",
+      "tags": [
+        "改口指控",
+        "反證"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "Chen Jacky 面對原文反駁時回稱『你的語意不就這樣嗎』，並使用『失智』等詞攻擊對方。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S005"
+      ],
+      "evidence_summary": "使用者 deterministic YAML（14:39）與已開啟 Facebook 分頁均可核對；只記錄言論，不據此診斷其心理狀態。",
+      "excerpt": "你失智嗎，你的語意不就這樣嗎，要對話紀錄來啊",
+      "tags": [
+        "語意歸因",
+        "人身攻擊"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "吳立志後續追問截圖與原始命題之間的論證關係，而非主張貼圖本身必然錯誤。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S006"
+      ],
+      "evidence_summary": "同篇回覆，使用者 deterministic YAML 與 FB 分頁可核對。",
+      "excerpt": "我的原文怎麼連結上你的都不用講",
+      "tags": [
+        "舉證責任"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "使用者提供兩張可讀的截圖，並計算可供比對的 SHA-256，但原始影像二進位目前未寫入 Git。",
+      "status": "verified",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "source_ids": [
+        "S007"
+      ],
+      "evidence_summary": "兩張本地 WebP：30320/44518 bytes；原文文字與圖像的可保存狀態應分開說明。",
+      "tags": [
+        "截圖",
+        "存證完整性"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "Chen Jacky 在後續公開回覆自稱『我的話就是根據我上面貼你那段出來的』，同時以『狡辯』『可憐』評價對方，仍未明示由引文推導出『禁止檢視蔣家』的中間論證。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "公開可見留言文字與前述引文比對；可確認他援引原文主張自己的語意判斷，文字中未說明為何要求回到原題就等於禁止討論蔣家。",
+      "excerpt": "我的話就是根據我上面貼你那段出來的，你還在狡辯真的很可憐欸",
+      "verification_notes": [
+        "『缺少推論』是對可見論述結構的判斷，不等於證明當事人從未在任何地方提出過推論。"
+      ],
+      "tags": [
+        "語意歸因",
+        "論證缺口",
+        "人身攻擊"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "2026-12-03 14:58（臺灣時間）使用者提供第二次 deterministic YAML 擷取，涵蓋根貼與八項評論並保留可用的留言 ID 和暫時性 CDN 影像 URL。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "source_ids": [
+        "S009"
+      ],
+      "evidence_summary": "JSON/YAML 二次結構化保存來源本身的內容與捕獲時間，不將 CDN 影像網址視為圖像已存檔。",
+      "tags": [
+        "社群擷取",
+        "存證邊界"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "在 Chen Jacky 持續以引用原文支持其解讀後，吳立志公開列出『原文／解讀／缺少的推論』三段，追問要求回到原題為何等於禁止檢視蔣家。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:02:18+08:00",
+      "source_ids": [
+        "S010"
+      ],
+      "evidence_summary": "留言內容在使用者已開啟 Facebook 分頁可核對，是作者新提出的論證要求；本身不是對手心理動機的獨立證據。",
+      "excerpt": "缺少的推論：為什麼要求回到原題，就等於禁止討論其他議題？",
+      "tags": [
+        "論證結構",
+        "公開回覆"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "吳立志直到被揭穿才改口同意檢視蔣家。",
+      "status": "contradicted",
+      "contradicts": [
+        "F003",
+        "F004"
+      ],
+      "related_facts": [
+        "F002"
+      ],
+      "reasoning_notes": "首次對指控的回覆就明確寫『完全贊成』；除非有更早截去的相反發言或編輯紀錄，現有時間順序不支持後來改口。"
+    },
+    {
+      "id": "C002",
+      "statement": "要求回到洋流原始命題，等同禁止 Chen Jacky 檢視蔣家。",
+      "status": "unsupported",
+      "related_facts": [
+        "F001",
+        "F002",
+        "F003"
+      ],
+      "reasoning_notes": "語用上可能被讀作拒絕轉題，但與明文『完全贊成』、准許另外檢驗不等同。若主張作者確實禁止，需要指出原句與限制行為。"
+    },
+    {
+      "id": "C003",
+      "statement": "這串公開言行符合原始文字被既有理解重新解釋以維持指控的外顯論證模式。",
+      "status": "supported",
+      "supports": [
+        "F002",
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "reasoning_notes": "只能對可觀察對話作論證機制分析；動機性推理、認知防衛與 Doublethink 為可能類比，不能由單串留言證明當事人內心動機、精神狀態或整個洋流支持者群體特性。"
+    },
+    {
+      "id": "C004",
+      "statement": "Chen Jacky 所援引的『我討論洋流，你不斷把話題轉向蔣家；我要求回到原題』足以推出作者禁止檢視蔣家。",
+      "status": "contradicted",
+      "contradicts": [
+        "F003",
+        "F008"
+      ],
+      "related_facts": [
+        "F001",
+        "F002"
+      ],
+      "reasoning_notes": "引用原文與推論有效性應分別檢驗。要求回到原題與禁止另行討論不同；同一段明文『我完全贊成』已形成直接反例。若當事人有其他可核對命題，可更新評估。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-03T14:57:02+08:00",
+      "platform": "使用者已開啟 Facebook 瀏覽分頁（Browser tab）",
+      "query": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "scope": "核對公開留言串內『完全贊成』『你的語意不就這樣嗎』等關鍵文字",
+      "result": "found",
+      "notes": "頁面文字可存取；歷史編輯版本和部分留言精確 ID 未全部取得。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "platform": "使用者已開啟 Facebook 瀏覽分頁（Browser）",
+      "query": "少在那邊狡辯了啦跟章萬安一樣",
+      "scope": "核對 2026-12-03 Chen Jacky 後續回覆",
+      "result": "found",
+      "notes": "已在使用者目前開啟的原始 Facebook 分頁讀到這段完整公開回覆，未確認精確留言 ID。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "本案只對公開言論與可見紀錄做資料保存，非臨床心理評估；認知機制屬待檢驗解釋。",
+    "保存使用者提供的部分對話快照；任何未取得的刪除、編輯和隱藏留言不能推定不存在。",
+    "本案與 sessions/2026-12-01-yangliu-criticism-identity-doublethink 為同一政治主題、不同對話事證，避免覆寫較早紀錄。",
+    "對外論證不應將個別 Chen Jacky 留言直接推定代表洋流全體支持者。",
+    "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。"
+  ]
+}
