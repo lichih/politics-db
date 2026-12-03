@@ -1,0 +1,275 @@
+# filename: facebook-4587312098189541.yaml
+url: https://www.facebook.com/groups/2959541820966585/posts/4587312098189541
+platform: facebook
+captured_at: "2026-12-03T07:43:20.031Z"
+items:
+  - id: "4587312098189541"
+    author: "吳立志"
+    timestamp: "2026-12-02T08:49:00.000Z"
+    relation: root
+    text: "花了三篇討論「洋流算不算個人崇拜」，實際論述卻不斷轉向解釋沈伯洋的優點、檢討選戰策略，甚至批評蔣萬安「奧步盡出、左支右絀」。但蔣萬安表現如何，能回答洋流是否存在個人崇拜嗎？造神是塑造人物形象；個人崇拜則要看支持者如何對待事實，尤其當事證不利於崇拜對象時，是否仍願意修正評價。洋流的大型形象工程、支持者下跪，以及敗選後將責任歸咎選民水準的論述，都是值得檢驗的材料。你卻把它們轉成宣傳失誤、支持者熱情與外界印象，最後還用阿里斯提德的故事，把批評導向旁人聽膩讚美的心理。從檢驗個人崇拜，變成解釋崇拜對象、檢討政治對手，最後檢討批評者。一篇以個人崇拜為題的文章，如何選擇證據、迴避反證，本身就是值得研究的現象。"
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/939740753_4676086529203996_390151173968211076_n.webp?stp=dst-jpg_tt6&cstp=mx654x1320&ctp=s654x1320&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=XVpcbp2im5AQ7kNvwF9dkRj&_nc_oc=Adq7RN43IeK9YiQE1JJVGmQtgCGbSH_j_XJEIf8U53myTNE5OSik34nWi2Avl1ObvIs&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=H3taP1L9Tlqk7y4uBeTvqQ&_nc_ss=7b3a8&oh=00_AQXwObcAuHp6E1fOZG5o1k2CRi8rgYLS1MSQeKp6-uUQnQ&oe=6B16F741"
+  - id: "4587408621513222"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T02:47:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "蔣萬安確實頭腦不好~~~很明顯~~"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587408621513222"
+  - id: "4587412228179528"
+    author: "張閎"
+    timestamp: "2026-12-03T02:51:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      能不能解釋
+      
+      烏克蘭就是美國干政才造成今天的局面
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-3.fna.fbcdn.net/v/t39.30808-6/935044271_30112810241743382_6263042910879535251_n.jpg?stp=dst-jpg_tt6&cstp=mx956x918&ctp=s480x480&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=XX0Q7umMJbsQ7kNvwFUHJhP&_nc_oc=AdohlelpvmmYHmWK5a3OaJ5fhXZVMH12U4UepEgNK1IPiKKKrthld-cjYSNvgWrzYs4&_nc_zt=23&_nc_ht=scontent.ftpe8-3.fna&_nc_gid=H3taP1L9Tlqk7y4uBeTvqQ&_nc_ss=7b3a8&oh=00_AQU8nPlGrnZRKl1yea9znIVgcwYyNDiK17aHo-Pjp7MMrg&oe=6B16EDFB"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587412228179528"
+  - id: "4587419558178795"
+    author: "吳立志"
+    timestamp: "2026-12-03T03:00:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      這串留言愈來愈有意思。
+      
+      我討論的是洋流是否存在個人崇拜，得到的回答卻是國民黨造謠、蔣萬安頭腦不好、蔣萬安也有人下跪，最後連蔣家神話都搬出來了。
+      
+      但蔣萬安有缺點，能證明沈伯洋沒有嗎？蔣家存在政治神話，就能排除洋流的造神現象嗎？
+      
+      更有趣的是，連下跪都不先區分陳情與向候選人道歉，就急著拿來類比。
+      
+      我肯定蔣萬安承認口才不足、認真準備辯論，不代表我認為他沒有缺點。同樣地，沈伯洋有優點，也不代表他的競選方式與支持者行為不能接受檢驗。
+      
+      原文討論的從來不是誰比較值得崇拜，而是支持者能不能在面對不利事證時，仍然願意檢驗自己的崇拜對象。
+      
+      結果有人花了這麼多力氣證明政治對手不好，卻始終沒有回答這個問題。
+      
+      我原本只是提出一個值得研究的現象，沒想到留言區就開始提供樣本。XD
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795"
+  - id: "4587423311511753"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587419558178795"
+    text: "吳立志 能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神，這是什麼雙標？ 你自己就是一個偏激樣本啊🤡🤡🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423311511753"
+  - id: "4587425888178162"
+    author: "吳立志"
+    timestamp: "2026-12-03T03:08:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587423311511753"
+    text: |
+      Chen Jacky 誰說不能檢視蔣家？
+      
+      你要檢視蔣家造神，我完全贊成。問題是，蔣家存在造神，就能證明洋流沒有？
+      
+      我討論洋流，你不斷把話題轉向蔣家；我要求回到原題，你又說我禁止檢視蔣家。
+      
+      連續兩次改寫我的命題，最後再指控我雙標。
+      
+      你要不要先檢視一下自己的論證？
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587425888178162"
+  - id: "4587435611510523"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T03:19:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587425888178162"
+    text: "吳立志 我有說不能檢視洋流？請問哪句？你先檢視一下自己的造謠吧🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587435611510523"
+  - id: "4587506394836778"
+    author: "吳立志"
+    timestamp: "2026-12-03T04:44:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587435611510523"
+    text: |
+      Chen Jacky 我哪句說你說不能檢視洋流。
+      
+      是你通過要求我檢視蔣家來迴避洋流的檢視。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587506394836778"
+  - id: "4587526448168106"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T05:09:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587506394836778"
+    text: |
+      吳立志 你檢你的我檢我的，你獨裁喔？
+      
+      啊你要不要看一下你在說什麼🤡🤡🤡
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-4.fna.fbcdn.net/v/t39.30808-6/933037184_10228348048885385_6062436274537110825_n.jpg?stp=dst-jpg_tt6&cstp=mx960x332&ctp=s526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=mxg5KFQ4hPQQ7kNvwEafXoD&_nc_oc=AdrO57aJSuR_BpeYZJ1Bqkv8GjUkvt45de0Dm8r8EVIYS7b2NOs7ysBt30Crbcp6igM&_nc_zt=23&_nc_ht=scontent.ftpe8-4.fna&_nc_gid=UUh5NpXO4_aX2D2SvaO-bg&_nc_ss=7b3a8&oh=00_AQVBmLeHBW9bjUFCFoiknD9mw7lnLrNt_FtJugEwYkDL9A&oe=6B1705EA"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587526448168106"
+  - id: "4587575368163214"
+    author: "吳立志"
+    timestamp: "2026-12-03T06:11:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587526448168106"
+    text: |
+      Chen Jacky 抓圖很好，所以是哪句。
+      
+      所以你要求我檢視蔣家到底是怎麼證明洋流不是造神。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587575368163214"
+  - id: "4587584071495677"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T06:21:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587575368163214"
+    text: "吳立志 你先解釋一下什麼叫你說我不能檢視洋流，還是你只是老到只會複製貼上所以造成反向的效果，如果是，就表示你能力跟邏輯極差，所以跟你討論邏輯的東西根本我就是在對牛談琴"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587584071495677"
+  - id: "4587585688162182"
+    author: "吳立志"
+    timestamp: "2026-12-03T06:24:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587584071495677"
+    text: |
+      Chen Jacky 你第三次把「你迴避洋流的檢視」，改寫成「我說你不能檢視洋流」。
+      
+      我哪句這樣說了？你不是都抓圖了嗎？
+      
+      你說「你檢你的，我檢我的」，很好啊，那不就證明兩件事可以分開檢驗？
+      
+      所以你拿蔣家造神來回應洋流造神，到底反駁了什麼？
+      
+      「能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神」就你說的。
+      
+      所以你要求我檢視蔣家到底是怎麼證明洋流不是造神。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587585688162182"
+  - id: "4587588351495249"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T06:28:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587585688162182"
+    text: "吳立志 然後呢，回答我你能檢視洋流我為什麼不能檢視蔣迷，你無數次了，蔣能你不能？獨裁嗎？回答我啊，我說了你檢視你的我檢視我的，你說了很好，然後你還在執著什麼？看來你邏輯真的很不行啊我真的在對牛彈琴啊"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587588351495249"
+  - id: "4587589691495115"
+    author: "吳立志"
+    timestamp: "2026-12-03T06:29:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587588351495249"
+    text: |
+      Chen Jacky 「你要檢視蔣家造神，我完全贊成。」
+      
+      你檢視你的，我檢視我的，當然沒問題。
+      
+      但你一開始就指控我「雙標」，現在又說我「獨裁」。
+      
+      所以請問，我哪一句不准你檢視蔣家？
+      
+      你不斷要求我回答已經回答的問題，卻始終不肯為自己的指控提出事證。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587589691495115"
+  - id: "4587591378161613"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T06:31:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587589691495115"
+    text: "吳立志 你拿著我在說蔣就是不讓你檢視洋流喔，你說了很多次喔，老年癡呆嗎？ 這樣的說法我還不能說你獨裁嗎？你後來才改口很好喔，真的癡呆了嗎你？"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587591378161613"
+  - id: "4587642224823195"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:38:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587642038156547"
+    text: |
+      Chen Jacky 這的確是個樣本討論。
+      
+      (都氣到重複發文了xd)
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-4.fna.fbcdn.net/v/t39.30808-6/933279193_4676522302493752_6607641331352558681_n.jpg?stp=dst-jpg_tt6&cstp=mx369x152&ctp=s369x152&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=tGHmBfm4jQgQ7kNvwGKDt6y&_nc_oc=AdrM8lacowHHTas5FPcLs7V5mqrZLoyL4jGOcUGuZHEnEdiqwHgD2lKk8hMEw6PmVEg&_nc_zt=23&_nc_ht=scontent.ftpe8-4.fna&_nc_gid=H3taP1L9Tlqk7y4uBeTvqQ&_nc_ss=7b3a8&oh=00_AQWIELy0_MlMZMTe6WrXphCgnll6l1qqxJEdApsm2Unptg&oe=6B16F895"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587642224823195"
+  - id: "4587642928156458"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:39:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587642224823195"
+    text: "吳立志 你該被抓去研究啊沒腦連ai都用不好🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587642928156458"
+  - id: "4587643194823098"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:39:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587642224823195"
+    text: "吳立志 《=留友看森七七自說自話的機器人"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587643194823098"
+  - id: "4587645388156212"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:42:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587643194823098"
+    text: "Chen Jacky 真的整個森七七惹xd"
+    media:
+      - alt: "未提供相片說明。"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-4.fna.fbcdn.net/v/t39.30808-6/932171634_4676525519160097_4312210191672535165_n.jpg?stp=dst-jpg_tt6&cstp=mx467x530&ctp=p370x247&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=61XLcOGGlR8Q7kNvwEWTyuE&_nc_oc=AdqWodCuOt7PIXSSfNnWi-IdZ81a7ijDWsO6R2hf1JCcr1-kHY6Cg3zc5A-oprINC18&_nc_zt=23&_nc_ht=scontent.ftpe8-4.fna&_nc_gid=KhKxNFEeLKr6N4YT6k5ncQ&_nc_ss=7b3a8&oh=00_AQW_w0D8kY8LJY3223aNJuia4gLxROr5eCSwPyy5QBn7-g&oe=6B17059C"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587645388156212"
+  - id: "4587423544845063"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587419558178795"
+    text: "吳立志 你一直提不利的事證，到底你所謂的不利事證是指甚麼? 你是沒有確切的證據說明，還是又是國民黨那套造謠? 你才更有趣呢"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423544845063"
+  - id: "4587442561509828"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:27:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587419558178795"
+    text: "吳立志 你是想要帶風向吧！"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587442561509828"
+  - id: "4587427791511305"
+    author: "DaDa Xi"
+    timestamp: "2026-12-03T03:10:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      藍白共主=蔣
+      
+      這就是支持者崇拜
+      
+      懂的就懂
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587427791511305"
+  - id: "4587440488176702"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:25:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "從你的文章看來，你對民主政治缺乏基本的認識。"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587440488176702"
