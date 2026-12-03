@@ -1,0 +1,464 @@
+# Live Facebook rendered DOM-text capture, 2026-12-03 approx 15:39 Asia/Taipei
+Source URL: https://www.facebook.com/groups/2959541820966585/posts/4587312098189541
+Opened browser tab id: 2131950274
+User deterministic YAML capture timestamp: 2026-12-03T07:39:30.967Z (separate observation)
+Use case: preserve contemporaneous on-page text, duplicate Chen Jacky comments, reply and media/permalink context.
+Boundaries: Browser text extract is not a complete Facebook export, not a screenshot of all media, no edit history, may contain Facebook UI artifacts and duplicated rendering. Two distinct comment IDs from user YAML differentiate actual separate posts.
+Captured segment: from post absolute date and author neighborhood to the reply compose field.
+==== BEGIN RENDERED TEXT ====
+_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%3C%3C%2CP-R" aria-label="爆政公社公開版">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%3C%2CP-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=-UC%2CP-R">爆政公社公開版</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%2CP-R">吳立志</a>
+
+ 
+
+·
+
+6小時前
+
+2026年12月2日 星期三下午4:49
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%2CO%2CP-R#?kgf">-͏-͏-͏-͏6͏-͏-͏-͏ ͏-͏-͏-͏-͏-͏-͏小͏-͏-͏-͏-͏-͏-͏-͏時͏-͏</a>
+
+ 
+
+·
+
+分享對象：公開社團
+
+花了三篇討論「洋流算不算個人崇拜」，實際論述卻不斷轉向解釋沈伯洋的優點、檢討選戰策略，甚至批評蔣萬安「奧步盡出、左支右絀」。
+
+但蔣萬安表現如何，能回答洋流是否存在個人崇拜嗎？
+
+造神是塑造人物形象；個人崇拜則要看支持者如何對待事實，尤其當事證不利於崇拜對象時，是否仍願意修正評價。
+
+洋流的大型形象工程、支持者下跪，以及敗選後將責任歸咎選民水準的論述，都是值得檢驗的材料。
+
+你卻把它們轉成宣傳失誤、支持者熱情與外界印象，最後還用阿里斯提德的故事，把批評導向旁人聽膩讚美的心理。
+
+從檢驗個人崇拜，變成解釋崇拜對象、檢討政治對手，最後檢討批評者。
+
+一篇以個人崇拜為題的文章，如何選擇證據、迴避反證，本身就是值得研究的現象。
+
+<a href="https://www.facebook.com/photo/?fbid=4676086522537330&amp;set=gm.4587312098189541&amp;idorvanity=2959541820966585&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=EH-R">
+
+<img src="939740753_4676086529203996_390151173968211076_n.webp" alt="可能是文字的圖像"/>
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%2CmH-R#?edj">
+
+SrOpG.com
+
+吳立志
+
+花了三篇討論「洋流算不算個人崇拜」，實際論述卻不斷轉向解釋沈伯洋的優點、檢討選戰策略，甚至批評蔣萬安「奧步盡出、左支右絀」。
+
+但蔣萬安表現如何，能回答洋流是否存在個人崇拜嗎？
+
+造神是塑造人物形象；個人崇拜則要看支持者如何對待事實，尤其當事證不利於崇拜對象時，是否仍願意修正評價。
+
+洋流的大型形象工程、支持者下跪，以及敗選後將責任歸咎選民水準的論述，都是值得檢驗的材料。
+
+你卻把它們轉成宣傳失誤、支持者熱情與外界印象，最後還用阿里斯提德的故事，把批評導向旁人聽膩讚美的心理。
+
+從檢驗個人崇拜，變成解釋崇拜對象、檢討政治對手，最後檢討批評者。
+
+**一篇以個人崇拜為題的文章，如何選擇證據、迴避反證，本身就是值得研究的現象。**
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=%2CmH-R#?efk" aria-label="">
+
+-͏-͏L͏e͏-͏a͏-͏r͏-͏-͏n͏-͏-͏ ͏-͏-͏-͏-͏-͏-͏M͏-͏o͏-͏-͏r͏-͏e͏-͏-͏-͏
+
+</a>
+
+</a>
+
+12
+
+116
+
+<img src="" alt=""/>
+
+<img src="" alt=""/>
+
+所有留言﻿
+
+顯示先前的留言
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1328552775/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1328552775/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Eric Ho
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587408621513222&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四上午10:47">
+
+4小時
+
+</a>
+
+蔣萬安確實頭腦不好~~~很明顯~~
+
+讚
+
+回覆
+
+發送訊息
+
+分享
+
+查看23則回覆
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100003234067586/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100003234067586/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+張閎
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587412228179528&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四上午10:51">
+
+4小時
+
+</a>
+
+能不能解釋
+
+烏克蘭就是美國干政才造成今天的局面
+
+<a href="https://www.facebook.com/photo.php?fbid=30112810218410051&amp;set=p.30112810218410051&amp;type=3&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R"><img src="935044271_30112810241743382_6263042910879535251_n.jpg" alt="可能是文字的圖像"/></a>
+
+讚
+
+回覆
+
+發送訊息
+
+分享
+
+查看5則回覆
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+吳立志
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四上午11:00">
+
+4小時
+
+</a>
+
+這串留言愈來愈有意思。
+
+我討論的是洋流是否存在個人崇拜，得到的回答卻是國民黨造謠、蔣萬安頭腦不好、蔣萬安也有人下跪，最後連蔣家神話都搬出來了。
+
+但蔣萬安有缺點，能證明沈伯洋沒有嗎？蔣家存在政治神話，就能排除洋流的造神現象嗎？
+
+更有趣的是，連下跪都不先區分陳情與向候選人道歉，就急著拿來類比。
+
+我肯定蔣萬安承認口才不足、認真準備辯論，不代表我認為他沒有缺點。同樣地，沈伯洋有優點，也不代表他的競選方式與支持者行為不能接受檢驗。
+
+原文討論的從來不是誰比較值得崇拜，而是支持者能不能在面對不利事證時，仍然願意檢驗自己的崇拜對象。
+
+結果有人花了這麼多力氣證明政治對手不好，卻始終沒有回答這個問題。
+
+我原本只是提出一個值得研究的現象，沒想到留言區就開始提供樣本。XD
+
+讚
+
+回覆
+
+分享
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Chen Jacky
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587423311511753&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四上午11:05">
+
+4小時
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">吳立志</a> 能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神，這是什麼雙標？ 你自己就是一個偏激樣本啊
+
+<img src="1f921.png" alt="🤡"/>
+
+<img src="1f921.png" alt="🤡"/>
+
+<img src="1f921.png" alt="🤡"/>
+
+讚
+
+回覆
+
+發送訊息
+
+分享
+
+查看-7則回覆
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+吳立志
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587639294823488&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:34">
+
+5分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">Chen Jacky</a> 這次不只是改寫我的話，連我的情緒你都自行決定了。
+
+先看這句話包含哪些主張：
+
+1. 「好氣喔」：宣稱我正在生氣。
+
+2. 「機器人氣到瘋狂貼上」：把持續貼出分析解釋成情緒失控。
+
+3. 「果然很不行」：再以自己推定的情緒狀態，作為貶低論證能力的理由。
+
+讚
+
+回覆
+
+分享
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+吳立志
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587640578156693&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:36">
+
+3分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">Chen Jacky</a> 整段對話的演變：
+
+「你不准我檢視蔣家」→「你事後改口」→「你沒有定見」→「你氣瘋了」→「剛剛的 bug」。
+
+我承認，我跟不上你的腦內幻想了。
+
+讚
+
+回覆
+
+分享
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Chen Jacky
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587641188156632&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:36">
+
+2分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">吳立志</a> 《=留友看森七七自說自話的機器人
+
+讚
+
+回覆
+
+發送訊息
+
+分享
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Chen Jacky
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587642038156547&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:37">
+
+1分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">吳立志</a>《=留友看森七七自說自話的機器人
+
+讚
+
+回覆
+
+發送訊息
+
+分享
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+吳立志
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587642224823195&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:38">
+
+1分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">Chen Jacky</a> 這的確是個樣本討論。
+
+(都氣到重複發文了xd)
+
+<a href="https://www.facebook.com/photo.php?fbid=4676522292493753&amp;set=p.4676522292493753&amp;type=3&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R"><img src="933279193_4676522302493752_6607641331352558681_n.jpg" alt="未提供相片說明。"/></a>
+
+讚
+
+回覆
+
+分享
+
+已編輯
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Chen Jacky
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/permalink/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587642928156458&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:39">
+
+1 分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">吳立志</a> 你該被抓去研究啊沒腦連ai都用不好
+
+<img src="1f921.png" alt="🤡"/>
+
+讚
+
+回覆
+
+發送訊息
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/1804622770/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">
+
+Chen Jacky
+
+</a>
+
+ 
+
+·
+
+<a href="https://www.facebook.com/groups/2959541820966585/permalink/4587312098189541/?comment_id=4587419558178795&amp;reply_comment_id=4587643194823098&amp;__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R" aria-label="2026年12月3日 星期四下午3:39">
+
+1 分鐘
+
+</a>
+
+<a href="https://www.facebook.com/groups/2959541820966585/user/100004080843304/?__cft__[0]=AZgvbEGa1DoDX0rOUgXANjUczNHdcMcIVF5vfB6kZnYLrdbiQI6_jAlugPsLqOfSA1yE79Zinq521GY-vzHPj-V346hoI8oh3g1V7M1kIaL_jCYJum5-JnhTHxd5IPkGCh0_t705FZQ1t3YpbAL1&amp;__tn__=R]-R">吳立志</a> 《=留友看森七七自說自話的機器人
+
+讚
+
+回覆
+
+發送訊息<contenteditable aria-label="
+==== END RENDERED TEXT ====

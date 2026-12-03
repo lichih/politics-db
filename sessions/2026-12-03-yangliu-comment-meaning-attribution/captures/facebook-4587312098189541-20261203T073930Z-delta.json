@@ -1,0 +1,56 @@
+{
+  "file_name": "facebook-4587312098189541-20261203T073930Z-delta.json",
+  "source_capture_name": "facebook-4587312098189541.yaml",
+  "source_capture_at": "2026-12-03T07:39:30.967Z",
+  "platform": "facebook",
+  "root_id": "4587312098189541",
+  "root_timestamp": "2026-12-02T08:49:00.000Z",
+  "root_url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+  "scope": "Delta only from user-supplied YAML capture; prior common comments are recorded in earlier snapshots. This file is a manually transcribed structured subset, not a byte-identical copy of full user YAML.",
+  "verification": "Original comments and wording checked against user-opened Facebook tab 2131950274. Visible page may change, and some author fields in user-capture were null; author identity is only stated where independent page context supports it.",
+  "new_items": [
+    {
+      "id": "4587641188156632",
+      "author": "Chen Jacky",
+      "capture_author": null,
+      "published_at": "2026-12-03T07:36:00.000Z",
+      "relation": "same_thread",
+      "text": "吳立志 《=留友看森七七自說自話的機器人",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587641188156632"
+    },
+    {
+      "id": "4587642038156547",
+      "author": "Chen Jacky",
+      "capture_author": null,
+      "published_at": "2026-12-03T07:37:00.000Z",
+      "relation": "same_thread",
+      "text": "吳立志《=留友看森七七自說自話的機器人",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587642038156547"
+    },
+    {
+      "id": "4587642224823195",
+      "author": "吳立志",
+      "published_at": "2026-12-03T07:38:00.000Z",
+      "parent_id": "4587642038156547",
+      "text": "Chen Jacky 這的確是個樣本討論。\n\n(都氣到重複發文了xd)",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587642224823195",
+      "media_note": "Attached image URL seen in user capture; actual binary not retrieved or saved in repo."
+    },
+    {
+      "id": "4587642928156458",
+      "author": "Chen Jacky",
+      "capture_author": null,
+      "published_at": "2026-12-03T07:39:00.000Z",
+      "relation": "same_thread",
+      "text": "吳立志 你該被抓去研究啊沒腦連ai都用不好🤡",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587642928156458"
+    }
+  ],
+  "related_item": {
+    "id": "4587636891490395",
+    "author": "Chen Jacky",
+    "published_at": "2026-12-03T07:31:00.000Z",
+    "text": "吳立志 哈哈哈哈哈好氣喔，機器人氣到瘋狂貼上欸，果然很不行欸"
+  },
+  "caveat": "This reply by 吳立志 is a satirical reversal of the opponent's own inference (many comments -> angry); posting twice does not establish actual anger. Do not classify the reply as an independently proven emotion diagnosis."
+}
