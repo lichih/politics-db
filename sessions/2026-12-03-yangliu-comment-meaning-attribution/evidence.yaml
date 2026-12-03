@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T14:57:02+08:00",
+    "updated_at": "2026-12-03T15:00:57+08:00",
     "status": "active"
   },
   "topics": [
@@ -112,6 +112,36 @@
         "623×385 WebP（44518 bytes）SHA-256=3a5ff71de93a9149ac2a6e07b95f29cbbe63a2185599ae63fbb13c11c3ad82a5；顯示 Chen Jacky 問句與使用者首則回覆。",
         "兩張影像位元組未透過 GitHub 連接器寫入 repo；hash 與來源附圖位置留作日後比對，不可稱已永久保存原圖。"
       ]
+    },
+    {
+      "id": "S008",
+      "source_type": "primary",
+      "publisher": "Chen Jacky Facebook 公開回覆",
+      "title": "Chen Jacky 追加評論：自稱引用上文並指對方狡辯",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者於本次對話提供逐字內容；在使用者目前開啟的 Facebook 分頁交叉核對。",
+        "本次未核實此回覆獨立 comment_id 與精確時間戳，僅確認今日可見頁面內容。",
+        "原文用『章萬安』，按照來源原樣保留，不逕自替來源修正成『蔣萬安』。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "primary",
+      "publisher": "使用者提供之 deterministic Facebook YAML",
+      "title": "2026-12-03T06:58:39.653Z Facebook 根貼及九項可見留言快照",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 filename facebook-4587312098189541.yaml，逐字轉存 captures/facebook-4587312098189541-20261203T065839Z.yaml。",
+        "捕獲的 media.url 是可能過期的 Facebook CDN 圖片網址；本次沒有取回此兩張新的圖片位元組。",
+        "截圖另有兩張使用者先前在對話中上傳的不同 WebP 檔案，指紋在 S007。"
+      ]
     }
   ],
   "facts": [
@@ -217,6 +247,39 @@
         "截圖",
         "存證完整性"
       ]
+    },
+    {
+      "id": "F008",
+      "statement": "Chen Jacky 在後續公開回覆自稱『我的話就是根據我上面貼你那段出來的』，同時以『狡辯』『可憐』評價對方，仍未明示由引文推導出『禁止檢視蔣家』的中間論證。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "公開可見留言文字與前述引文比對；可確認他援引原文主張自己的語意判斷，文字中未說明為何要求回到原題就等於禁止討論蔣家。",
+      "excerpt": "我的話就是根據我上面貼你那段出來的，你還在狡辯真的很可憐欸",
+      "verification_notes": [
+        "『缺少推論』是對可見論述結構的判斷，不等於證明當事人從未在任何地方提出過推論。"
+      ],
+      "tags": [
+        "語意歸因",
+        "論證缺口",
+        "人身攻擊"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "2026-12-03 14:58（臺灣時間）使用者提供第二次 deterministic YAML 擷取，涵蓋根貼與八項評論並保留可用的留言 ID 和暫時性 CDN 影像 URL。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "source_ids": [
+        "S009"
+      ],
+      "evidence_summary": "JSON/YAML 二次結構化保存來源本身的內容與捕獲時間，不將 CDN 影像網址視為圖像已存檔。",
+      "tags": [
+        "社群擷取",
+        "存證邊界"
+      ]
     }
   ],
   "claims": [
@@ -255,6 +318,20 @@
         "F005"
       ],
       "reasoning_notes": "只能對可觀察對話作論證機制分析；動機性推理、認知防衛與 Doublethink 為可能類比，不能由單串留言證明當事人內心動機、精神狀態或整個洋流支持者群體特性。"
+    },
+    {
+      "id": "C004",
+      "statement": "Chen Jacky 所援引的『我討論洋流，你不斷把話題轉向蔣家；我要求回到原題』足以推出作者禁止檢視蔣家。",
+      "status": "contradicted",
+      "contradicts": [
+        "F003",
+        "F008"
+      ],
+      "related_facts": [
+        "F001",
+        "F002"
+      ],
+      "reasoning_notes": "引用原文與推論有效性應分別檢驗。要求回到原題與禁止另行討論不同；同一段明文『我完全贊成』已形成直接反例。若當事人有其他可核對命題，可更新評估。"
     }
   ],
   "searches": [
@@ -266,6 +343,15 @@
       "scope": "核對公開留言串內『完全贊成』『你的語意不就這樣嗎』等關鍵文字",
       "result": "found",
       "notes": "頁面文字可存取；歷史編輯版本和部分留言精確 ID 未全部取得。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-03T15:00:57+08:00",
+      "platform": "使用者已開啟 Facebook 瀏覽分頁（Browser）",
+      "query": "少在那邊狡辯了啦跟章萬安一樣",
+      "scope": "核對 2026-12-03 Chen Jacky 後續回覆",
+      "result": "found",
+      "notes": "已在使用者目前開啟的原始 Facebook 分頁讀到這段完整公開回覆，未確認精確留言 ID。"
     }
   ],
   "promotion": {
@@ -277,6 +363,7 @@
     "本案只對公開言論與可見紀錄做資料保存，非臨床心理評估；認知機制屬待檢驗解釋。",
     "保存使用者提供的部分對話快照；任何未取得的刪除、編輯和隱藏留言不能推定不存在。",
     "本案與 sessions/2026-12-01-yangliu-criticism-identity-doublethink 為同一政治主題、不同對話事證，避免覆寫較早紀錄。",
-    "對外論證不應將個別 Chen Jacky 留言直接推定代表洋流全體支持者。"
+    "對外論證不應將個別 Chen Jacky 留言直接推定代表洋流全體支持者。",
+    "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。"
   ]
 }
