@@ -1,0 +1,27 @@
+{
+  "source": "User-opened Facebook tab 1042378082 for permalink to comment 4587653318155419",
+  "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&reply_comment_id=4587653318155419",
+  "captured_context": "2026-12-03 about 15:59 Asia/Taipei; direct browser read after user supplied URL",
+  "capture_scope": "Three consecutive visible replies within the thread. Not a full thread export, and no exact direct-reply parent attribution claimed; original text and links checked against browser tab.",
+  "entries": [
+    {
+      "id": "4587647701489314",
+      "author": "Chen Jacky",
+      "time_local": "2026-12-03 15:45 Asia/Taipei",
+      "text": "吳立志 你不知道你給我就是這種感覺喔，可憐的ai無腦仔，體會到了吼🤡"
+    },
+    {
+      "id": "4587648818155869",
+      "author": "吳立志",
+      "time_local": "2026-12-03 15:47 Asia/Taipei",
+      "text": "只有感覺，所以只好放棄邏輯。"
+    },
+    {
+      "id": "4587653318155419",
+      "author": "Chen Jacky",
+      "time_local": "2026-12-03 15:53 Asia/Taipei",
+      "text": "吳立志 你早早就放棄邏輯只好靠AI，現在連我對你的感覺就是這種無腦的複製貼上都不能說，又開始想要獨裁了嗎🤡🤡🤡，你骨子裡獨裁刻很深喔，看起來你不適合討論欸"
+    }
+  ],
+  "interpretive_boundary": "The publicly observable speech claims that criticizing or challenging a subjective evaluation amounts to prohibiting it. It does not establish the author's inner motivations, actual belief, political psychology or any clinical state."
+}
