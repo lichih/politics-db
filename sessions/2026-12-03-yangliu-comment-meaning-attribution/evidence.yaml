@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T15:39:30+08:00",
+    "updated_at": "2026-12-03T15:43:20+08:00",
     "status": "active"
   },
   "topics": [
@@ -217,6 +217,23 @@
         "評論 ID 4587641188156632、4587642038156547 為兩筆不同留言，內文只有空白稍異，時間為 15:36、15:37（Asia/Taipei）。",
         "使用者反諷『都氣到重複發文了xd』，不能僅以連發推定對手實際情緒。",
         "使用者另提供一個附圖 URL，但圖片位元組未在 repo 保存。"
+      ]
+    },
+    {
+      "id": "S015",
+      "source_type": "primary",
+      "publisher": "Facebook 留言擷取（使用者提供 deterministic YAML）",
+      "title": "15:43 Facebook 原始留言擷取（23 筆、明確 parent_id）",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:43:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "原始使用者提供 YAML 全文存 captures/facebook-4587312098189541-20261203T074320Z.yaml；captured_at=2026-12-03T07:43:20.031Z，23 筆可見 items。",
+        "本次與 15:39 版本擷取到不同的留言子集合：前版 28 筆，本版 23 筆；不能因此推定其他留言被刪除。",
+        "先前不少 author=null、relation=same_thread 的留言，在本次可見 DOM 擷取中有具體作者與 direct_reply.parent_id；後續研究可按實際擷取範圍交叉核對。",
+        "Facebook 根貼 timestamp 再度為 2026-12-02T08:49:00Z，與 15:36/15:39 同值；15:17 前版曾誤為 2026-12-03T00:49:00Z。",
+        "使用者新回文包含 JPG 圖片 URL，但圖片位元組未在本次 repo 中封存。"
       ]
     }
   ],
@@ -496,6 +513,57 @@
         "timestamp",
         "回歸樣本"
       ]
+    },
+    {
+      "id": "F019",
+      "statement": "同一留言串在 15:36、15:37、15:39（臺北時間）出現三則極相似的『留友看森七七自說自話的機器人』留言，第三則 comment ID 為 4587643194823098；吳立志 15:42 回覆『真的整個森七七惹xd』。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:43:20+08:00",
+      "source_ids": [
+        "S014",
+        "S015"
+      ],
+      "evidence_summary": "前兩次留言 ID: 4587641188156632, 4587642038156547（S014）；第三筆 4587643194823098，parent_id=4587642224823195；最新回覆 4587645388156212，parent_id=4587643194823098；後兩筆 15:43 擷取提供明確 author 及 parent_id。對方是否真有怒意無直接證據；作者之森七七回文可按此前反諷語境理解。",
+      "tags": [
+        "留言取證",
+        "反諷",
+        "重複發文",
+        "跨擷取核對"
+      ]
+    },
+    {
+      "id": "F020",
+      "statement": "15:43 的局部擷取補出先前部分『same_thread』留言的作者與直接回覆父 ID，並非之前 15:39 擷取的完整替代版。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:43:20+08:00",
+      "source_ids": [
+        "S014",
+        "S015"
+      ],
+      "evidence_summary": "本次 23 items，部分長鏈可核對 Chen Jacky 03:05 '能檢視洋流...' comment id 4587423311511753，其父為 user 11:00 留言 4587419558178795；吳 03:08 第一次回覆 4587425888178162 父為上述 Chen 留言；直到 06:31 回覆形成直鏈。本次明列 Eric Ho 03:05 id=4587423544845063 及 03:27 id=4587442561509828 的 author，這些在其他擷取中為 null。",
+      "tags": [
+        "provenance",
+        "回覆鏈",
+        "作者欄位",
+        "局部擷取"
+      ]
+    },
+    {
+      "id": "F021",
+      "statement": "15:43 再擷取同一 Facebook root ID 時其 timestamp 仍為 2026-12-02T08:49:00Z。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:43:20+08:00",
+      "source_ids": [
+        "S013",
+        "S014",
+        "S015"
+      ],
+      "evidence_summary": "15:36、15:39、15:43 三次較晚的擷取均為 2026-12-02T08:49:00Z；15:17 舊版為 2026-12-03T00:49:00Z（晚16h）；保留早期原始樣本供 fb-context-bridge issue #2 本地除錯。",
+      "tags": [
+        "timestamp",
+        "擷取 bug",
+        "回歸樣本"
+      ]
     }
   ],
   "claims": [
@@ -645,6 +713,15 @@
       "scope": "核對新增兩則幾乎相同留言與作者反諷回覆及第三次 root timestamp",
       "result": "found",
       "notes": "原頁面可見關鍵短句和作者脈絡；已保存當時頁面渲染文字與新增留言結構化 subset。新貼文摘要不等於完整 HTML 封存或圖像二進位保存。"
+    },
+    {
+      "id": "Q006",
+      "observed_at": "2026-12-03T15:43:20+08:00",
+      "platform": "user-supplied YAML and user-opened Facebook tab",
+      "query": "facebook post 4587312098189541 captured_at=2026-12-03T07:43:20.031Z / comments 4587643194823098 4587645388156212",
+      "scope": "Cross-check third near-duplicate '森七七' comment and direct-reply relationship",
+      "result": "found",
+      "notes": "使用者提供 23-item 原始 YAML；瀏覽器同時段頁面可見 15:42 的『真的整個森七七惹xd』並附圖片連結，未保存 JPG binary。"
     }
   ],
   "promotion": {
@@ -660,6 +737,7 @@
     "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。",
     "2026-12-03T07:17:05.561Z 新增 16 個留言 items 的結構化轉錄；新增同一時點已開啟瀏覽器的原始頁面文字摘錄，以防原始留言日後刪除。文字保存不等於 Facebook 證據鏈完整性或圖片二進位已歸檔。",
     "2026-12-03 15:36 +08 又得 28 items 的 deterministic YAML；這次保存原文，發現同 root id 相隔19分鐘的擷取時間相差16h，已納入專案工具 issue 的待查 bug。原始媒體 CDN URL 已保存但圖片並未取得。",
-    "2026-12-03 15:39 deterministic YAML 新增兩筆重複嘲諷、作者反諷及對手再回應；保存於 captures/facebook-4587312098189541-20261203T073930Z-delta.json，另存同時段 live tab 文字。反諷不能誤做臨床情緒歸因。"
+    "2026-12-03 15:39 deterministic YAML 新增兩筆重複嘲諷、作者反諷及對手再回應；保存於 captures/facebook-4587312098189541-20261203T073930Z-delta.json，另存同時段 live tab 文字。反諷不能誤做臨床情緒歸因。",
+    "2026-12-03 15:43 +08 本次 23-item deterministic YAML 原文已保留。重複留言累計可見三個獨立 comment ID，新增吳立志 15:42 反諷回覆，並補出早期留言的 author / parent_id。與前版 item 數量不同不代表有人刪文。"
   ]
 }
