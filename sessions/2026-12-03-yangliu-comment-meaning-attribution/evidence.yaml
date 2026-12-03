@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T15:02:18+08:00",
+    "updated_at": "2026-12-03T15:17:05+08:00",
     "status": "active"
   },
   "topics": [
@@ -156,6 +156,35 @@
         "使用者提供其已發布的完整留言；同次從使用者已開啟的 Facebook 頁面核對到對應全文。",
         "發言文字主要沿用助手先前在同一對話提出的分析，來源非獨立第三方；可記錄公開回覆與主張，但不可當作第三人觀察來驗證原有結論。",
         "尚未確認獨立 comment_id 和精確發布時間。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "primary",
+      "publisher": "Facebook 公開留言（使用者 deterministic 擷取）",
+      "title": "2026-12-03 15:17 洋流留言串16項結構化擷取",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 captured_at=2026-12-03T07:17:05.561Z、16 筆 items 的 deterministic YAML；本案另轉錄為 JSON，保留逐字文字、ID、時間與回覆關係。",
+        "轉錄未納入兩組限時 CDN 影像 URL，原始影像沒有取得；轉錄檔不應冒稱全量、位元組完全一致的 YAML 原件。",
+        "原 YAML 中 comment_id=4587621538158597 的 author=null；Facebook 頁面顯示在 Chen Jacky 的討論下，保留原 capture null，避免擅自填補。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "primary",
+      "publisher": "Facebook（使用者已開啟的瀏覽器分頁）",
+      "title": "2026-12-03 15:17 同串可見 Facebook 內容的實際瀏覽文字快照",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "從瀏覽器 tab=2131950274 取得渲染文字，裁切原始貼文開始至最新吳立志條列回覆，檔案 facebook-live-tab-20261203T0717Z.txt。",
+        "當時仍可從已開啟分頁讀取關鍵留言；這只證明該時點該瀏覽器可見，不能保證之後不刪除、編輯或整串仍可公開查看。"
       ]
     }
   ],
@@ -310,6 +339,81 @@
         "論證結構",
         "公開回覆"
       ]
+    },
+    {
+      "id": "F011",
+      "statement": "15:17 的擷取顯示 Chen Jacky 以『你自己沒有病識感』『為什麼不讓我說蔣家』及 AI 複製貼上指控回應；吳立志回答首次已准許檢視蔣家，並指出雙標指控須承擔論證責任。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "2026-12-03 07:06–07:07 UTC，reply IDs 4587618498158901、4587619458158805，時間序列與逐字文本有結構化擷取及現場頁面對照。",
+      "tags": [
+        "AI攻擊",
+        "論證責任"
+      ]
+    },
+    {
+      "id": "F012",
+      "statement": "Chen Jacky 後續寫『蔣家的造神，你認了，所以你認同？』及『要是同意，有什麼討論的必要？』；其問法將同意檢視、承認存在與價值認同帶入同一條推論，但沒有交代各概念如何等同。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "2026-12-03 07:10 UTC，reply_comment_id=4587621538158597；原 deterministic 擷取 author 欄位 null，現場瀏覽文字位於 Chen Jacky 留言脈絡，未擅自將欄位改為非空。",
+      "excerpt": "蔣家的造神，你認了，所以你認同？ 你若是認同，又如果沈不巧也真的是造神，你就不同意了嗎？",
+      "tags": [
+        "概念混淆",
+        "問句非斷言"
+      ]
+    },
+    {
+      "id": "F013",
+      "statement": "吳立志在 15:12 台灣時間回覆，明確區分『同意檢視、承認事實、贊成行為』，並區分『造神』與『個人崇拜』。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "reply_comment_id=4587622428158508，逐字擷取與頁面文字均可核對。",
+      "tags": [
+        "概念釐清"
+      ]
+    },
+    {
+      "id": "F014",
+      "statement": "吳立志在 15:15 台灣時間以四點條列回顧對方從禁止檢視、事後改口、主觀語意到認同造神的命題轉換，並總結反證如何被轉為維護原結論的材料。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "reply_comment_id=4587624734824944，記錄的是該作者的公開論證及其發表時序，不把作者論證本身當作獨立證明 Chen Jacky 的心理狀態。",
+      "tags": [
+        "逐字證據",
+        "論證整理"
+      ]
+    },
+    {
+      "id": "F015",
+      "statement": "2026-12-03 15:17 擷取仍可透過原 Facebook 分頁讀到貼文及當時可見的關鍵回覆；未確認整串已遭刪除。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "『他刪文，這串就沒了』是在表達潛在刪文風險而非已證實刪除；實際當時仍可讀取。",
+      "tags": [
+        "保存風險",
+        "存取狀態"
+      ]
     }
   ],
   "claims": [
@@ -362,6 +466,38 @@
         "F002"
       ],
       "reasoning_notes": "引用原文與推論有效性應分別檢驗。要求回到原題與禁止另行討論不同；同一段明文『我完全贊成』已形成直接反例。若當事人有其他可核對命題，可更新評估。"
+    },
+    {
+      "id": "C005",
+      "statement": "『完全贊成檢視蔣家』足以推出作者承認蔣家造神並贊同該行為。",
+      "status": "contradicted",
+      "contradicts": [
+        "F003",
+        "F013"
+      ],
+      "related_facts": [
+        "F012"
+      ],
+      "reasoning_notes": "『同意他人檢視』是程序性立場；『承認事實』與『認同價值』需要另有事證。Chen 原留言採問句方式引入推論，不能冒稱為已明示的斷言。"
+    },
+    {
+      "id": "C006",
+      "statement": "Chen Jacky 持續將對話反證轉換成另種指控，而不回應『回到原題≠禁止其他議題』的核心推論缺口。",
+      "status": "supported",
+      "supports": [
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F008",
+        "F011",
+        "F012"
+      ],
+      "related_facts": [
+        "F013",
+        "F014"
+      ],
+      "reasoning_notes": "足以支持本串對話中的外顯論證模式；不足以判定行為者意圖、心理疾病、人格特質、是否代表任何政治支持者群體。"
     }
   ],
   "searches": [
@@ -382,6 +518,15 @@
       "scope": "核對 2026-12-03 Chen Jacky 後續回覆",
       "result": "found",
       "notes": "已在使用者目前開啟的原始 Facebook 分頁讀到這段完整公開回覆，未確認精確留言 ID。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-03T15:17:05+08:00",
+      "platform": "使用者已開啟 Facebook Browser tab 2131950274",
+      "query": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "scope": "檢查擷取當下根貼、Chen Jacky 最後幾輪及四點條列可見性",
+      "result": "found",
+      "notes": "頁面在本次讀取可見；新引用之 URL 和發表時間取自使用者 deterministic 擷取，與瀏覽器內容交叉核對，不能據此主張未來持續可用。"
     }
   ],
   "promotion": {
@@ -394,6 +539,7 @@
     "保存使用者提供的部分對話快照；任何未取得的刪除、編輯和隱藏留言不能推定不存在。",
     "本案與 sessions/2026-12-01-yangliu-criticism-identity-doublethink 為同一政治主題、不同對話事證，避免覆寫較早紀錄。",
     "對外論證不應將個別 Chen Jacky 留言直接推定代表洋流全體支持者。",
-    "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。"
+    "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。",
+    "2026-12-03T07:17:05.561Z 新增 16 個留言 items 的結構化轉錄；新增同一時點已開啟瀏覽器的原始頁面文字摘錄，以防原始留言日後刪除。文字保存不等於 Facebook 證據鏈完整性或圖片二進位已歸檔。"
   ]
 }
