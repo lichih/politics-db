@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T15:17:05+08:00",
+    "updated_at": "2026-12-03T15:36:23+08:00",
     "status": "active"
   },
   "topics": [
@@ -185,6 +185,21 @@
       "notes": [
         "從瀏覽器 tab=2131950274 取得渲染文字，裁切原始貼文開始至最新吳立志條列回覆，檔案 facebook-live-tab-20261203T0717Z.txt。",
         "當時仍可從已開啟分頁讀取關鍵留言；這只證明該時點該瀏覽器可見，不能保證之後不刪除、編輯或整串仍可公開查看。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "Facebook 留言擷取（user-supplied deterministic YAML）",
+      "title": "15:36 Facebook 原始貼文與28筆可見留言新擷取；主文 timestamp 與15:17版本衝突",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:36:23+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "原始 YAML 全文另存 captures/facebook-4587312098189541-20261203T073623Z.yaml，保留 item ID、timestamp、text、parent_id 與 media URL 原文；實際影像位元組未存。",
+        "同一 root id 4587312098189541：上一版本 captured_at=2026-12-03T07:17:05.561Z timestamp=2026-12-03T00:49:00.000Z；本版 captured_at=2026-12-03T07:36:23.573Z timestamp=2026-12-02T08:49:00.000Z。兩者相差16小時，不能視為同一時刻的兩種標準時區表示。",
+        "當時使用者已開啟 Facebook browser tab 的同一則貼文時間 tooltip 顯示 2026年12月2日 星期三下午4:49，與新版 timestamp 換算 Asia/Taipei 一致；惟可見相對時間字樣可能與 tooltip 不一致，應由擷取程式進一步檢查 DOM 與 locale。"
       ]
     }
   ],
@@ -414,6 +429,24 @@
         "保存風險",
         "存取狀態"
       ]
+    },
+    {
+      "id": "F016",
+      "statement": "同一 Facebook root post ID 在19分18秒內的兩份擷取中，其 timestamp 從 2026-12-03T00:49Z 變成 2026-12-02T08:49Z，差16小時；新版本與當時 Facebook 絕對時間提示一致。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:36:23+08:00",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "evidence_summary": "同 post id=4587312098189541；capture A 2026-12-03T07:17:05.561Z, timestamp A 2026-12-03T00:49:00.000Z；capture B 2026-12-03T07:36:23.573Z, timestamp B 2026-12-02T08:49:00.000Z。Browser timestamp tooltip: 2026年12月2日 星期三下午4:49 (Asia/Taipei), i.e. 2026-12-02T08:49:00Z。尚未確定錯誤產生的程式碼位置、CSS/HTML 欄位及重現條件。",
+      "tags": [
+        "資料品質",
+        "timestamp",
+        "16小時差異",
+        "擷取 bug"
+      ]
     }
   ],
   "claims": [
@@ -498,6 +531,15 @@
         "F014"
       ],
       "reasoning_notes": "足以支持本串對話中的外顯論證模式；不足以判定行為者意圖、心理疾病、人格特質、是否代表任何政治支持者群體。"
+    },
+    {
+      "id": "C007",
+      "statement": "兩份主文 timestamp 不同只是 UTC 與 Asia/Taipei 時區轉換造成，未涉及日期擷取錯誤。",
+      "status": "contradicted",
+      "contradicts": [
+        "F016"
+      ],
+      "reasoning_notes": "兩者均帶 Z 表示 UTC，卻相差16小時；即使先將兩者轉換 Asia/Taipei，也分別是 2026-12-03 08:49 與 2026-12-02 16:49。若同一次發布時間，此差異不能單由 UTC+8 換算解釋。需由 local agent 查證來源欄位及日期推斷路徑。"
     }
   ],
   "searches": [
@@ -527,6 +569,15 @@
       "scope": "檢查擷取當下根貼、Chen Jacky 最後幾輪及四點條列可見性",
       "result": "found",
       "notes": "頁面在本次讀取可見；新引用之 URL 和發表時間取自使用者 deterministic 擷取，與瀏覽器內容交叉核對，不能據此主張未來持續可用。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-03T15:36:23+08:00",
+      "platform": "Browser user-opened Facebook tab / deterministic YAML cross-check",
+      "query": "facebook post 4587312098189541 timestamp tooltip vs 2 captures",
+      "scope": "定位同一 root post 異常時間及是否存在可讀絕對日期",
+      "result": "found",
+      "notes": "已見 Facebook timestamp tooltip 2026年12月2日 星期三下午4:49；相對時間字樣並非一致可重現可信時間來源。將原始樣本交本地擷取工具修復，未推定 bug 根因。"
     }
   ],
   "promotion": {
@@ -540,6 +591,7 @@
     "本案與 sessions/2026-12-01-yangliu-criticism-identity-doublethink 為同一政治主題、不同對話事證，避免覆寫較早紀錄。",
     "對外論證不應將個別 Chen Jacky 留言直接推定代表洋流全體支持者。",
     "2026-12-03T06:58:39.653Z 使用者更新的 deterministic capture 已另存 YAML；僅保存文字與圖片 URL，Facebook CDN 新圖片二進位沒有抓取成功。",
-    "2026-12-03T07:17:05.561Z 新增 16 個留言 items 的結構化轉錄；新增同一時點已開啟瀏覽器的原始頁面文字摘錄，以防原始留言日後刪除。文字保存不等於 Facebook 證據鏈完整性或圖片二進位已歸檔。"
+    "2026-12-03T07:17:05.561Z 新增 16 個留言 items 的結構化轉錄；新增同一時點已開啟瀏覽器的原始頁面文字摘錄，以防原始留言日後刪除。文字保存不等於 Facebook 證據鏈完整性或圖片二進位已歸檔。",
+    "2026-12-03 15:36 +08 又得 28 items 的 deterministic YAML；這次保存原文，發現同 root id 相隔19分鐘的擷取時間相差16h，已納入專案工具 issue 的待查 bug。原始媒體 CDN URL 已保存但圖片並未取得。"
   ]
 }
