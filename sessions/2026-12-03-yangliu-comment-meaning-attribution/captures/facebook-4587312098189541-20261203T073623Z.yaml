@@ -1,0 +1,369 @@
+# filename: facebook-4587312098189541.yaml
+url: https://www.facebook.com/groups/2959541820966585/posts/4587312098189541
+platform: facebook
+captured_at: "2026-12-03T07:36:23.573Z"
+items:
+  - id: "4587312098189541"
+    author: "吳立志"
+    timestamp: "2026-12-02T08:49:00.000Z"
+    relation: root
+    text: "花了三篇討論「洋流算不算個人崇拜」，實際論述卻不斷轉向解釋沈伯洋的優點、檢討選戰策略，甚至批評蔣萬安「奧步盡出、左支右絀」。但蔣萬安表現如何，能回答洋流是否存在個人崇拜嗎？造神是塑造人物形象；個人崇拜則要看支持者如何對待事實，尤其當事證不利於崇拜對象時，是否仍願意修正評價。洋流的大型形象工程、支持者下跪，以及敗選後將責任歸咎選民水準的論述，都是值得檢驗的材料。你卻把它們轉成宣傳失誤、支持者熱情與外界印象，最後還用阿里斯提德的故事，把批評導向旁人聽膩讚美的心理。從檢驗個人崇拜，變成解釋崇拜對象、檢討政治對手，最後檢討批評者。一篇以個人崇拜為題的文章，如何選擇證據、迴避反證，本身就是值得研究的現象。"
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/939740753_4676086529203996_390151173968211076_n.webp?stp=dst-jpg_tt6&cstp=mx654x1320&ctp=s654x1320&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=XVpcbp2im5AQ7kNvwF9dkRj&_nc_oc=Adq7RN43IeK9YiQE1JJVGmQtgCGbSH_j_XJEIf8U53myTNE5OSik34nWi2Avl1ObvIs&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=fe5I6XmZxPHbXIT8QV9ygA&_nc_ss=7b3a8&oh=00_AQW5oNAUtbUK_2Xk5KssoDn7NFv_ZZSAhJ40q28T3NyAdA&oe=6B16F741"
+  - id: "4587408621513222"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T02:47:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "蔣萬安確實頭腦不好~~~很明顯~~"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587408621513222"
+  - id: "4587412228179528"
+    author: "張閎"
+    timestamp: "2026-12-03T02:51:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      能不能解釋
+      
+      烏克蘭就是美國干政才造成今天的局面
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-3.fna.fbcdn.net/v/t39.30808-6/935044271_30112810241743382_6263042910879535251_n.jpg?stp=dst-jpg_tt6&cstp=mx956x918&ctp=s480x480&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=XX0Q7umMJbsQ7kNvwFUHJhP&_nc_oc=AdohlelpvmmYHmWK5a3OaJ5fhXZVMH12U4UepEgNK1IPiKKKrthld-cjYSNvgWrzYs4&_nc_zt=23&_nc_ht=scontent.ftpe8-3.fna&_nc_gid=fe5I6XmZxPHbXIT8QV9ygA&_nc_ss=7b3a8&oh=00_AQVtJ2NK6LpIdPe1aPVyinFKcW6iMWQG3f9z13hWS3SZjQ&oe=6B16EDFB"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587412228179528"
+  - id: "4587419558178795"
+    author: "吳立志"
+    timestamp: "2026-12-03T03:00:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      這串留言愈來愈有意思。
+      
+      我討論的是洋流是否存在個人崇拜，得到的回答卻是國民黨造謠、蔣萬安頭腦不好、蔣萬安也有人下跪，最後連蔣家神話都搬出來了。
+      
+      但蔣萬安有缺點，能證明沈伯洋沒有嗎？蔣家存在政治神話，就能排除洋流的造神現象嗎？
+      
+      更有趣的是，連下跪都不先區分陳情與向候選人道歉，就急著拿來類比。
+      
+      我肯定蔣萬安承認口才不足、認真準備辯論，不代表我認為他沒有缺點。同樣地，沈伯洋有優點，也不代表他的競選方式與支持者行為不能接受檢驗。
+      
+      原文討論的從來不是誰比較值得崇拜，而是支持者能不能在面對不利事證時，仍然願意檢驗自己的崇拜對象。
+      
+      結果有人花了這麼多力氣證明政治對手不好，卻始終沒有回答這個問題。
+      
+      我原本只是提出一個值得研究的現象，沒想到留言區就開始提供樣本。XD
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795"
+  - id: "4587423311511753"
+    author: null
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation: same_thread
+    text: "吳立志 能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神，這是什麼雙標？ 你自己就是一個偏激樣本啊🤡🤡🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423311511753"
+  - id: "4587622428158508"
+    author: null
+    timestamp: "2026-12-03T07:12:00.000Z"
+    relation: same_thread
+    text: |
+      Chen Jacky 你終於把自己的推論寫出來了。
+      
+      但「我贊成你檢視蔣家」，什麼時候變成「我認同蔣家造神」？
+      
+      同意檢視、承認事實、贊成行為，是三件不同的事。
+      
+      更何況，我原本討論的是個人崇拜，不只是造神。造神是塑造政治人物形象；個人崇拜要檢驗的是支持者如何面對不利事證。
+      
+      至於「如果同意，有什麼討論的必要？」
+      
+      討論是為了釐清事實、建立判準，不是非得持相反立場才能討論。
+      
+      你從一開始就把我的話改寫成另一個命題，現在終於讓我們看見這個改寫是怎麼發生的。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587622428158508"
+  - id: "4587624734824944"
+    author: null
+    timestamp: "2026-12-03T07:15:00.000Z"
+    relation: same_thread
+    text: |
+      Chen Jacky 看整個過程：
+      
+      1. 我：「我完全贊成檢視蔣家」，你解讀成「你不准我檢視蔣家」。
+      
+      2. 我提出第一次回覆的紀錄，你改稱「你是被揭穿後才改口」。
+      
+      3. 我要求說明推論，你改稱「你的語意不就這樣嗎」。
+      
+      4. 最後你又把「贊成檢視蔣家」，改寫成「認同蔣家造神」。
+      
+      最嚴重的不是理解錯誤，而是連用來糾正錯誤的證據，都被重新解釋成維護原有判斷的材料。
+      
+      一般誤解可以靠澄清修正；這種論證模式卻使澄清失去作用：
+      
+      - 否認指控，就是狡辯。
+      
+      - 提出相反紀錄，就是改口。
+      
+      - 要求解釋，就是跳針。
+      
+      - 使用 AI 分析，就是沒有獨立思考。
+      
+      這已不只是單次的邏輯謬誤，而是一套讓原有結論免於接受反證檢驗的論證方式。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587624734824944"
+  - id: "4587627404824677"
+    author: null
+    timestamp: "2026-12-03T07:18:00.000Z"
+    relation: same_thread
+    text: "吳立志 你少來了啦第一點就自打臉，你跟本第一時間是質疑我為什麼要說蔣家，現在才在翻口供已經沒用了，你後面整段都不用看了AI的屎，你邏輯混亂下的指令也爛，直接都被我戳破，你就是否認我的指控在狡辯沒有錯"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587627404824677"
+  - id: "4587628671491217"
+    author: null
+    timestamp: "2026-12-03T07:20:00.000Z"
+    relation: same_thread
+    text: |
+      Chen Jacky 所以說，哪一句，邏輯是什麼。
+      
+      除了你腦內定案好的是非，能說服人的邏輯在哪。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587628671491217"
+  - id: "4587631218157629"
+    author: null
+    timestamp: "2026-12-03T07:24:00.000Z"
+    relation: same_thread
+    text: |
+      吳立志 前面都說過了，你就喜歡用AI都沒在看你就慢慢找啊🤡🤡🤡說你沒腦還不信還在問哪句，說真的啦，那麼老了還在學AI不會用就少自以為的以為自己很厲害還拿出來丟臉，老人家現在打一堆找不到了吼🤡🤡🤡
+      
+      你腦內就沒定好是非？ 你自己從頭到尾不敢回我帶偏見的檢視有說服力嗎，你完全不敢
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587631218157629"
+  - id: "4587631294824288"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:24:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587627404824677"
+    text: |
+      Chen Jacky
+      
+      你說：「第一點就自打臉，你後面整段都不用看了。」
+      
+      問題是，你根本還沒證明第一點錯在哪裡。
+      
+      你最初指控我「不准檢視蔣家」，現在卻改成「質疑為什麼要談蔣家」。
+      
+      但質疑蔣家與原題的關聯性，什麼時候等於禁止檢視蔣家？
+      
+      這個推論缺口，你始終沒有回答。
+      
+      更值得研究的是你處理反證的方式：
+      
+      1. 先認定自己的解讀正確。
+      
+      2. 把不符合解讀的原始紀錄稱為狡辯、改口。
+      
+      3. 宣告第一點已被推翻，卻不提出有效反證。
+      
+      4. 再以這個未經證明的結論，決定後面的分析都不必看。
+      
+      這形成了一個自我封閉的循環：先用結論篩選證據，再用篩選後的證據維護結論。
+      
+      這是對你公開論證行為的分析，不是心理疾病診斷。
+      
+      真正值得觀察的是：當一個人連不利於自己的原始紀錄都不願納入判斷，他究竟還能透過什麼方式修正認知？
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587631294824288"
+  - id: "4587632338157517"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:25:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587631218157629"
+    text: |
+      Chen Jacky 我有沒有定見，都沒有拿來定義你的是非，反而我拿出的是事證，讓你有反駁的對象。
+      
+      但你一直選擇的不是面對事實，而是腦內定義，迴避證據，甚至迴避邏輯。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587632338157517"
+  - id: "4587632938157457"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:26:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587631294824288"
+    text: "吳立志 你看看你用ai他還在吹捧你討好你讓你不知道你錯在哪裡，真的很悲哀欸，我剛就說了笨的人用ai 指令都下不好出來的東西只會更笨邏輯洞更多而已，你被我拆光光就認命吧"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587632938157457"
+  - id: "4587633641490720"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:27:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587632338157517"
+    text: "吳立志 哈哈哈哈哈哈你沒有定見，笑死我了，來發毒誓啊你要是有定見就全家死光不得好死的那種"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587633641490720"
+  - id: "4587634414823976"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:28:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587631218157629"
+    text: |
+      Chen Jacky
+      
+      說服力來自事證能否成立，以及推論能否通過邏輯檢驗，而不是提出論證的人有沒有立場。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587634414823976"
+  - id: "4587636061490478"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:30:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587633641490720"
+    text: |
+      Chen Jacky 這次連我的原話都不用解釋了，直接改寫？
+      
+      我說的是「我有沒有定見，都沒有拿來定義你的是非」。
+      
+      你卻改成「你沒有定見」，然後要求我發毒誓。
+      
+      請問，「無論有沒有定見，都要以事證與邏輯檢驗」，什麼時候變成「我宣稱自己沒有定見」？
+      
+      這已經是你反覆出現的論證模式：
+      
+      1. 把別人的原話改寫成自己容易攻擊的命題。
+      
+      2. 攻擊這個改寫後的命題。
+      
+      3. 宣稱自己已經反駁成功。
+      
+      4. 面對原始紀錄，繼續指控對方狡辯。
+      
+      從「不准檢視蔣家」，到「認同蔣家造神」，現在又變成「宣稱沒有定見」。
+      
+      每次換的都是我的話，卻從來不是我真正說過的意思。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587636061490478"
+  - id: "4587636891490395"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:31:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587636061490478"
+    text: "吳立志 哈哈哈哈哈好氣喔，機器人氣到瘋狂貼上欸，果然很不行欸"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587636891490395"
+  - id: "4587637441490340"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:32:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587633641490720"
+    text: |
+      Chen Jacky 形成定見 → 提出命題 → 蒐集事證 → 邏輯驗證 → 接受反證 → 維持或修正結論。
+      
+      真正的問題從來不是「你有沒有定見」，而是你的定見是否願意接受事證校正。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587637441490340"
+  - id: "4587638834823534"
+    author: null
+    timestamp: "2026-12-03T07:34:00.000Z"
+    relation: same_thread
+    text: "吳立志 小小機器人要回答一下剛剛的bug發生什麼事嗎🤡🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587638834823534"
+  - id: "4587639294823488"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:34:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587636891490395"
+    text: |
+      Chen Jacky 這次不只是改寫我的話，連我的情緒你都自行決定了。
+      
+      先看這句話包含哪些主張：
+      
+      1. 「好氣喔」：宣稱我正在生氣。
+      
+      2. 「機器人氣到瘋狂貼上」：把持續貼出分析解釋成情緒失控。
+      
+      3. 「果然很不行」：再以自己推定的情緒狀態，作為貶低論證能力的理由。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587639294823488"
+  - id: "4587640578156693"
+    author: "吳立志"
+    timestamp: "2026-12-03T07:36:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587638834823534"
+    text: |
+      Chen Jacky 整段對話的演變：
+      
+      「你不准我檢視蔣家」→「你事後改口」→「你沒有定見」→「你氣瘋了」→「剛剛的 bug」。
+      
+      我承認，我跟不上你的腦內幻想了。
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587640578156693"
+  - id: "4587423544845063"
+    author: null
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation: same_thread
+    text: "吳立志 你一直提不利的事證，到底你所謂的不利事證是指甚麼? 你是沒有確切的證據說明，還是又是國民黨那套造謠? 你才更有趣呢"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423544845063"
+  - id: "4587442561509828"
+    author: null
+    timestamp: "2026-12-03T03:27:00.000Z"
+    relation: same_thread
+    text: "吳立志 你是想要帶風向吧！"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587442561509828"
+  - id: "4587427791511305"
+    author: "DaDa Xi"
+    timestamp: "2026-12-03T03:10:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: |
+      藍白共主=蔣
+      
+      這就是支持者崇拜
+      
+      懂的就懂
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587427791511305"
+  - id: "4587440488176702"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:25:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "從你的文章看來，你對民主政治缺乏基本的認識。"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587440488176702"
+  - id: "4587529378167813"
+    author: "徐子超"
+    timestamp: "2026-12-03T05:13:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "宋董～～～人家贏了"
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/932153385_122128701585441040_1948346445568117609_n.jpg?stp=dst-jpg_tt6&cstp=mx1290x1783&ctp=p320x320&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=p8o3JVtL-NgQ7kNvwEOC2j6&_nc_oc=AdoVuHJ2nhdTSK7FEdSiainZ0ucq0h3-4AhN7b0ZSJ0d2AB1dcKUx434Uvvv7MNc7rU&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=1HxjOrcfx42Zz1jHgeLfvQ&_nc_ss=7b3a8&oh=00_AQXckzYBQ4DrgqKTuM5RezGjbGIK1r2P9eF1Pv_Yw6d38Q&oe=6B16F340"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587529378167813"
+  - id: "4587622491491835"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T07:12:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "來喔大家來看喔，他就是只能無腦用AI的無腦回擊，因為他沒有，所以只能靠AI，但是鑒於AI也要指令下對，所以它漏洞百出超級好攻破"
+    media:
+      - alt: "可能是文字的圖像"
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/932411713_10228348862385722_6274774034204201322_n.jpg?stp=dst-jpg_tt6&cstp=mx442x960&ctp=p206x206&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=6PiTWtXnU0MQ7kNvwGcLlj1&_nc_oc=Adqfp9jiQZmf2w_HZttQp4eRhkGy754djn612cX5qiOzP8ytrg84dS8tzOqvQJdcgtA&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=1HxjOrcfx42Zz1jHgeLfvQ&_nc_ss=7b3a8&oh=00_AQX7dz-3m_WRVjK4A7aW6lg7-cLevGk0AVb9ippCm0eCSg&oe=6B16FCD5"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587622491491835"
+  - id: "4587636928157058"
+    author: "Ming Feng Lu"
+    timestamp: "2026-12-03T07:31:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4587312098189541"
+    text: "當然是會質疑天龍國人的價值觀。"
+    media:
+      - alt: null
+        kind: image
+        status: deterministic
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t15.5256-10/941009793_1172499078453544_1841457248065528189_n.jpg?stp=dst-jpg_tt6&cstp=mx720x1280&ctp=p110x80&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6c039&_nc_ohc=wt9mJn2JG-MQ7kNvwEuQ4ws&_nc_oc=Ado7PpezGdaILVzy9pJa80uZAQZW7ZfjdOIKRCN0FalZLIyiGfdzxKJoMJmH8Ty2CfM&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=1HxjOrcfx42Zz1jHgeLfvQ&_nc_ss=7b3a8&oh=00_AQXHLkSwNpEQOOa2jO7Jf33WQtnmXvIbgzIYzwHcnSdmvw&oe=6B16E668"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587636928157058"
