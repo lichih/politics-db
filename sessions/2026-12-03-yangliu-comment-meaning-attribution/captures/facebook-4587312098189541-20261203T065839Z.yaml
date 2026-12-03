@@ -1,0 +1,86 @@
+# Source: user supplied deterministic Facebook capture. Snapshot of visible items, NOT full history.
+# Media URLs are ephemeral external links, not saved image binaries.
+filename: facebook-4587312098189541.yaml
+url: https://www.facebook.com/groups/2959541820966585/posts/4587312098189541
+platform: facebook
+captured_at: "2026-12-03T06:58:39.653Z"
+items:
+  - id: "4587312098189541"
+    author: "吳立志"
+    timestamp: "2026-12-03T00:49:00.000Z"
+    relation: root
+    text: >-
+      花了三篇討論「洋流算不算個人崇拜」，實際論述卻不斷轉向解釋沈伯洋的優點、檢討選戰策略，甚至批評蔣萬安「奧步盡出、左支右絀」。但蔣萬安表現如何，能回答洋流是否存在個人崇拜嗎？造神是塑造人物形象；個人崇拜則要看支持者如何對待事實，尤其當事證不利於崇拜對象時，是否仍願意修正評價。洋流的大型形象工程、支持者下跪，以及敗選後將責任歸咎選民水準的論述，都是值得檢驗的材料。你卻把它們轉成宣傳失誤、支持者熱情與外界印象，最後還用阿里斯提德的故事，把批評導向旁人聽膩讚美的心理。從檢驗個人崇拜，變成解釋崇拜對象、檢討政治對手，最後檢討批評者。一篇以個人崇拜為題的文章，如何選擇證據、迴避反證，本身就是值得研究的現象。
+    media:
+      - kind: image
+        status: deterministic
+        alt: "可能是文字的圖像"
+        url: "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/939740753_4676086529203996_390151173968211076_n.webp?stp=dst-jpg_tt6&cstp=mx654x1320&ctp=s654x1320&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=XVpcbp2im5AQ7kNvwF9dkRj&_nc_oc=Adq7RN43IeK9YiQE1JJVGmQtgCGbSH_j_XJEIf8U53myTNE5OSik34nWi2Avl1ObvIs&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=iWeqhQoZxels4UMYzr6jbA&_nc_ss=7b3a8&oh=00_AQXkM0Fwp2x--O4bo20y6YS0VZc4mC1J6FU8bGHXFEMiZw&oe=6B16F741"
+  - id: "4587408621513222"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T02:47:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587312098189541"}
+    text: "蔣萬安確實頭腦不好~~~很明顯~~"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587408621513222"
+  - id: "4587412228179528"
+    author: "張閎"
+    timestamp: "2026-12-03T02:51:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587312098189541"}
+    text: "能不能解釋\n\n烏克蘭就是美國干政才造成今天的局面"
+    media:
+      - kind: image
+        status: deterministic
+        alt: "可能是文字的圖像"
+        url: "https://scontent.ftpe8-3.fna.fbcdn.net/v/t39.30808-6/935044271_30112810241743382_6263042910879535251_n.jpg?stp=dst-jpg_tt6&cstp=mx956x918&ctp=s480x480&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=XX0Q7umMJbsQ7kNvwFUHJhP&_nc_oc=AdohlelpvmmYHmWK5a3OaJ5fhXZVMH12U4UepEgNK1IPiKKKrthld-cjYSNvgWrzYs4&_nc_zt=23&_nc_ht=scontent.ftpe8-3.fna&_nc_gid=iWeqhQoZxels4UMYzr6jbA&_nc_ss=7b3a8&oh=00_AQUV2PTLnRrvKiUfgMqsvtVY4Tsdgtoj14GkIZTRjvJBkw&oe=6B16EDFB"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587412228179528"
+  - id: "4587419558178795"
+    author: "吳立志"
+    timestamp: "2026-12-03T03:00:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587312098189541"}
+    text: |
+      這串留言愈來愈有意思。
+
+      我討論的是洋流是否存在個人崇拜，得到的回答卻是國民黨造謠、蔣萬安頭腦不好、蔣萬安也有人下跪，最後連蔣家神話都搬出來了。
+
+      但蔣萬安有缺點，能證明沈伯洋沒有嗎？蔣家存在政治神話，就能排除洋流的造神現象嗎？
+
+      更有趣的是，連下跪都不先區分陳情與向候選人道歉，就急著拿來類比。
+
+      我肯定蔣萬安承認口才不足、認真準備辯論，不代表我認為他沒有缺點。同樣地，沈伯洋有優點，也不代表他的競選方式與支持者行為不能接受檢驗。
+
+      原文討論的從來不是誰比較值得崇拜，而是支持者能不能在面對不利事證時，仍然願意檢驗自己的崇拜對象。
+
+      結果有人花了這麼多力氣證明政治對手不好，卻始終沒有回答這個問題。
+
+      我原本只是提出一個值得研究的現象，沒想到留言區就開始提供樣本。XD
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795"
+  - id: "4587423311511753"
+    author: "Chen Jacky"
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587419558178795"}
+    text: "吳立志 能檢視洋流是不是造神，就不能檢視蔣家是不是已造成的神，這是什麼雙標？ 你自己就是一個偏激樣本啊🤡🤡🤡"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423311511753"
+  - id: "4587423544845063"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:05:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587419558178795"}
+    text: "吳立志 你一直提不利的事證，到底你所謂的不利事證是指甚麼? 你是沒有確切的證據說明，還是又是國民黨那套造謠? 你才更有趣呢"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587423544845063"
+  - id: "4587442561509828"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:27:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587419558178795"}
+    text: "吳立志 你是想要帶風向吧！"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587419558178795&reply_comment_id=4587442561509828"
+  - id: "4587427791511305"
+    author: "DaDa Xi"
+    timestamp: "2026-12-03T03:10:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587312098189541"}
+    text: "藍白共主=蔣\n\n這就是支持者崇拜\n\n懂的就懂"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587427791511305"
+  - id: "4587440488176702"
+    author: "Eric Ho"
+    timestamp: "2026-12-03T03:25:00.000Z"
+    relation: {kind: direct_reply, parent_id: "4587312098189541"}
+    text: "從你的文章看來，你對民主政治缺乏基本的認識。"
+    url: "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541?comment_id=4587440488176702"
