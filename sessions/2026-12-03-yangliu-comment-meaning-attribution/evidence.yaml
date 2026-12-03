@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T15:00:57+08:00",
+    "updated_at": "2026-12-03T15:02:18+08:00",
     "status": "active"
   },
   "topics": [
@@ -141,6 +141,21 @@
         "使用者提供 filename facebook-4587312098189541.yaml，逐字轉存 captures/facebook-4587312098189541-20261203T065839Z.yaml。",
         "捕獲的 media.url 是可能過期的 Facebook CDN 圖片網址；本次沒有取回此兩張新的圖片位元組。",
         "截圖另有兩張使用者先前在對話中上傳的不同 WebP 檔案，指紋在 S007。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "primary",
+      "publisher": "吳立志 Facebook 公開留言",
+      "title": "針對 Chen Jacky 的原文→解讀→推論缺口回應",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:02:18+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供其已發布的完整留言；同次從使用者已開啟的 Facebook 頁面核對到對應全文。",
+        "發言文字主要沿用助手先前在同一對話提出的分析，來源非獨立第三方；可記錄公開回覆與主張，但不可當作第三人觀察來驗證原有結論。",
+        "尚未確認獨立 comment_id 和精確發布時間。"
       ]
     }
   ],
@@ -279,6 +294,21 @@
       "tags": [
         "社群擷取",
         "存證邊界"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "在 Chen Jacky 持續以引用原文支持其解讀後，吳立志公開列出『原文／解讀／缺少的推論』三段，追問要求回到原題為何等於禁止檢視蔣家。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:02:18+08:00",
+      "source_ids": [
+        "S010"
+      ],
+      "evidence_summary": "留言內容在使用者已開啟 Facebook 分頁可核對，是作者新提出的論證要求；本身不是對手心理動機的獨立證據。",
+      "excerpt": "缺少的推論：為什麼要求回到原題，就等於禁止討論其他議題？",
+      "tags": [
+        "論證結構",
+        "公開回覆"
       ]
     }
   ],
