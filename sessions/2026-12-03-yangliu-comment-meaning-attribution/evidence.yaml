@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "洋流個人崇拜討論：Chen Jacky 的語意歸因、改口指控與原文反證",
     "started_at": "2026-12-03T14:57:02+08:00",
-    "updated_at": "2026-12-03T15:43:20+08:00",
+    "updated_at": "2026-12-03T15:59:00+08:00",
     "status": "active"
   },
   "topics": [
@@ -234,6 +234,22 @@
         "先前不少 author=null、relation=same_thread 的留言，在本次可見 DOM 擷取中有具體作者與 direct_reply.parent_id；後續研究可按實際擷取範圍交叉核對。",
         "Facebook 根貼 timestamp 再度為 2026-12-02T08:49:00Z，與 15:36/15:39 同值；15:17 前版曾誤為 2026-12-03T00:49:00Z。",
         "使用者新回文包含 JPG 圖片 URL，但圖片位元組未在本次 repo 中封存。"
+      ]
+    },
+    {
+      "id": "S016",
+      "source_type": "primary",
+      "publisher": "Facebook（使用者已開啟分頁之即時文字）",
+      "title": "15:45 至 15:53 Facebook 留言對話：感覺、邏輯與獨裁指控",
+      "url": "https://www.facebook.com/groups/2959541820966585/posts/4587312098189541/?comment_id=4587419558178795&reply_comment_id=4587653318155419",
+      "published_at": "2026-12-03",
+      "observed_at": "2026-12-03T15:59:00+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供新回覆 permalink；瀏覽器分頁 ID=1042378082 直接核對陳述與 timestamp tooltip。",
+        "所見 15:45 Chen 4587647701489314、15:47 吳 4587648818155869、15:53 Chen 4587653318155419；原文文字另存 captures/facebook-4587312098189541-20261203T0753-replies.json，現場 Browser 的可見片段另存 captures/facebook-live-tab-20261203T0753-replies.txt。",
+        "瀏覽器可見為同一根貼的回覆串，不藉 UI 結構推定每句是否為對前一句的直接父子回覆；前後發言不必然是同一 parent ID。",
+        "本筆為網頁文字與時間歸屬存證，不含 Facebook 附圖二進位；不構成內心動機或情緒真假的獨立驗證。"
       ]
     }
   ],
@@ -564,6 +580,22 @@
         "擷取 bug",
         "回歸樣本"
       ]
+    },
+    {
+      "id": "F022",
+      "statement": "在吳立志稱『只有感覺，所以只好放棄邏輯』後，Chen Jacky 15:53 回覆指控連他表達『對你的感覺』都不准、稱對方『又開始想要獨裁』，但未指出任何禁止其發言的原文。",
+      "status": "verified",
+      "observed_at": "2026-12-03T15:59:00+08:00",
+      "source_ids": [
+        "S016"
+      ],
+      "evidence_summary": "15:45 Chen：『你不知道你給我就是這種感覺喔』；15:47 吳：『只有感覺，所以只好放棄邏輯。』；15:53 Chen：『現在連我對你的感覺就是這種無腦的複製貼上都不能說，又開始想要獨裁了嗎』。對照 11:05『不能檢視蔣家』與 11:08『完全贊成』，此處可觀察到再次把質疑言論論證力敘述成阻止表達，但是否故意如此改寫無法由單句確定。",
+      "tags": [
+        "論證結構",
+        "禁言指控",
+        "偷換命題",
+        "感覺與事證"
+      ]
     }
   ],
   "claims": [
@@ -666,6 +698,15 @@
         "F017"
       ],
       "reasoning_notes": "外部能確認兩筆不同留言近乎相同；怒意與因果關係不能單由此推斷。『都氣到重複發文了xd』語境上是在反諷對方先前『回覆多＝氣瘋』的推論標準，不應當成作者主張已經掌握 Chen 的情緒證據。"
+    },
+    {
+      "id": "C009",
+      "statement": "反駁個人的感覺或要求其提出具體證據，就等於禁止該人發言或構成獨裁。",
+      "status": "contradicted",
+      "contradicts": [
+        "F022"
+      ],
+      "reasoning_notes": "可明確區分言論發表自由與言論內容接受批評。此串可見質疑對方推論／評價，未見封鎖、刪除或阻止發表的證據；認為『你不適合討論』不是對原主張的具體反駁。此處只判斷論證的邏輯連結不足，不推定任何人具有特定心理診斷或動機。"
     }
   ],
   "searches": [
@@ -722,6 +763,15 @@
       "scope": "Cross-check third near-duplicate '森七七' comment and direct-reply relationship",
       "result": "found",
       "notes": "使用者提供 23-item 原始 YAML；瀏覽器同時段頁面可見 15:42 的『真的整個森七七惹xd』並附圖片連結，未保存 JPG binary。"
+    },
+    {
+      "id": "Q007",
+      "observed_at": "2026-12-03T15:59:00+08:00",
+      "platform": "User-opened Facebook Browser tab",
+      "query": "Facebook reply_comment_id 4587653318155419 and immediate thread context",
+      "scope": "Verified 15:53 reply and preceding visible 15:45–15:47 remarks",
+      "result": "found",
+      "notes": "15:53 text directly visible in browser at supplied permalink; same root post, earlier evidence maintained. Comment parent-child assignments beyond visible anchors not inferred."
     }
   ],
   "promotion": {
@@ -738,6 +788,7 @@
     "2026-12-03T07:17:05.561Z 新增 16 個留言 items 的結構化轉錄；新增同一時點已開啟瀏覽器的原始頁面文字摘錄，以防原始留言日後刪除。文字保存不等於 Facebook 證據鏈完整性或圖片二進位已歸檔。",
     "2026-12-03 15:36 +08 又得 28 items 的 deterministic YAML；這次保存原文，發現同 root id 相隔19分鐘的擷取時間相差16h，已納入專案工具 issue 的待查 bug。原始媒體 CDN URL 已保存但圖片並未取得。",
     "2026-12-03 15:39 deterministic YAML 新增兩筆重複嘲諷、作者反諷及對手再回應；保存於 captures/facebook-4587312098189541-20261203T073930Z-delta.json，另存同時段 live tab 文字。反諷不能誤做臨床情緒歸因。",
-    "2026-12-03 15:43 +08 本次 23-item deterministic YAML 原文已保留。重複留言累計可見三個獨立 comment ID，新增吳立志 15:42 反諷回覆，並補出早期留言的 author / parent_id。與前版 item 數量不同不代表有人刪文。"
+    "2026-12-03 15:43 +08 本次 23-item deterministic YAML 原文已保留。重複留言累計可見三個獨立 comment ID，新增吳立志 15:42 反諷回覆，並補出早期留言的 author / parent_id。與前版 item 數量不同不代表有人刪文。",
+    "2026-12-03 15:59 +08 接新 permalink 4587653318155419：保存可見 15:45–15:53 對話與論證觀察，重點在『提出批評／要求論證』被重新描述為『不准表達感覺／獨裁』；不由此推定作者主觀惡意。"
   ]
 }
