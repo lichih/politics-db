@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "116年度國防預算第一輪刪凍比例、沈伯洋與黃國昌分子分母爭議（含來源截圖查核）"
   started_at: "2026-12-04T20:51:03+08:00"
-  updated_at: "2026-12-04T20:51:03+08:00"
+  updated_at: "2026-12-04T13:08:36.801+00:00"
   status: active
 
 topics:
@@ -86,6 +86,37 @@ sources:
     notes:
       - "記錄黃國昌提出阿帕契模擬器維護支出與國防預算監督爭議。是否違法或有無合法調整動支仍待原始文書驗證。"
 
+  - id: S008
+    source_type: primary
+    publisher: "立法院"
+    title: "第11屆第6會期外交及國防委員會第15次全體委員會議程"
+    url: "https://ppg.ly.gov.tw/ppg/sittings/2026112774/details?meetingDate=115%2F12%2F03"
+    published_at: "2026-12-03"
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    retrieval_status: reachable
+    notes:
+      - "12月2日至3日會議議程包括國防部主管收支公開及機密部分，以及國防部主管非營業基金。僅以6,919億元代表會議全部審查總額並不完整。"
+  - id: S009
+    source_type: primary
+    publisher: "國防部軍事新聞通訊社"
+    title: "立院完成116年度國防預算初審　59案保留待第二輪審查"
+    url: "https://mna.mnd.gov.tw/news/detail/?UserKey=fc5afa0f-c844-4a54-9b87-b46084eb8bc8"
+    published_at: "2026-12-03"
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    retrieval_status: reachable
+    notes:
+      - "國防部機關自己描述公開預算共631案，59案保留、第一輪審查完成。這首先證明官方公開此程序資訊，非替每筆刪減額完成獨立驗算。"
+  - id: S010
+    source_type: secondary
+    publisher: "中央社"
+    title: "立委指阿帕契模擬器維護預算超支　顧立雄：檢討處分"
+    url: "https://www.cna.com.tw/news/aipl/202612030041.aspx"
+    published_at: "2026-12-03"
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    retrieval_status: reachable
+    notes:
+      - "記載馬文君質疑 115 年 AH-64E 模擬器維持案法定預算14.8萬元與實付8675.1萬元差距；顧立雄說同科目同用途未違預算法、承認專案管理行政疏失；委員會改為凍結2000萬元並要求書面報告。"
+
 facts:
   - id: F001
     statement: "2025年總統府公開資料記錄賴清德說『按照北約標準』編列或計算國防預算目標。"
@@ -137,6 +168,30 @@ facts:
     evidence_summary: "可確認貼文採此推論，但不能單憑貼文推定沈伯洋已否認政府從未使用該標準。"
     tags: ["論證結構", "貼文主張"]
 
+  - id: F007
+    statement: "立法院第11屆第6會期外交及國防委員會12月2日至3日議程同時包括國防部主管收支及國防部主管非營業基金。"
+    status: verified
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    source_ids: [S008]
+    evidence_summary: "立法院官方會議議程詳列兩組審議對象；這不等同已逐案確認兩組基金每個科目均完成決議。"
+    tags: ["審查範圍", "立法院"]
+  - id: F008
+    statement: "國防部軍聞社發布第一輪審查公開預算提案631案，其中59案保留到第二輪的程序資訊。"
+    status: verified
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    source_ids: [S009]
+    evidence_summary: "證明國防部公開表示初審首輪已有結果且仍有59案未決；不能用保留案數量直接判斷首輪已決議的減列數字是否正確。"
+    tags: ["第一輪", "保留案"]
+  - id: F009
+    statement: "中央社報導阿帕契AH-64E模擬器維持案原編列14.8萬元、實際對美支付8675.1萬元；國防部長顧立雄主張同科目同用途未違《預算法》但承認行政疏失；委員會決議凍結2000萬元要求報告。"
+    status: partial
+    observed_at: "2026-12-04T13:08:36.801+00:00"
+    source_ids: [S010]
+    evidence_summary: "可確認馬文君的金額指控、國防部長的公開回應，以及中央社記載的委員會凍結結果；尚未取得原始動支文件與逐項付款憑證。"
+    verification_notes:
+      - "此項不得直接改寫成『已證明違法挪用』，也不得把凍結決議省略說成『毫無監督』。"
+    tags: ["阿帕契", "預算執行", "回應"]
+
 claims:
   - id: C001
     statement: "由於黃國昌採用11,225億元而非6,919億元，因此其第一輪刪凍比例必然是數學計算錯誤。"
@@ -165,6 +220,12 @@ claims:
     status: contradicted
     contradicts: [F002, F005]
     reasoning_notes: "6919+4306+1026=12251；依行政院組成海巡署為479億元。該錯誤不自動推翻總統府確有北約標準宣示。"
+
+  - id: C006
+    statement: "阿帕契模擬器維持案涉及違反《預算法》的違法挪用。"
+    status: unresolved
+    related_facts: [F009]
+    reasoning_notes: "馬文君指控違法，顧立雄援引同科目同用途的調整授權否認違法；完整動支來源、法源與核准文書未公開核實，不因雙方言論選擇性定案。"
 
 searches:
   - id: Q001
@@ -198,4 +259,5 @@ notes:
   - "原始 FB 擷取 timestamp 與本檔 started_at 不同；嚴格區分來源發表、取得和記錄時點。"
   - "此 evidence.yaml 不保存私人對話模型校正；AI 推理失敗樣本另見私有 epistemic-backplane/mindsets/samples/2026-12-04-defense-budget-claim-check-asymmetry.md。"
   - "2026-12-04 再查修正：先前錯把總統府2025-10-10國慶演說當成「按北約標準」直接來源；真正可核對文字為2025-11-26第1項。這個更正不影響官員確曾公開宣示該口徑的事實，避免假雙來源背書。"
+  - "2026-12-04追加立院正式議程、國防部軍聞社第一輪59案及中央社阿帕契案紀錄；確認『沒有監督』與『已證明違法』兩種極端說法均不能由現有材料直接推出。"
   - "必補：黃國昌與沈伯洋完整原文、第一輪會議逐案決議、國防部基金審查範圍、AH-64 模擬器實際動支憑證；在補齊前不把任何一方的刪凍成效敘述標為定論。"
