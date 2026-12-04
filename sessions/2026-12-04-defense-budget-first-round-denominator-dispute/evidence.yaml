@@ -117,6 +117,41 @@ sources:
     notes:
       - "記載馬文君質疑 115 年 AH-64E 模擬器維持案法定預算14.8萬元與實付8675.1萬元差距；顧立雄說同科目同用途未違預算法、承認專案管理行政疏失；委員會改為凍結2000萬元並要求書面報告。"
 
+  - id: S011
+    source_type: primary
+    publisher: "黃國昌 Facebook 專頁"
+    title: "當立法院審預算審了個寂寞（首篇）"
+    url: "https://www.facebook.com/kcfor2016/posts/pfbid02XK58MMDSCndarvzfiEzZbxeZaV8eodobb9Lc96JacbDv9B9TTAVYPhfYvjfSqy9Jl"
+    published_at: "2026-12-04"
+    observed_at: "2026-12-04T22:15:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已從 Opera 當前 Facebook 專頁正文可及內容直接核對：『結果，第一輪預算審完，1兆1,225億元的國防預算，大約刪減7,600萬4,000元，刪減的比例為0.0068%；加上凍結214.5億，刪凍比例約為1.91%』。"
+      - "此來源證明黃本人公開提出此數字及『第一輪』定義，不代表委員會逐案決議金額已獨立重新加總。"
+  - id: S012
+    source_type: primary
+    publisher: "黃國昌 Facebook 專頁"
+    title: "誰才在帶風向？（回應沈伯洋）"
+    url: "https://www.facebook.com/kcfor2016/posts/pfbid02qLRw83u4iTkUjBHL7hPNAGs8RX532CxfewxgtEsWPyS8bmfWTiNxoKKBGzvcWYenl"
+    published_at: "2026-12-04"
+    observed_at: "2026-12-04T22:15:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已直接讀取 Facebook 頁面，黃說『此外，我早上的發文寫明刪減和凍結是「第一輪」，何來分母分子錯誤之有？』。"
+      - "使用者交付此後續回應截圖，713x335 WebP SHA256 b984388a669cbd32aa8d5a289b7694a4bbe166d1234b164d2cf7fe524b8bc345；該截圖不是黃國昌首篇提數字的原帖。"
+  - id: S013
+    source_type: primary
+    publisher: "沈伯洋 Facebook 留言（由黃國昌貼文附件圖顯示）"
+    title: "老師，你的分母和分子都是錯的（留言截圖）"
+    url: "https://www.facebook.com/photo/?fbid=1733931794757213"
+    published_at: "2026-12-04"
+    observed_at: "2026-12-04T22:15:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "使用者上傳沈伯洋留言截圖，1228x1352 WebP SHA256 76b14007b31e19c2c0347fed559df9d227d5dd2ab7485c8eac7744cdd0fd1266；與黃國昌後續貼文中附圖的相同原始圖片網址對應。"
+      - "截圖原話是『這兩天審的是6918億，不是1兆多』及『有爭議的很多都被保留，要進入下禮拜』；6918不可自動改寫成行政院列示國防部主管6919。"
+      - "圖片可證明流傳之截圖內容與黃附件相符；尚未獲沈伯洋留言獨立 permalink，不能將該圖片網址冒充其本人留言網址。"
+
 facts:
   - id: F001
     statement: "2025年總統府公開資料記錄賴清德說『按照北約標準』編列或計算國防預算目標。"
@@ -138,7 +173,7 @@ facts:
     statement: "黃國昌公開主張兩日國防預算『第一輪』審查刪減約7,600.4萬元、凍結約214.5億元，並以11,225億元為分母計算刪減0.0068%及刪凍約1.91%。"
     status: partial
     observed_at: "2026-12-04T20:51:03+08:00"
-    source_ids: [S006, S007]
+    source_ids: [S011, S006, S007]
     evidence_summary: "報導保留原文『第一輪』範圍及黃提出的數字；尚未以立法院逐案決議表重算分子。"
     verification_notes:
       - "只能先確認他『提出了』這組統計，不能當成數額已獲獨立驗算。"
@@ -147,7 +182,7 @@ facts:
     statement: "沈伯洋12月4日公開批評黃國昌『分子分母都錯』；理由之一是馬文君若干大額刪減提案尚保留，須待第二輪與協商。"
     status: verified
     observed_at: "2026-12-04T20:51:03+08:00"
-    source_ids: [S005, S006]
+    source_ids: [S013, S005, S006]
     evidence_summary: "兩家新聞分別記錄沈伯洋訪談和留言內容；沈所舉事項的程序狀態為未決議。"
     tags: ["時點", "政治反駁"]
   - id: F005
@@ -191,6 +226,21 @@ facts:
     verification_notes:
       - "此項不得直接改寫成『已證明違法挪用』，也不得把凍結決議省略說成『毫無監督』。"
     tags: ["阿帕契", "預算執行", "回應"]
+
+  - id: F010
+    statement: "黃國昌的12月4日第一篇原始Facebook貼文已明確寫『第一輪預算審完』，並列約7,600萬4,000元減列、214.5億元凍結及刪凍1.91%的數據。"
+    status: verified
+    observed_at: "2026-12-04T22:15:00+08:00"
+    source_ids: [S011]
+    evidence_summary: "直接讀取黃本人貼文文字，確認第一輪限定語不是回應時才追加。數字來源與逐案加總仍是另一個命題。"
+    tags: ["原始命題", "首篇", "第一輪"]
+  - id: F011
+    statement: "黃國昌後續反駁貼文附有沈伯洋留言截圖，沈在圖中明示分母『這兩天審的是6918億』，分子則以保留到第二輪的提案說明。"
+    status: verified
+    observed_at: "2026-12-04T22:15:00+08:00"
+    source_ids: [S012, S013]
+    evidence_summary: "保留原始截圖 SHA256 與直接 Facebook 附件 URL；此圖不是沈本人留言的完整網頁存檔，原話直接引用限於可見部分。"
+    tags: ["原話", "6918", "保留案", "截圖"]
 
 claims:
   - id: C001
@@ -260,4 +310,4 @@ notes:
   - "此 evidence.yaml 不保存私人對話模型校正；AI 推理失敗樣本另見私有 epistemic-backplane/mindsets/samples/2026-12-04-defense-budget-claim-check-asymmetry.md。"
   - "2026-12-04 再查修正：先前錯把總統府2025-10-10國慶演說當成「按北約標準」直接來源；真正可核對文字為2025-11-26第1項。這個更正不影響官員確曾公開宣示該口徑的事實，避免假雙來源背書。"
   - "2026-12-04追加立院正式議程、國防部軍聞社第一輪59案及中央社阿帕契案紀錄；確認『沒有監督』與『已證明違法』兩種極端說法均不能由現有材料直接推出。"
-  - "必補：黃國昌與沈伯洋完整原文、第一輪會議逐案決議、國防部基金審查範圍、AH-64 模擬器實際動支憑證；在補齊前不把任何一方的刪凍成效敘述標為定論。"
+  - "必補：沈伯洋原始留言 permalink、第一輪會議逐案決議、國防部基金審查範圍、AH-64 模擬器實際動支憑證；在補齊前不把任何一方的刪凍成效敘述標為定論。"
