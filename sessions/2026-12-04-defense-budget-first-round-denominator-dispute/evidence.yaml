@@ -1,0 +1,200 @@
+session:
+  id: "2026-12-04-defense-budget-first-round-denominator-dispute"
+  project: Politics
+  title: "116年度國防預算第一輪刪凍比例、沈伯洋與黃國昌分子分母爭議（含來源截圖查核）"
+  started_at: "2026-12-04T20:51:03+08:00"
+  updated_at: "2026-12-04T20:51:03+08:00"
+  status: active
+
+topics:
+  - "116年度國防預算"
+  - "外交及國防委員會第一輪審查"
+  - "分母口徑與統計時點"
+  - "政治論證與事實查核"
+
+sources:
+  - id: S001
+    source_type: commentary
+    publisher: "立法院議事攻防技術（Facebook）"
+    title: "什麼叫認知作戰：指稱沈伯洋否認政府採北約標準"
+    url: "https://www.facebook.com/konyawoyaru/posts/pfbid029ugQaPW9auX28r7Rup46WREvtk3ghc3uFNcEp38U6Ezn5PyHthuqvPcvJBtcAS1tl"
+    published_at: "2026-12-04T06:12:00Z"
+    observed_at: "2026-12-04T12:15:55.634Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供的 Facebook YAML 擷取：author handle konyawoyaru；原文聲稱民進黨曾說按照北約標準、沈伯洋後來不認帳。此處證明該貼文的主張，非證明對沈伯洋的歸責。"
+      - "附圖1為「不禮貌鄉民團」文字截圖（本會話上傳 webp，SHA256 193bca99b7c85cae10cb54534d110e1f188d0bd9b88d069009c8706eba103d4e）；附圖2為總統府頁面截圖（SHA256 a6b20ee246937d0d0e0b3b4fa1e1860e258b9a7139ee62de5592838a2bb807fb）。截圖二進位檔尚未納入 repo，雜湊供未來對照。"
+      - "此來源的 reachable 指使用者提交當時確有擷取物，不代表本次已重新直接讀取 Facebook 原站。"
+  - id: S002
+    source_type: primary
+    publisher: "中華民國總統府"
+    title: "中華民國114年國慶總統講話"
+    url: "https://www.president.gov.tw/Page/294/50026"
+    published_at: "2025-10-10"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "賴清德公開表示明年度國防預算按照北約標準將超過GDP 3%；本來源證明他曾作該宣示，不直接證明所有納列項目均符合北約細則。"
+  - id: S003
+    source_type: primary
+    publisher: "中華民國總統府"
+    title: "總統主持守護民主台灣國安行動方案記者會"
+    url: "https://www.president.gov.tw/News/39650"
+    published_at: "2025-11"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "頁面第一點明示按照北約標準，明年度國防預算將超過GDP 3%。"
+  - id: S004
+    source_type: secondary
+    publisher: "中央社"
+    title: "116年國防、社福與補助地方3經費均破兆　還有10加碼"
+    url: "https://www.cna.com.tw/news/aipl/202608200279.aspx"
+    published_at: "2026-08-20"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導行政院116年度預算編列各項口徑，來源為行政院公佈之預算。"
+  - id: S005
+    source_type: secondary
+    publisher: "中央社"
+    title: "國防預算議題槓上　沈伯洋、黃國昌交鋒"
+    url: "https://www.cna.com.tw/news/aipl/202612040184.aspx"
+    published_at: "2026-12-04T16:28:00+08:00"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "記錄沈伯洋當日受訪：兩日審查六千多億；馬文君提案保留待第二輪及協商；指稱分子分母錯誤。"
+  - id: S006
+    source_type: secondary
+    publisher: "聯合報"
+    title: "沈伯洋稱國防預算凍刪比算錯 黃國昌批可恥：超支挪用視而不見？"
+    url: "https://udn.com/news/story/6656/9919777"
+    published_at: "2026-12-04T11:18:00+08:00"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導黃國昌表示原文已明示『第一輪』，並記錄沈伯洋留言的主要指控。當事人原始 Facebook 留言與會議審查紀錄尚待逐一比對。"
+  - id: S007
+    source_type: secondary
+    publisher: "聯合報"
+    title: "阿帕契模擬器超支挪用經費586倍 黃國昌：當立院預算審個寂寞"
+    url: "https://udn.com/news/story/10930/9919413"
+    published_at: "2026-12-04"
+    observed_at: "2026-12-04T20:51:03+08:00"
+    retrieval_status: reachable
+    notes:
+      - "記錄黃國昌提出阿帕契模擬器維護支出與國防預算監督爭議。是否違法或有無合法調整動支仍待原始文書驗證。"
+
+facts:
+  - id: F001
+    statement: "2025年總統府公開資料記錄賴清德說『按照北約標準』編列或計算國防預算目標。"
+    status: verified
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S002, S003]
+    evidence_summary: "總統府2025年10月國慶講話與11月國安方案記者會均有明確用語。"
+    tags: ["官方宣示", "預算口徑"]
+  - id: F002
+    statement: "行政院116年度整體國防經費11,225億元的公布組成為國防部主管6,919、特別預算2,182、非營業特種基金607、退輔會退休給付1,038、海巡署支出479億元。"
+    status: verified
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S004]
+    evidence_summary: "6,919+2,182+607+1,038+479=11,225億元；『整體國防經費』與『國防部主管歲出』是不同統計集合。"
+    verification_notes:
+      - "這是行政院公告的組成口徑；尚未獨立逐項核算特別預算及海巡支出的北約定義適格性。"
+    tags: ["國防支出", "公開編列數"]
+  - id: F003
+    statement: "黃國昌公開主張兩日國防預算『第一輪』審查刪減約7,600.4萬元、凍結約214.5億元，並以11,225億元為分母計算刪減0.0068%及刪凍約1.91%。"
+    status: partial
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S006, S007]
+    evidence_summary: "報導保留原文『第一輪』範圍及黃提出的數字；尚未以立法院逐案決議表重算分子。"
+    verification_notes:
+      - "只能先確認他『提出了』這組統計，不能當成數額已獲獨立驗算。"
+    tags: ["第一輪", "分子分母"]
+  - id: F004
+    statement: "沈伯洋12月4日公開批評黃國昌『分子分母都錯』；理由之一是馬文君若干大額刪減提案尚保留，須待第二輪與協商。"
+    status: verified
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S005, S006]
+    evidence_summary: "兩家新聞分別記錄沈伯洋訪談和留言內容；沈所舉事項的程序狀態為未決議。"
+    tags: ["時點", "政治反駁"]
+  - id: F005
+    statement: "使用者提供的『不禮貌鄉民團』截圖，將『海巡署預算4,306億元』和『退輔會1,026億元』與國防部主管6,919億元相加，宣稱等於11,225億元。"
+    status: verified
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S001]
+    evidence_summary: "截圖文字確有『6919+4306+1026=1兆1225億』的算式；這不是沈伯洋本人或總統府的直接原話。"
+    verification_notes:
+      - "截圖實際顯示的算式之和為12,251億元，非11,225億元。"
+      - "4,306億元接近整體額扣除國防部主管6,919億元的差額，非海巡署支出；依S004海巡支出為479億元、退輔會退休給付1,038億元。"
+    tags: ["附圖錯誤", "來源層級"]
+  - id: F006
+    statement: "Facebook 擷取的主文將政府先前『按北約標準』的宣示，作為沈伯洋『不認帳／認知作戰』的論證依據。"
+    status: verified
+    observed_at: "2026-12-04T20:51:03+08:00"
+    source_ids: [S001]
+    evidence_summary: "可確認貼文採此推論，但不能單憑貼文推定沈伯洋已否認政府從未使用該標準。"
+    tags: ["論證結構", "貼文主張"]
+
+claims:
+  - id: C001
+    statement: "由於黃國昌採用11,225億元而非6,919億元，因此其第一輪刪凍比例必然是數學計算錯誤。"
+    status: unsupported
+    supports: []
+    related_facts: [F002, F003, F004]
+    reasoning_notes: "兩個合法存在的統計集合不同。是否適當取決於『第一輪已審範圍占比』或『全年整體國防支出占比』之明示比較命題；除法正確與分母適切應分開。"
+  - id: C002
+    statement: "未決議且保留第二輪的大額刪減提案，能直接證明黃國昌『第一輪已刪減』的分子漏算。"
+    status: unsupported
+    supports: []
+    related_facts: [F003, F004]
+    reasoning_notes: "提案額不是第一輪已決議減列額。若要證明漏算，需要找到第一輪已通過卻未納入統計的項目；目前未取得此類反例。"
+  - id: C003
+    statement: "黃國昌的第一輪分子與凍結額均已被逐案決議正式驗證。"
+    status: unresolved
+    related_facts: [F003]
+    reasoning_notes: "需比對立院12月2日至3日逐案決議與保留案明細。"
+  - id: C004
+    statement: "沈伯洋以錯誤統計爭議來迴避行政機關預算監督，具有政治護航／認知操弄的論述功能。"
+    status: unresolved
+    related_facts: [F003, F004]
+    reasoning_notes: "可觀察到公開反駁將焦點轉至計算爭議，是否足以稱『洗地』須結合原文完整上下文及議題回應史評估。功能與主觀意圖應區分；不應僅憑同陣營關係推定密謀。"
+  - id: C005
+    statement: "『不禮貌鄉民團』附圖中的 6919+4306+1026=11225 且 4306 是海巡署預算。"
+    status: contradicted
+    contradicts: [F002, F005]
+    reasoning_notes: "6919+4306+1026=12251；依行政院組成海巡署為479億元。該錯誤不自動推翻總統府確有北約標準宣示。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-04T20:51:03+08:00"
+    platform: "public web search"
+    query: "2026 12月4日 沈伯洋 黃國昌 分子 分母 6919 11225 7600 第一輪"
+    scope: "2026年12月4日公開新聞、當事人引述"
+    result: found
+    notes: "找到中央社、聯合報等報導，支持F003與F004作為公開發言記錄。"
+  - id: Q002
+    observed_at: "2026-12-04T20:51:03+08:00"
+    platform: "public web search"
+    query: "site:president.gov.tw 按照北約標準 明年度國防預算"
+    scope: "總統府2025年公開講話／新聞稿"
+    result: found
+    notes: "找到2025年10月國慶講話、11月國安方案記者會。"
+  - id: Q003
+    observed_at: "2026-12-04T20:51:03+08:00"
+    platform: "politics-db GitHub search"
+    query: "國防預算"
+    scope: "lichih/politics-db 既有檔案搜尋"
+    result: not_found
+    notes: "此查詢未返回結果，不代表 repository 絕無其他相關紀錄。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "原始 FB 擷取 timestamp 與本檔 started_at 不同；嚴格區分來源發表、取得和記錄時點。"
+  - "此 evidence.yaml 不保存私人對話模型校正；AI 推理失敗樣本另見私有 epistemic-backplane/mindsets/samples/2026-12-04-defense-budget-claim-check-asymmetry.md。"
+  - "必補：黃國昌與沈伯洋完整原文、第一輪會議逐案決議、國防部基金審查範圍、AH-64 模擬器實際動支憑證；在補齊前不把任何一方的刪凍成效敘述標為定論。"
