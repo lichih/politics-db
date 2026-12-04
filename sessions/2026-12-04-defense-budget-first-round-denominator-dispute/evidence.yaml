@@ -34,13 +34,13 @@ sources:
     observed_at: "2026-12-04T20:51:03+08:00"
     retrieval_status: reachable
     notes:
-      - "賴清德公開表示明年度國防預算按照北約標準將超過GDP 3%；本來源證明他曾作該宣示，不直接證明所有納列項目均符合北約細則。"
+      - "本次逐字重查公報頁，未找到「按照北約標準」或「國防預算」的表述；此來源不能支持 F001 原先的來源連結。保留這筆來源，作為查核更正的可追溯記錄。"
   - id: S003
     source_type: primary
     publisher: "中華民國總統府"
     title: "總統主持守護民主台灣國安行動方案記者會"
     url: "https://www.president.gov.tw/News/39650"
-    published_at: "2025-11"
+    published_at: "2025-11-26"
     observed_at: "2026-12-04T20:51:03+08:00"
     retrieval_status: reachable
     notes:
@@ -91,8 +91,8 @@ facts:
     statement: "2025年總統府公開資料記錄賴清德說『按照北約標準』編列或計算國防預算目標。"
     status: verified
     observed_at: "2026-12-04T20:51:03+08:00"
-    source_ids: [S002, S003]
-    evidence_summary: "總統府2025年10月國慶講話與11月國安方案記者會均有明確用語。"
+    source_ids: [S003]
+    evidence_summary: "明確用語出自2025年11月26日總統府國安方案記者會第1項行動。先前誤將10月國慶演說列入支援來源，經逐字重查已排除S002。"
     tags: ["官方宣示", "預算口徑"]
   - id: F002
     statement: "行政院116年度整體國防經費11,225億元的公布組成為國防部主管6,919、特別預算2,182、非營業特種基金607、退輔會退休給付1,038、海巡署支出479億元。"
@@ -197,4 +197,5 @@ promotion:
 notes:
   - "原始 FB 擷取 timestamp 與本檔 started_at 不同；嚴格區分來源發表、取得和記錄時點。"
   - "此 evidence.yaml 不保存私人對話模型校正；AI 推理失敗樣本另見私有 epistemic-backplane/mindsets/samples/2026-12-04-defense-budget-claim-check-asymmetry.md。"
+  - "2026-12-04 再查修正：先前錯把總統府2025-10-10國慶演說當成「按北約標準」直接來源；真正可核對文字為2025-11-26第1項。這個更正不影響官員確曾公開宣示該口徑的事實，避免假雙來源背書。"
   - "必補：黃國昌與沈伯洋完整原文、第一輪會議逐案決議、國防部基金審查範圍、AH-64 模擬器實際動支憑證；在補齊前不把任何一方的刪凍成效敘述標為定論。"
