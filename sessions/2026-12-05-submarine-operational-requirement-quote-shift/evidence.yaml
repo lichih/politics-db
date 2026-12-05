@@ -1,0 +1,275 @@
+session:
+  id: "2026-12-05-submarine-operational-requirement-quote-shift"
+  project: Politics
+  title: "海鯤後續艦預算：馬文君「符合作戰需求」與沈伯洋「有作戰需求」轉述、媒體擴散、法院判決及兩年後海測"
+  started_at: "2026-12-05T14:31:46+08:00"
+  updated_at: "2026-12-05T14:31:46+08:00"
+  status: active
+
+topics:
+  - "潛艦國造"
+  - "馬文君與沈伯洋"
+  - "語意置換與原始引述"
+  - "編列、凍結與動支"
+  - "顏擇雅民事判決"
+  - "海鯤號海測"
+
+sources:
+  - id: S001
+    source_type: commentary
+    publisher: "三寶·藥師·神大叔（Facebook）"
+    title: "謊言、洋流、帶風向、認知作戰：對馬文君潛艦預算發言的轉述爭議"
+    url: "https://www.facebook.com/RxLiangShihMin/posts/pfbid0KA1hsPBhvGtJnJMkx7iweKDC3ZaXaLkYA4CEVjKN1vjce8nhmSdTTQ6egwL95iVGl"
+    published_at: "2026-12-05T02:58:00Z"
+    observed_at: "2026-12-05T06:23:54.488Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供完整 Facebook YAML 擷取，包括主文、兩張圖片 URL、作者後續 YouTube 連結及部分留言；本次未能完整獨立取得 Facebook DOM，reachable 代表使用者提交了當時擷取物，非完整平台紀錄再驗。"
+      - "主文聲稱18:13與18:21相隔8分鐘；此分鐘級時間戳尚未由原始全程影音獨立核實。"
+      - "主文的「黨媒」「認知作戰」屬政治評價與需另舉證的動機/組織指控，不以貼文自身當作證實。"
+  - id: S002
+    source_type: primary
+    publisher: "立法院議事暨公報資訊網"
+    title: "第114卷第08期第三冊：外交及國防委員會113年12月18日至19日議事紀錄"
+    url: "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/114/08/03/details"
+    published_at: "2025-01-15"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "官方公報索引列113年12月18日及19日議事紀錄，含12/18 PDF、WORD及影音鏈接；本次原話主要透過法院判決引用公報及新聞影音逐字交叉對照，未逐頁獨立校對完整公報。"
+  - id: S003
+    source_type: primary
+    publisher: "臺灣臺北地方法院"
+    title: "114年度訴字第6408號民事判決（2026年8月12日）"
+    url: "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C114%2C%E8%A8%B4%2C6408%2C20260812%2C1"
+    published_at: "2026-08-12"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "直接查閱官方判決文字；理由三(四)節錄立法院公報馬文君前後文（有省略號，非完整逐字全文）；主文駁回馬文君對顏擇雅之250萬元求償及刪文、勝訴啟事請求。"
+      - "判決附件一至三記顏擇雅2025年7月至8月的引號引述與多次編輯；附件四『勝訴啟事』是原告請求刊登的草稿，不是法院實際認定。"
+      - "理由三(五)認為公共議題相關評論受言論自由保障，即使使人誤解原告真意，也不足以認定構成不法侵害名譽；不可推論所有引號內句子都是馬文君逐字原話。本次未查證上訴與確定狀態。"
+  - id: S004
+    source_type: secondary
+    publisher: "民視新聞"
+    title: "砍潛艦國造預算「作戰需求再編預算」爭議四起"
+    url: "https://finance.ftvnews.com.tw/news/detail/2024C19P10M1"
+    published_at: "2024-12-19T19:54:58+08:00"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "標題與導語採『有作戰需求再編』表述；同篇內文並列馬文君『符合作戰需求』以及沈伯洋『有作戰需求』的發言引述。這能驗證媒體文本內部的不一致，但不足證明編輯收受政治指示。"
+  - id: S005
+    source_type: secondary
+    publisher: "民視新聞 YouTube"
+    title: "砍潛艦國造近20億預算 馬文君稱「有作戰需求再編」挨轟"
+    url: "https://www.youtube.com/watch?v=FehXPqkbte0"
+    published_at: "2024-12-18"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "確認公開影片標題與說明欄確有『有作戰需求』；使用者貼文作者指出影片35至41秒有馬原話。影片字幕與原始整場議事的18:13/18:21時鐘碼，本次未獨立逐秒校驗。"
+  - id: S006
+    source_type: secondary
+    publisher: "中央社"
+    title: "海鯤艦後續艦預算審查朝野暫無共識 19日再戰"
+    url: "https://www.cna.com.tw/news/aipl/202412180398.aspx"
+    published_at: "2024-12-18T20:35:00+08:00"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導馬文君提刪約20億元的理由是原型艦未完成、需測試符合作戰需求；並保留顧立雄對供應鏈、技術與造艦期程受影響的反論。"
+  - id: S007
+    source_type: secondary
+    publisher: "中央社"
+    title: "潛艦國造後續艦預算初審通過 待海鯤艦海測後動支"
+    url: "https://www.cna.com.tw/news/aipl/202412190330.aspx"
+    published_at: "2024-12-19T18:25:00+08:00"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "記錄委員會6:5初審、19億9600萬5000元保留編列、海測後動支主決議；決議文使用『確保所獲裝備符合台海防衛作戰需求』。沈伯洋為投贊成票者之一；此案後續仍須院會程序，不能把委員會版本寫成最終決議。"
+  - id: S008
+    source_type: secondary
+    publisher: "中央社"
+    title: "潛艦國造後續20億預算遭凍一半 海測通過後向立院專報才解凍"
+    url: "https://www.cna.com.tw/news/aipl/202501200266.aspx"
+    published_at: "2025-01-20"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "院會最終通過114年度後續艦20億元凍結一半、海測通過後專案報告且經院會同意才能動支凍結部分；不同於前一月委員會提議全額照列配主決議。"
+  - id: S009
+    source_type: secondary
+    publisher: "中央社"
+    title: "海鯤號第26次海測 專家預測最快12月底交艦"
+    url: "https://www.cna.com.tw/news/aipl/202611240063.aspx"
+    published_at: "2026-11-24"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "11/24進行第26次出海與第20次潛航；年底或次年1月為受訪專家推估，非官方承諾。"
+  - id: S010
+    source_type: secondary
+    publisher: "中央社"
+    title: "顧立雄：潛艦國造海鯤號測試以安全品質為重"
+    url: "https://www.cna.com.tw/news/aipl/202612020047.aspx"
+    published_at: "2026-12-02T10:03:00+08:00"
+    observed_at: "2026-12-05T14:31:46+08:00"
+    retrieval_status: reachable
+    notes:
+      - "顧立雄受訪重申原型艦安全品質優先、海測通過後始動支後續艦凍結經費，無法提供交艦明確時間。這首先記錄部長公開立場，未驗證每項海測數據。"
+      - "據同週相關報導，114年度未解凍10億元、115年度全數凍結119.5億元，合計129.5億元；需以預算最終決議另行比對。"
+
+facts:
+  - id: F001
+    statement: "2024年12月18日馬文君在後續艦預算討論中說原型艦應符合作戰需求再編列，並提及尚在岸測、須改善缺失及海試，與『等到有國防作戰需求』不同。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S003, S004, S006]
+    evidence_summary: "臺北地院判決理由三(四)引用立法院公報節錄較長脈絡；民視報導與中央社同時支持其原話指向艦艇能力的符合性，而非國家是否有防衛需求。"
+    verification_notes:
+      - "法院引文為節錄，勿稱完整逐字稿。"
+    tags: ["原話", "需求符合性"]
+  - id: F002
+    statement: "沈伯洋2024年12月18日公開發言把馬文君主張表述為『等到有作戰需求再編』，並提出屆時台灣可能已不在的批評。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S004]
+    evidence_summary: "民視同篇並列兩人引述；本次未取得沈本人同日完整發言影音時碼，限於報導可核實引述。"
+    tags: ["轉述", "發言"]
+  - id: F003
+    statement: "民視2024年12月19日新聞標題與導語使用『有作戰需求再編』，文章內容卻同時刊載『符合作戰需求』原話和沈伯洋的不同轉述。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S004, S005]
+    evidence_summary: "同一篇報導內容與標題可以直接對照；另一支2024年12月18日民視影片標題亦使用『有』說法。"
+    verification_notes:
+      - "文字相同不自動證明媒體是從沈抄來，具體採編因果仍未核實。"
+    tags: ["媒體框架", "標題", "引述"]
+  - id: F004
+    statement: "馬文君與黃仁在2024年12月18日提案刪除後續艦114年度約20億元預算，顧立雄當時警告刪除可能中斷人力、備料、承包商及建造期程。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S006]
+    evidence_summary: "中央社同時載有提案者理由與國防部長的採購、供應鏈反論；為當時公開主張，並非事後已驗證的實際延宕原因。"
+    tags: ["財政", "政策爭點"]
+  - id: F005
+    statement: "2024年12月19日委員會初審6票贊成5票反對保留後續艦近20億元預算，以海上動態測試後才能動支、確保裝備符合作戰需求為主決議條件；沈伯洋投贊成票。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S007]
+    evidence_summary: "中央社引述主決議全文的關鍵語義及記名投票結果；與前一天『有需求』和『符合需求』的不同用語形成同時期對照。"
+    tags: ["委員會初審", "符合需求", "表決"]
+  - id: F006
+    statement: "2025年1月20日院會最後通過114年度後續艦約20億元預算凍結50%，經海測通過、立院專案報告及院會同意後才能動支凍結部分。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S008]
+    evidence_summary: "院會與委員會決議程序不同，不能以2024年12月19日的委員會初審版本取代2025年1月20日的預算決議。"
+    tags: ["院會", "凍結", "程序"]
+  - id: F007
+    statement: "2026年8月12日臺灣臺北地方法院114年度訴字6408號駁回馬文君對顏擇雅之侵害名譽權民事請求。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S003]
+    evidence_summary: "判決主文及理由三(三)至(五)確認媒體報導對被告合理查證的法律評價、政治評論自由及名譽權侵權要件；並未認定所有引號句均為馬的實際原話。"
+    verification_notes:
+      - "本次未查上訴或確定狀態，僅記一審判決。"
+      - "附件四勝訴啟事為原告提出的請求文稿，不能誤認法院已經認定其中『不實指稱』成立。"
+    tags: ["司法", "名譽權", "合理查證"]
+  - id: F008
+    statement: "判決附件顯示顏擇雅2025年7月至8月貼文以『等真的要開戰再編』起始，其後改成『有作戰需求』，再出現『符合』修訂版本。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S003]
+    evidence_summary: "判決附件一至三列2025年7月2日、7月31日、8月2日至5日多段編輯歷程；顯示轉述變化，但不證明修改動機或2024年新聞與個人貼文間的具體指示／串通。"
+    tags: ["編輯歷程", "傳播"]
+  - id: F009
+    statement: "2026年11月24日海鯤號進行第26次出海測試、第20次潛航測試，仍在進行交艦前測試。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S009]
+    evidence_summary: "中央社記載測試次數；受訪專家估計年底或2027年1月可交艦，不等於已確認達成所有驗收門檻。"
+    tags: ["海測", "進度"]
+  - id: F010
+    statement: "2026年12月2日顧立雄公開表示海鯤號海測仍應以安全品質為優先，通過海測後才可動支後續艦凍結預算，無確定交艦時間。"
+    status: verified
+    observed_at: "2026-12-05T14:31:46+08:00"
+    source_ids: [S010]
+    evidence_summary: "記錄部長當日受訪說明；證明截至2026年12月初測試驗證及預算解凍仍是實質議題，並非證明2024年刪除預算是最適方案。"
+    tags: ["國防部聲明", "海測", "動支"]
+
+claims:
+  - id: C001
+    statement: "馬文君在2024年12月18日主張等到『台灣有作戰需求』或等開戰後才編潛艦預算。"
+    status: contradicted
+    contradicts: [F001]
+    related_facts: [F002, F003]
+    reasoning_notes: "公報經法院引用，條件指原型艦是否達到裝備性能／戰需標準。將是否符合作戰需求改為是否存在防衛需求，兩者邏輯對象不同；但馬確實主張當期刪除後續艦預算。"
+  - id: C002
+    statement: "沈伯洋的公開轉述與馬文君原話存在改變條件對象的語意差異。"
+    status: supported
+    supports: [F001, F002, F005]
+    reasoning_notes: "同一時期兩組引述及隔日採用『符合』的主決議有區辨力；此處只分析公開論證內容，並不推論主觀蓄意或集體操作。"
+  - id: C003
+    statement: "法院駁回馬文君的求償，所以認定顏擇雅所有放入引號的文字均為馬文君逐字原話。"
+    status: contradicted
+    contradicts: [F007, F008]
+    reasoning_notes: "一審判決處理名譽權侵權要件及言論自由/合理查證，不等於為每個引述的字面真實性背書；附件四請求之勝訴啟事亦非裁判結論。"
+  - id: C004
+    statement: "2024年民視採用『有作戰需求』一定直接由沈伯洋提供或有政黨控制編輯。"
+    status: unresolved
+    related_facts: [F002, F003]
+    reasoning_notes: "媒體文本與沈的說法一致並可確認錯位；但無採編紀錄、直接指示或控制資料，不將文本相同推成具體外部協同事實。"
+  - id: C005
+    statement: "海鯤號2026年仍延後交艦，足以證明2024年先刪整筆後續艦預算比先編列後凍結更好。"
+    status: unsupported
+    related_facts: [F004, F005, F006, F009, F010]
+    reasoning_notes: "工程驗證疑慮已有客觀實際基礎，但還需分析預算超前編列對合約、產線、技術及後續艦時程影響，才能比較兩種安排。"
+  - id: C006
+    statement: "社群貼文所述馬文君18:13、沈伯洋18:21相差8分鐘，已由全程原始影音核實。"
+    status: unresolved
+    related_facts: [F001, F002]
+    reasoning_notes: "使用者提交的社群作者如此主張；本次找到立院公報/官方會議與剪輯影音入口，但未獨立完成全程影音時間碼核對。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-05T14:31:46+08:00"
+    platform: "public web search and Opera browser"
+    query: "臺灣臺北地方法院 114年度訴字6408 馬文君 顏擇雅 20260812"
+    scope: "法院官方判決 HTML 與 PDF 索引、議事公報引用及編輯附件"
+    result: found
+    notes: "法院官方 HTML 判決可讀，確認原話與一審法律結果；PDF 截圖檢視功能返回錯誤，改以法院 HTML 原文與搜索摘錄交叉比對，未宣稱已完成 PDF 頁面影像核對。"
+  - id: Q002
+    observed_at: "2026-12-05T14:31:46+08:00"
+    platform: "public web search"
+    query: "民視 2024 潛艦 馬文君 符合作戰需求 沈伯洋 有作戰需求"
+    scope: "2024年12月18日至19日民視報導及官方 Youtube 影片"
+    result: found
+    notes: "同一篇新聞內文保留兩方不同措辭，標題與導語只採後一種；媒體文本本身可重查。"
+  - id: Q003
+    observed_at: "2026-12-05T14:31:46+08:00"
+    platform: "public web search"
+    query: "2025/1/20 潛艦後續艦 20億 凍結50% 海測 專案報告"
+    scope: "2024/12/19委員會決議及2025/1/20院會最終預算處理"
+    result: found
+    notes: "釐清委員會先行通過全額照列/主決議，不是最終院會凍結50%版本。"
+  - id: Q004
+    observed_at: "2026-12-05T14:31:46+08:00"
+    platform: "public web search"
+    query: "馬文君 沈伯洋 18:13 18:21 2024年12月18日 立法院 全程影音"
+    scope: "搜尋是否有具備時間碼之原始全程影音或逐字稿"
+    result: partial
+    notes: "找到立法院公報與會議頁、法院引用以及新聞影音片段，但未核實社群作者提供的分鐘級時間標記。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "本件只保存本次可重用的公開來源／可核事實／待證推論；不將使用者貼上的分析文字本身當作原始事實。"
+  - "2024/12/19 之主決議強調『符合台海防衛作戰需求』並有沈伯洋贊成票，是檢驗2024/12/18『有作戰需求』轉述的重要同時期材料，但不等於沈支持馬文君先刪除後再編列。"
+  - "2026年12月海鯤號逾原定2025年11月底交艦期限，這可支持監督工程驗證進度的必要性，不足以由事後結果直接判定哪種前期編列方式最優。"
+  - "如要追查媒體來源因果、十八時十三分／二十一分原始影音時間碼、顏擇雅案上訴狀態、海測條件具體清單與預算解凍情況，應另補查原始資料；未查到不等於不存在。"
