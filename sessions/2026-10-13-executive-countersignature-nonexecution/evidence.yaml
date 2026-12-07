@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "2025–2026行政院不副署、不編列與立法院多數制衡"
   started_at: "2026-10-13"
-  updated_at: "2026-10-20T12:08:00+08:00"
+  updated_at: "2026-12-07T23:43:38+08:00"
   status: active
 
 topics:
@@ -19,6 +19,8 @@ topics:
   - 憲法法庭
   - 國會多數
   - 不信任案
+  - NGO獨立監督
+  - 民間團體不副署立場
 
 sources:
   - id: S001
@@ -252,6 +254,101 @@ sources:
     notes:
       - "第3條第2項第2款明定行政院得於法律案送達10日內提覆議；立法院過半維持原案時，行政院長『應即接受該決議』。"
       - "同條另設不信任案程序，但未規定覆議失敗後另有第二次一般立法覆決程序。"
+  - id: S021
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "政院：老人福利法修法有違背代際正義等3問題 不予副署"
+    url: "https://www.cna.com.tw/news/aipl/202611060260.aspx"
+    published_at: "2026-11-06"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "2026-11-06政院宣布不副署《老人福利法》第22條修正案，中央社記為自2025年底以來第9案。"
+      - "行政院提出弱勢補助法源、財政負擔與預算提案權三項理由；屬行政院主張，不能僅因提出即視為合憲判斷。"
+
+  - id: S022
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "老農津貼提高至1.5萬元修法 卓榮泰不副署"
+    url: "https://www.cna.com.tw/news/aipl/202611200299.aspx"
+    published_at: "2026-11-20"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "2026-11-20政院不副署《老年農民福利津貼暫行條例》修法，中央社稱第10案；立院版本為每月15000元、政院另提10000元方案。"
+      - "政院主張增加320億元年支出及未先徵詢行政院等，仍需與立院通過程序及憲法規範分別檢驗。"
+
+  - id: S023
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "白批政院不副署普發2萬破壞民主憲政 綠駁排擠社福"
+    url: "https://www.cna.com.tw/news/aipl/202612040106.aspx"
+    published_at: "2026-12-04"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "2026-12-04行政院長宣布不副署《全民共享經濟成果及穩定民生特別條例》（普發20000元），各黨對憲政與財政提出相反意見。"
+
+  - id: S024
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "卓榮泰：11度執行不副署權力 已阻止立院違憲支出1兆元"
+    url: "https://www.cna.com.tw/news/aipl/202612050087.aspx"
+    published_at: "2026-12-05"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "卓榮泰本人公開聲稱11案不副署及阻止1兆元違憲支出。"
+      - "『違憲』『已阻止1兆』均為卓的主張，未由此完成各案加總、反事實支出及憲法裁判查核。"
+
+  - id: S025
+    source_type: secondary
+    publisher: "Newtalk"
+    title: "北社等10多個民團挺行政院採不副署"
+    url: "https://newtalk.tw/news/view/2025-12-18/1010483"
+    published_at: "2025-12-18"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "台灣北社等民間團體與民進黨立委同場記者會，公開支持行政院採不副署或保留執行作為憲政防衛。"
+      - "僅能確認公開支持的存在及其主張，不能因此斷言所有NGO持相同立場或團體受政黨控制。"
+
+  - id: S026
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "石崇良要民團反老福法修法 藍：不副署就是跟全民宣戰"
+    url: "https://www.cna.com.tw/news/aipl/202611050129.aspx"
+    published_at: "2026-11-05"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "國民黨團在記者會展示聲稱由衛福部長轉給醫事團體、請團體透過媒體表達反對修法的簡訊；原訊息來歷、收件對象與具體權力壓力須另查。"
+      - "此處可證實有公開具體指控及簡訊展示，尚不能憑報導直接認定行政機關施壓或團體被控制。"
+
+  - id: S027
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "要民團表態反對老福法修法 民進黨團全力挺石崇良"
+    url: "https://www.cna.com.tw/news/aipl/202611050091.aspx"
+    published_at: "2026-11-05"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "中央社報導有民團稱不願被當成選戰打手；民進黨團則主張部會與專業團體溝通並鼓勵說明政策屬合理行為。"
+      - "此為對爭議相反當事人敘事之紀錄，並非已查明不當動員。"
+
+  - id: S028
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "政院不副署老人福利法修法 醫界、社福界表支持"
+    url: "https://www.cna.com.tw/news/ahel/202611060310.aspx"
+    published_at: "2026-11-06"
+    observed_at: "2026-12-07T23:43:38+08:00"
+    retrieval_status: reachable
+    notes:
+      - "醫師公會全聯會理事長與台灣社會福利總盟公開支持行政院對老人福利法不副署的決定，理由為健保永續、量能負擔與世代正義。"
+      - "團體自身可能有獨立政策理由；支持行政院不等於受到脅迫，兩者需另以證據區分。"
+
 facts:
   - id: F001
     statement: "截至2026年8月底，卓榮泰內閣已對8項立法院三讀法案拒絕副署，行政院自己統計為209案中的8案（3.8%）。"
@@ -327,6 +424,53 @@ facts:
       - "此fact不自行回答『不副署是否違憲』；它只描述條文明文的deadline與缺少的自動效果。"
       - "不得把『條文未明載』偷換成『法律上必然允許無限期不副署』。"
     tags: [副署, deadline, timeout, 自動法律效果, 憲法]
+  - id: F010
+    statement: "截至2026-12-04，卓榮泰任內對11項三讀法律案不副署；原先截至2026年8月的8項之外，新增《老人福利法》第22條（11/06）、《老年農民福利津貼暫行條例》（11/20）及普發兩萬元特別條例（12/04）。"
+    status: verified
+    observed_at: "2026-12-07T23:43:38+08:00"
+    source_ids: [S007, S021, S022, S023, S024]
+    evidence_summary: "與截至2026年8月中央社逐案列出8項的記錄對照，再以11月及12月3則發布日明確的新聞核實第9、10、11案，卓榮泰12月5日自行公開確認11案。"
+    verification_notes:
+      - "11是三讀法案件數，並非11個不同的宣布日期；2026-03-04同時決定3案，2026-08-17同時決定2案。"
+      - "除各案不副署結果外，不副署是否具合憲否決權仍為另一問題。"
+    tags: ["不副署", "11案", "時間線", "2026"]
+
+  - id: F011
+    statement: "2025-12-18，台灣北社等十多個團體公開聲援行政院不副署／保留執行作為憲政防衛，並非所有民間團體都沒有對不副署表態。"
+    status: verified
+    observed_at: "2026-12-07T23:43:38+08:00"
+    source_ids: [S025]
+    evidence_summary: "記者會與出席團體具名報導顯示公開贊同；支持本身不能證明該權限合憲或團體立場獨立。"
+    tags: ["NGO", "不副署", "公開立場"]
+
+  - id: F012
+    statement: "2026-11-05已有衛福部長聯絡醫事社福團體、請團體公開反對老人福利法修法的具體報導與簡訊展示；同時出現受訪團體與民進黨團對其是否屬政治動員的不同說法。"
+    status: verified
+    observed_at: "2026-12-07T23:43:38+08:00"
+    source_ids: [S026, S027]
+    evidence_summary: "中央社轉述國民黨記者會展示簡訊及民進黨團的公開回應，可證實爭議與證據線索存在，不足以確認有威脅、控制或不法施壓。"
+    verification_notes:
+      - "完整訊息、來源裝置或收件人原始紀錄尚未取得；不能由單方展示直接定性政府施壓。"
+    tags: ["NGO", "衛福部", "公開動員", "待核實"]
+
+  - id: F013
+    statement: "2026-11-06，醫師公會全聯會理事長與台灣社會福利總盟均公開表示支持行政院不副署《老人福利法》修正案。"
+    status: verified
+    observed_at: "2026-12-07T23:43:38+08:00"
+    source_ids: [S028]
+    evidence_summary: "當日具名受訪及台灣社會福利總盟聲明由中央社記錄。"
+    verification_notes:
+      - "不能僅因前一日政府要求團體表態的爭議，就推定本次支持聲明係被迫發出。"
+    tags: ["NGO", "不副署", "立場"]
+
+  - id: F014
+    statement: "2026-12-05卓榮泰公開表示11案不副署阻止逾1兆元『違憲支出』。"
+    status: verified
+    observed_at: "2026-12-07T23:43:38+08:00"
+    source_ids: [S024]
+    evidence_summary: "可核對的是行政院長確曾公開提出該數字與法律評價；各案預算估算、總和及憲法性質尚非獨立已驗證事實。"
+    tags: ["行政院", "財政", "官方主張"]
+
 claims:
   - id: C001
     statement: "「行政院把所有在野通過的法律都擋掉。」"
@@ -377,6 +521,32 @@ claims:
     contradicts: [F009]
     related_facts: [F002, F007]
     reasoning_notes: "相關憲法文字有總統公布10日、行政院覆議10日及覆議後應即接受，但未見副署逾期的自動生效／代替副署條款。這不等於法院已確認行政院可無限期不副署。"
+  - id: C009
+    statement: "『行政院不副署累計11案』只是政治口號，並無可逐案核對的事實基礎。"
+    status: contradicted
+    contradicts: [F010]
+    related_facts: [F001]
+    reasoning_notes: "截至8月原有8案，11/06、11/20、12/04新增3案；行政院長本人與多家媒體均有日期和法案紀錄。"
+
+  - id: C010
+    statement: "『所有NGO完全沒有對不副署發聲。』"
+    status: contradicted
+    contradicts: [F011, F013]
+    related_facts: [F012]
+    reasoning_notes: "至少已有具名團體公開支持不副署；但『有發聲』不等於它們獨立檢驗副署權界線、使用一致的監督標準。應將『集體噤聲』修正為可逐團體、逐案件檢驗的監督失衡主張。"
+
+  - id: C011
+    statement: "政府聯絡醫事社福團體，足以證明支持行政院不副署的NGO全都受到威脅或政治控制。"
+    status: unsupported
+    related_facts: [F011, F012, F013]
+    reasoning_notes: "報導有簡訊展示與相反敘事，但未具備完整原始訊息與具體威脅或資源交換證據；團體亦可能基於獨立政策評價支持。"
+
+  - id: C012
+    statement: "卓榮泰宣稱11次不副署阻止逾1兆元『違憲支出』，已由法律判決和各案財政模型獨立確認。"
+    status: unsupported
+    related_facts: [F010, F014]
+    reasoning_notes: "可證明的是卓榮泰提出主張；11案涵蓋黨產、媒體、立院組織及福利等不同型態，不能不提供逐案核算就把1兆與違憲評價視為已證實。"
+
 searches:
   - id: Q001
     observed_at: "2026-10-13"
@@ -413,6 +583,22 @@ searches:
     scope: "全國法規資料庫現行憲法與增修條文"
     result: found
     notes: "確認相關條文有總統公布與覆議期限，但未另列行政院長副署的獨立日數期限或逾期自動法律效果；合憲性仍維持原session的unresolved。"
+  - id: Q006
+    observed_at: "2026-12-07T23:43:38+08:00"
+    platform: web
+    query: "2026-12-04 卓榮泰 11案 不副署 老人福利 老農 津貼 普發2萬元 逐案清單"
+    scope: "中央社、2026-10既有evidence ledger、新聞時間軸"
+    result: found
+    notes: "取得8案後第9-11案名稱及不副署日期；區分法案件數與公布日期次數。"
+
+  - id: Q007
+    observed_at: "2026-12-07T23:43:38+08:00"
+    platform: web
+    query: "民間團體 NGO 不副署 表態 2025 2026 老人福利法 石崇良 簡訊"
+    scope: "具名民團記者會、中央社11/05及11/06新聞"
+    result: found
+    notes: "取得NGO公開支持不副署的存在性反證，以及政府邀團體發聲的具體爭議；是否施壓及是否一致監督仍待逐案比較。"
+
 promotion:
   cases: []
   comparators:
@@ -426,3 +612,4 @@ notes:
   - "『在野過半沒用』不宜作絕對事實陳述；較精確的命題是：目前實務下，在野過半不足以保證三讀法律生效或被執行。"
   - "行政院提出的反證亦保留：截至2026年8月，209件三讀法案中201件已副署，8件不副署，行政院主張其使用比例僅3.8%、屬例外性防衛。"
   - "評論應避免把合憲性爭議直接寫成法院已判行政院違憲；目前尚無直接終局判決。"
+  - "2026-12-07新增第9至11案及NGO立場樣本：對『11案實質否決效果』與『不副署合憲性』仍分層判斷；對NGO『全噤聲』有具名支持聲明之反例，但不因此推定監督已充分或團體獨立性已獲驗證。"
