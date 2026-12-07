@@ -3,6 +3,9 @@
 - Status: **Accepted**
 - Date: 2026-10-04
 - Supersedes: ADR-0001 as primary search backend
+- Errata: **2026-12-08** — the authoritative storage format statements were
+  overtaken by repository reality; YAML is authoritative. See
+  [§ Errata](#errata-2026-12-08-authoritative-storage-is-yaml-not-jsonl).
 
 ## Context
 
@@ -146,6 +149,25 @@ Firebase/Firestore can store documents and newer Firestore offerings can support
 The critical queries are joins and event sequences rather than document lookup alone.
 
 More importantly, the current ChatGPT environment has a direct Supabase integration that can execute SQL against the database, while no equivalent direct Firebase integration was found during the 2026-10-04 plugin survey.
+
+## Errata (2026-12-08): authoritative storage is YAML, not JSONL
+
+Two statements in this ADR and in ADR-0001 no longer describe the repository:
+
+- ADR-0002 §Context and §Decision 1 say "GitHub JSONL remains the source of truth"
+  and reference JSONL datasets.
+- ADR-0001's Decision §1 declares "JSONL is authoritative".
+
+As of the actual repository state (verified 2026-12-08), the authoritative
+format is **`evidence.yaml` governed by `schema/evidence.schema.json`**, exactly
+as the README already states ("YAML 為 authoritative source"): the tree contains
+`evidence.yaml` files under `sessions/`, `research/`, `cases/` and `proposals/`,
+and **no** `*.jsonl` files exist anywhere in the repository.
+
+This errata corrects the record; it does not change the decisions that depend on
+the correction. The rest of ADR-0002 — Supabase as query projection, PGroonga as
+primary CJK FTS, pg_trgm auxiliary, pgvector future, SQLite FTS5 trigram local
+fallback, and the evidence-safety rule — stands unchanged.
 
 ## Reconsideration triggers
 
