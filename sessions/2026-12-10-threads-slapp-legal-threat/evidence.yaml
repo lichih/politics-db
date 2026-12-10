@@ -161,8 +161,7 @@ claims:
   - id: C001
     statement: "vanessayang0903 已由事證證明為網軍或假帳號。"
     status: unresolved
-    related_facts: [F001]
-    related_facts: [F008, F009]
+    related_facts: [F001, F008, F009]
     reasoning_notes: "更名14次的畫面是具體線索且反問真人/台北市民身分可作待證懷疑，但不能由改名次數直接推出假帳號或網軍；原文中『假帳號』一詞屬更強主張仍需額外依據。未獨立核實 IG 更名數據或身分。"
   - id: C002
     statement: "這起 Threads 衝突已構成司法認定的誹謗或 SLAPP 訴訟。"
