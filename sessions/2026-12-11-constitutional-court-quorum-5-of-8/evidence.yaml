@@ -1,0 +1,152 @@
+session:
+  id: "2026-12-11-constitutional-court-quorum-5-of-8"
+  project: Politics
+  title: "114憲判1：五名大法官扣除三名拒絕評議者後作成判決的程序爭議與制度風險"
+  started_at: "2026-12-11T01:04:12+08:00"
+  updated_at: "2026-12-11T01:04:12+08:00"
+  status: active
+
+topics:
+  - 憲法法庭
+  - "114年憲判字第1號"
+  - "115年憲判字第1號"
+  - 大法官
+  - 憲法訴訟法
+  - 評議人數
+  - 審判權
+  - 程序正當性
+  - 權力分立
+  - 憲政僵局
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "司法院（憲法法庭書記廳）"
+    title: "憲法法庭114年憲判字第1號判決摘要"
+    url: "https://www.judicial.gov.tw/tw/cp-1887-1463845-a7c4a-1.html"
+    published_at: "2025-12-19"
+    observed_at: "2026-12-11T01:04:12+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已讀取官方HTML摘要；摘要自行聲明僅依主文及理由摘錄，並非判決本身。"
+      - "理由要旨第39至52段分別說明不適用2025年新增最低10人規定、採第30條第1項，以及將拒絕參與的3人自現有總額扣除。"
+  - id: S002
+    source_type: secondary
+    publisher: "中央通訊社"
+    title: "憲訴法違憲案 蔡宗珍等3大法官：5人憲判無效【意見書全文】"
+    url: "https://www.cna.com.tw/news/aipl/202512190200.aspx"
+    published_at: "2025-12-19"
+    observed_at: "2026-12-11T01:04:12+08:00"
+    retrieval_status: reachable
+    notes:
+      - "報導呈現蔡宗珍、楊惠欽、朱富美三名大法官共同公開法律意見書的主要理由；本文把它作為三人的公開法律主張，而非已具拘束力的判決。"
+      - "三人主張法庭未合法組成即不具審判權，並提出急迫案件可考慮類推第30條第5項、全體參與及四分之三同意的替代途徑。"
+  - id: S003
+    source_type: primary
+    publisher: "司法院（憲法法庭書記廳）"
+    title: "憲法法庭115年憲判字第1號判決摘要"
+    url: "https://www.judicial.gov.tw/tw/cp-1887-1471224-6de84-1.html"
+    published_at: "2026-01-02"
+    observed_at: "2026-12-11T01:04:12+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已讀取官方HTML摘要；記錄後續判決再次依114憲判1意旨，將3名持續拒絕參與者自現有總額扣除。"
+      - "本次案件處理刑事羈押救濟，與114憲判1的實體審查標的不同；相同的是評議組成邏輯。"
+
+facts:
+  - id: F001
+    statement: "2025年12月19日，憲法法庭作成114年憲判字第1號判決，宣告2025年1月23日修正公布的憲訴法第4條第3項、第30條第2至6項、第95條抵觸憲法，公告日起失效；被審查條文包含評議至少10人、違憲宣告至少9人同意的規定。"
+    status: verified
+    observed_at: "2026-12-11T01:04:12+08:00"
+    source_ids: [S001]
+    evidence_summary: "司法院官方判決摘要明載日期、審查標的及主文。『判決已作成並宣告』是可查證的程序事實；該判決的合法組成另受質疑，不以本事實預設爭議已解決。"
+    tags: [憲訴法, 判決主文, 10人門檻]
+  - id: F002
+    statement: "114年憲判字第1號採用憲訴法第30條第1項的『現有總額三分之二以上參與評議』門檻；當時8名在任大法官中3人持續拒絕評議，其餘5人將拒絕者自現有總額扣除後完成判決。若仍以8人計算，三分之二門檻至少為6人。"
+    status: verified
+    observed_at: "2026-12-11T01:04:12+08:00"
+    source_ids: [S001, S002]
+    evidence_summary: "官方摘要第42至52段詳述適用第30條第1項、將拒絕評議者類比依法迴避或缺額的法理及8人時必須6人之計算；外部報導確認實際5人判決。"
+    tags: ["5人判決", "5大於6", 評議門檻]
+  - id: F003
+    statement: "5人判決的公開理由認為：遭審查的最低10人規定不能同時作為審查自身違憲的程序規範；且若拒絕評議者仍計入總額，會使憲法法庭審判職權無法履行，因此在極端例外下比照迴避、缺額處理。"
+    status: verified
+    observed_at: "2026-12-11T01:04:12+08:00"
+    source_ids: [S001]
+    evidence_summary: "這是判決本身提出的程序與憲法理由，不等於獨立證明其法律論證毫無爭議。"
+    tags: [多數意見, 程序自主, 權力分立]
+  - id: F004
+    statement: "蔡宗珍、楊惠欽、朱富美在2025年12月19日的共同公開法律意見書主張：未達有效法律所定組成條件的法庭自始不具審判權；審查標的為法律亦不使法律在判決前自動停止拘束力；5人判決應屬無效。三人另提到急迫案件可能適用不同的例外途徑。"
+    status: verified
+    observed_at: "2026-12-11T01:04:12+08:00"
+    source_ids: [S002]
+    evidence_summary: "中央社當日報導所載三名大法官公開意見內容。驗證的是『三人確實如此主張』，並非由本session替該主張作終局法律認定。"
+    tags: [未參與大法官, 組織合法性, 審判權, 反對意見]
+  - id: F005
+    statement: "2026年1月2日憲法法庭115年憲判字第1號，在另一件刑事羈押救濟案件，再次引用114年憲判字第1號的門檻解釋，將持續拒絕參與評議的3名大法官自現有總額扣除。"
+    status: verified
+    observed_at: "2026-12-11T01:04:12+08:00"
+    source_ids: [S003]
+    evidence_summary: "官方115憲判1摘要之『本判決應適用的評議及評決人數門檻』段落直接記載延續扣除方法。"
+    tags: [後續判決, 制度延續, 評議門檻]
+
+claims:
+  - id: C001
+    statement: "『5＞6』是本案的字面算術規則，5名大法官在數學上被認定多於6人。"
+    status: contradicted
+    contradicts: [F002, F003]
+    reasoning_notes: "『5＞6』是社群諷刺用的修辭；法律爭點是能否從現有總額8人扣除拒絕評議的3人，並適用相應評議門檻，而不是改變算術。"
+  - id: C002
+    statement: "本案真正有待檢驗的先決問題，是憲法法庭可否在其自身合法組成受到質疑時，根據憲法義務及程序自主理由自行決定排除部分在任大法官的計算。"
+    status: supported
+    supports: [F002, F003, F004]
+    reasoning_notes: "5人與3人提出相反法律論證，顯示是審判權與組成條件的憲政爭議；不可簡化為個別大法官不會算數。"
+  - id: C003
+    statement: "114年憲判字第1號的5人判決，已獲所有8名在任大法官共同承認其法庭合法組成及效力。"
+    status: contradicted
+    contradicts: [F004]
+    reasoning_notes: "3名在任大法官具名公開反對其合法性，不能把判決公開發布等同內部無爭議。"
+  - id: C004
+    statement: "114年憲判字第1號以外，後續案件不再使用扣除3人後進行評議的處理方法。"
+    status: contradicted
+    contradicts: [F005]
+    reasoning_notes: "至少115年憲判字第1號已明確沿用，足以反證『只限單一個案』說法。"
+  - id: C005
+    statement: "114年憲判字第1號5人判決在法律上必然有效，或在法律上必然無效，已不存在實質程序爭議。"
+    status: unresolved
+    related_facts: [F003, F004, F005]
+    reasoning_notes: "官方判決具有公開且持續援用的實務效果；三名大法官則公開主張其自始無效。不能因政治立場或官方發布機關身份，直接把爭議當成已由獨立程序完全解決。"
+  - id: C006
+    statement: "此案和行政院不副署制度具有一項可比較問題：機關以避免憲政功能停擺或維護憲法為由，自行主張突破外部程序拘束，其界線應由誰決定、如何檢驗？"
+    status: supported
+    supports: [F002, F003, F004, F005]
+    reasoning_notes: "此處支持的是『具可比較的制度性提問』，不是把兩種不同權限、法源及程序直接判定為相同違憲行為。對照既有研究 research/2026-10-19-dpp-no-countersignature-no-confidence-rhetoric/evidence.yaml 及 sessions/2026-10-13-executive-countersignature-nonexecution/evidence.yaml。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-11T01:04:12+08:00"
+    platform: "GitHub / politics-db main"
+    query: "憲法法庭 114年憲判字第1號 5人 評議 現有總額"
+    scope: "repo tree (381 entries) plus existing nomination and countersignature evidence"
+    result: partial
+    notes: "找到大法官人事與不副署的已存研究，但未找到以5人判決評議人數爭議為主題的既有session，因此新增獨立證據記錄。GitHub檔案名稱檢索不等於完整全文搜尋。"
+  - id: Q002
+    observed_at: "2026-12-11T01:04:12+08:00"
+    platform: web
+    query: "114年憲判字第1號判決 3名大法官意見書 115年憲判字第1號"
+    scope: "司法院HTML判決摘要、中央社當日報導"
+    result: found
+    notes: "讀取2025-12-19官方判決摘要、3人公開意見的中央社報導及2026-01-02官方續案摘要；未把網路上『5>6』的政治縮語當原始法源。"
+
+promotion:
+  cases: []
+  comparators: []
+  research:
+    - "憲法法庭組成門檻與公權力自我授權的界線"
+
+notes:
+  - "本次存證緣起為2026-12-11政治討論中對『5＞6』的諷刺及其嚴重制度影響的追問。這是對判決評議門檻的政治縮語，不是司法機關正式採用的算術命題。"
+  - "區分判決已公開作成（可驗事實）、5位大法官提出的法理、另3名大法官的相反法理，以及對程序自我授權的制度性推論。"
+  - "不將本次法庭程序爭議錯誤升格為『任何法院不能判斷自己管轄／合法組成』的全稱法律原則；真正問題是扣除在任且拒絕參與者是否有足夠法源及正當性。"
+  - "與既有大法官提名責任資料 sessions/2026-10-22-nomination-gridlock-counterexample/evidence.yaml 交叉閱讀；人事同意權僵局的責任分配，不能由判決本身單方面替所有政治部門決定。"
+  - "本次未分析任何PDF原件；以已可讀的司法機關HTML摘要與新聞報導保存初次查核，後續如取得3位大法官具名原始法律意見書，應增補而非覆蓋。"
