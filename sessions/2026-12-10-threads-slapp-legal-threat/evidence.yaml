@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "Threads 誹謗提告威嚇、刪文要求與同串號召檢舉：SLAPP 討論案例"
   started_at: "2026-12-10T12:28:04+08:00"
-  updated_at: "2026-12-10T12:28:04+08:00"
+  updated_at: "2026-12-10T12:37:36+08:00"
   status: active
 
 topics:
@@ -44,6 +44,27 @@ sources:
     notes:
       - "記錄公開用語，不推定當事人已委任律師、已起訴或取得法院裁判。"
 
+  - id: S004
+    source_type: primary
+    publisher: "lichihwu（Threads）"
+    title: "公開回文：要求以一致標準檢視檢舉號召與 SLAPP 法律威嚇"
+    url: "https://www.threads.com/@lichihwu/post/DgwTJelj0Jv"
+    published_at: "2026-12-10T04:30:10Z"
+    observed_at: "2026-12-10T04:36:43.324Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供新擷取，開啟中的瀏覽器 Threads 原串亦可見；內容與先前存證的草稿相符，原草稿狀態應視為已於此時間發表。"
+  - id: S005
+    source_type: primary
+    publisher: "jessieinsh（Threads）"
+    title: "回覆 lichihwu：因果關係、刪文要求及『惡意造謠不檢舉要留著？』"
+    url: "https://www.threads.com/@jessieinsh/post/DgwTUhAkkaP"
+    published_at: "2026-12-10T04:31:41Z"
+    observed_at: "2026-12-10T04:36:43.324Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者擷取與當前開啟瀏覽器分頁均呈現全文。作者所稱『惡意造謠』為其指控而非查證結論。"
+
 facts:
   - id: F001
     statement: "johnny.yuzu.tpe 公開要求 vanessayang0903 刪文，並表示保留法律追訴權，引用刑法第310條及民法第184、195條。"
@@ -74,6 +95,21 @@ facts:
     evidence_summary: "記錄原作者對不刪文者所用的訴訟相關暗示，尚未驗證實際法律行動。"
     tags: ["原始發言", "刪文要求"]
 
+  - id: F005
+    statement: "使用者 lichihwu 於2026年12月10日12:30（台灣時間）將先前草稿原文發布成 Threads 回覆。"
+    status: verified
+    observed_at: "2026-12-10T04:36:43.324Z"
+    source_ids: [S004]
+    evidence_summary: "使用者提交的擷取及瀏覽器頁面可見貼文全文與貼文 URL，文字和先前所存草稿相符。"
+    tags: ["已發表回文", "版本更新"]
+  - id: F006
+    statement: "jessieinsh 回覆該回文，稱『因果關係搞不清楚』，要求發文者叫被指控者刪文，並以『惡意造謠不檢舉要留著？』為檢舉辯護。"
+    status: verified
+    observed_at: "2026-12-10T04:36:43.324Z"
+    source_ids: [S005]
+    evidence_summary: "原始回覆文字存在，並未附上能獨立判定前述指控為真假的資料。"
+    tags: ["原始回覆", "檢舉理由", "論點"]
+
 claims:
   - id: C001
     statement: "vanessayang0903 已由事證證明為網軍或假帳號。"
@@ -91,6 +127,12 @@ claims:
     supports: [F001, F002, F003]
     reasoning_notes: "公開言論與平台互動可形成論述一致性的問題，但按讚不等於親自組織檢舉，且尚未判定兩邊檢舉的合理性或是否違反平台規範。"
 
+  - id: C004
+    statement: "只要同一串有人號召檢舉且原作者按讚，就足以證明其檢舉屬惡意或雙標。"
+    status: unsupported
+    related_facts: [F002, F003, F006]
+    reasoning_notes: "號召檢舉不等於惡意檢舉；行為是否正當需個別檢查被檢舉言論、檢舉理由與平台規則。因果時間順序亦不足單獨證明指控有據或檢舉正當。先前回文將兩者並列是可質疑的推論跳躍，應明確留存修正。"
+
 searches:
   - id: Q001
     observed_at: "2026-12-10T04:28:04.998Z"
@@ -100,6 +142,14 @@ searches:
     result: found
     notes: "已讀主文和部分留言；未逐張檢驗兩張截圖，也未取得被指控帳號的完整原始貼文或訴訟卷證。"
 
+  - id: Q002
+    observed_at: "2026-12-10T04:36:43.324Z"
+    platform: "使用者新擷取與開啟中的 Browser tab"
+    query: "https://www.threads.com/@jessieinsh/post/DgwTUhAkkaP"
+    scope: "已發表 lichihwu 回文與 jessieinsh 新回覆"
+    result: found
+    notes: "已核對回覆正文及串文層級；尚未驗證原始指控者 vanessayang0903 所指稱的發文是否具有足夠事證。"
+
 promotion:
   cases: []
   comparators: []
@@ -107,5 +157,6 @@ promotion:
 
 notes:
   - "本紀錄目的：保存法律威嚇/刪文要求、同串號召檢舉以及作者按讚的可核對事證。名譽權、誹謗、SLAPP 定性均另需檢視個案完整脈絡；避免用一方指控代替事實。"
-  - "未發表回文草稿（本次對話撰擬，不能當作使用者已公開發言）：\n你指控別人「公開引導網民出征、惡意檢舉」，結果你的留言區有人直接貼出對方帳號，號召大家檢舉，你還按讚。\n\n所以你反對的是惡意檢舉，還是只有別人檢舉才叫惡意？\n\n至於引用刑法、民法，要求別人刪文，正好讓我們看到 SLAPP（策略性訴訟打壓公眾參與）所涉及的問題：利用訴訟威脅與法律成本，迫使他人停止發言。\n\n有權提告，不代表有權要求別人閉嘴。\n\n法律是用來保障權利的，不是拿來當禁言令的。"
+  - "原始回文草稿（2026-12-10 12:28 先存，12:30 已發布，見 S004/F005）：\n你指控別人「公開引導網民出征、惡意檢舉」，結果你的留言區有人直接貼出對方帳號，號召大家檢舉，你還按讚。\n\n所以你反對的是惡意檢舉，還是只有別人檢舉才叫惡意？\n\n至於引用刑法、民法，要求別人刪文，正好讓我們看到 SLAPP（策略性訴訟打壓公眾參與）所涉及的問題：利用訴訟威脅與法律成本，迫使他人停止發言。\n\n有權提告，不代表有權要求別人閉嘴。\n\n法律是用來保障權利的，不是拿來當禁言令的。"
   - "回文評論應避免宣稱原作者親自號召檢舉、被指控者必然無辜或本案已構成 SLAPP。"
+  - "後續回覆（見 S005/F006）：jessieinsh 以先後因果解釋檢舉理由；本次論證修正為：檢舉不當與否須各自核查，不可因雙方都發動檢舉直接定性惡意；因果與反擊動機亦不能取代對『惡意造謠』的證明。"
