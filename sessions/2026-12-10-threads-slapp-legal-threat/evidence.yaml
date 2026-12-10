@@ -1,0 +1,111 @@
+session:
+  id: "2026-12-10-threads-slapp-legal-threat"
+  project: Politics
+  title: "Threads 誹謗提告威嚇、刪文要求與同串號召檢舉：SLAPP 討論案例"
+  started_at: "2026-12-10T12:28:04+08:00"
+  updated_at: "2026-12-10T12:28:04+08:00"
+  status: active
+
+topics:
+  - "SLAPP 與訴訟威嚇"
+  - "社群言論自由與名譽權"
+  - "社群帳號檢舉與論述一致性"
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "johnny.yuzu.tpe（Threads）"
+    title: "公開貼文：要求 vanessayang0903 刪文、引用刑法第310條與民法第184及195條"
+    url: "https://www.threads.com/@johnny.yuzu.tpe/post/DgvHVaGI2AF"
+    published_at: "2026-12-09T17:27:42Z"
+    observed_at: "2026-12-10T04:28:04.998Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提交 Threads YAML 擷取；並透過使用者目前開啟的瀏覽器分頁讀到貼文和留言。觀察只證明貼文及其指控存在，不證明被指控者確為網軍或違法。"
+      - "貼文同時含兩張圖片；本次未逐張核對圖片截圖中的完整原文，不把截圖描述提升為查證結論。"
+  - id: S002
+    source_type: primary
+    publisher: "jessieinsh（Threads）"
+    title: "同串留言：提供 vanessayang0903 帳號連結並請他人手動檢舉"
+    url: "https://www.threads.com/@jessieinsh/post/DgvK3nTEjIc"
+    published_at: "2026-12-09T17:58:35Z"
+    observed_at: "2026-12-10T04:28:04.998Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者擷取與瀏覽器閱讀同樣顯示該留言及帳號連結。"
+  - id: S003
+    source_type: primary
+    publisher: "johnny.yuzu.tpe（Threads）"
+    title: "同串留言：不刪文就讓 Fala 領年終"
+    url: "https://www.threads.com/@johnny.yuzu.tpe/post/DgvKbi2I4uV"
+    published_at: "2026-12-09T17:54:45Z"
+    observed_at: "2026-12-10T04:28:04.998Z"
+    retrieval_status: reachable
+    notes:
+      - "記錄公開用語，不推定當事人已委任律師、已起訴或取得法院裁判。"
+
+facts:
+  - id: F001
+    statement: "johnny.yuzu.tpe 公開要求 vanessayang0903 刪文，並表示保留法律追訴權，引用刑法第310條及民法第184、195條。"
+    status: verified
+    observed_at: "2026-12-10T04:28:04.998Z"
+    source_ids: [S001]
+    evidence_summary: "貼文有『⚠️勸你刪文⚠️』『要不要法院幫你認證』『已截圖留存保留法律追訴權』及相關法條文字。此處只核實當事人公開說法，不核實誹謗要件是否成立。"
+    tags: ["原始發言", "法律威嚇", "刪文要求"]
+  - id: F002
+    statement: "同一串留言中，jessieinsh 貼出 vanessayang0903 帳號連結並請其他使用者手動點擊檢舉。"
+    status: verified
+    observed_at: "2026-12-10T04:28:04.998Z"
+    source_ids: [S002]
+    evidence_summary: "留言原文包含『請大家手動點擊檢舉惡意影響妨礙平台用戶正常互動的帳號喔』，並附帳號連結。"
+    tags: ["原始發言", "號召檢舉"]
+  - id: F003
+    statement: "在使用者擷取和瀏覽器讀取的當時畫面上，該號召檢舉留言旁顯示『原作者說讚』。"
+    status: verified
+    observed_at: "2026-12-10T04:28:04.998Z"
+    source_ids: [S001, S002]
+    evidence_summary: "Threads 原串的留言區 UI 呈現原作者按讚標記；這是特定時間畫面狀態，不等於原作者親自撰寫檢舉號召，也不能推論按讚永遠保持。"
+    tags: ["平台互動", "時點觀察"]
+  - id: F004
+    statement: "johnny.yuzu.tpe 在同串另留言稱『不刪文就讓Fala領年終啦』。"
+    status: verified
+    observed_at: "2026-12-10T04:28:04.998Z"
+    source_ids: [S003]
+    evidence_summary: "記錄原作者對不刪文者所用的訴訟相關暗示，尚未驗證實際法律行動。"
+    tags: ["原始發言", "刪文要求"]
+
+claims:
+  - id: C001
+    statement: "vanessayang0903 已由事證證明為網軍或假帳號。"
+    status: unresolved
+    related_facts: [F001]
+    reasoning_notes: "尚未取得其完整原始貼文、帳號行為資料或可獨立核對的真實身分；不能從本案指控兩方的說法判定。"
+  - id: C002
+    statement: "這起 Threads 衝突已構成司法認定的誹謗或 SLAPP 訴訟。"
+    status: unresolved
+    related_facts: [F001, F004]
+    reasoning_notes: "目前看到的是提告暗示與要求刪文，未驗證有實際提訴、訴訟程序或法院認定。SLAPP 可作制度類比或風險分析，不可逕稱已發生訴訟。"
+  - id: C003
+    statement: "原作者指控別人號召惡意檢舉，同串卻對另一方號召檢舉的留言按讚，值得以一致標準比較。"
+    status: supported
+    supports: [F001, F002, F003]
+    reasoning_notes: "公開言論與平台互動可形成論述一致性的問題，但按讚不等於親自組織檢舉，且尚未判定兩邊檢舉的合理性或是否違反平台規範。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-10T04:28:04.998Z"
+    platform: "使用者提供社群擷取與開啟中的 Browser tab"
+    query: "threads.com/@johnny.yuzu.tpe/post/DgvHVaGI2AF"
+    scope: "原貼文、同串留言文字和公開 UI 按讚標記"
+    result: found
+    notes: "已讀主文和部分留言；未逐張檢驗兩張截圖，也未取得被指控帳號的完整原始貼文或訴訟卷證。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "本紀錄目的：保存法律威嚇/刪文要求、同串號召檢舉以及作者按讚的可核對事證。名譽權、誹謗、SLAPP 定性均另需檢視個案完整脈絡；避免用一方指控代替事實。"
+  - "未發表回文草稿（本次對話撰擬，不能當作使用者已公開發言）：\n你指控別人「公開引導網民出征、惡意檢舉」，結果你的留言區有人直接貼出對方帳號，號召大家檢舉，你還按讚。\n\n所以你反對的是惡意檢舉，還是只有別人檢舉才叫惡意？\n\n至於引用刑法、民法，要求別人刪文，正好讓我們看到 SLAPP（策略性訴訟打壓公眾參與）所涉及的問題：利用訴訟威脅與法律成本，迫使他人停止發言。\n\n有權提告，不代表有權要求別人閉嘴。\n\n法律是用來保障權利的，不是拿來當禁言令的。"
+  - "回文評論應避免宣稱原作者親自號召檢舉、被指控者必然無辜或本案已構成 SLAPP。"
