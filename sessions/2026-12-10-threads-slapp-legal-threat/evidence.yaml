@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "Threads 誹謗提告威嚇、刪文要求與同串號召檢舉：SLAPP 討論案例"
   started_at: "2026-12-10T12:28:04+08:00"
-  updated_at: "2026-12-10T12:39:30+08:00"
+  updated_at: "2026-12-10T12:59:21+08:00"
   status: active
 
 topics:
@@ -86,6 +86,49 @@ sources:
       - "使用者提供圖片 950023486_17982931770156380_6787544204759257419_n.webp；SHA256 4481ce3d21d8b34c093e5cd3b03f198e3a7c88ff1a03b6598d0b56915f16b49e。"
       - "畫面顯示 missfala1211 的『先前的用戶名稱』欄位為14；是改使用者名稱的介面計數，不是人是否住台北的證明；未直接登入 IG 查驗該計數是否仍相同或影像是否完整。"
 
+  - id: S008
+    source_type: primary
+    publisher: "lichihwu（Threads）"
+    title: "獨立發帖：公開指出檢舉雙標及 SLAPP 威嚇"
+    url: "https://www.threads.com/@lichihwu/post/DgwTYaujx4n"
+    published_at: "2026-12-10T04:32:13Z"
+    observed_at: "2026-12-10T04:59:21.409Z"
+    retrieval_status: reachable
+    notes:
+      - "內容與 S004 已發表回文同文，但這是另一篇獨立貼文 URL；勿與同文的回覆貼文混淆。原文附有兩張原事件截圖。"
+  - id: S009
+    source_type: primary
+    publisher: "lichihwu（Threads）"
+    title: "回覆 Jessie：Vanessa 改名14次線索、雙標與舉證責任"
+    url: "https://www.threads.com/@lichihwu/post/DgwVvH4j0Nk"
+    published_at: "2026-12-10T04:52:47Z"
+    observed_at: "2026-12-10T04:59:21.409Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提交貼文擷取，並由現有開啟中的 Threads 分頁核對完整正文。由兩段先前草稿合併為一篇已公開回覆。"
+  - id: S010
+    source_type: primary
+    publisher: "jessieinsh（Threads）"
+    title: "新回覆：主張當事人是真人、非網軍，並批評更改帳號與指控無關"
+    url: "https://www.threads.com/@jessieinsh/post/DgwWaqDEnDg"
+    published_at: "2026-12-10T04:58:44Z"
+    observed_at: "2026-12-10T04:59:21.409Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者擷取將此筆 text 記為空白；開啟的 Threads 分頁可讀到實際正文：『她就是真人也不是所謂指控的網軍假帳號』、『我去留言就是因為知道才去留言告知』、『是非不分的路人』。"
+      - "內含引用 i_am_paula_lee 先前發表的貼文（S011），不可將被引用的文字誤作 Jessie 自己撰寫。"
+  - id: S011
+    source_type: primary
+    publisher: "i_am_paula_lee（Threads）"
+    title: "受引用貼文：稱自己認識被指控的帳號，留言後遭封鎖並被標註"
+    url: "https://www.threads.com/@i_am_paula_lee/post/Dgv0ZOgEg1F"
+    published_at: "2026-12-10T00:01:26Z"
+    observed_at: "2026-12-10T04:59:21.409Z"
+    retrieval_status: reachable
+    notes:
+      - "2026-12-10 00:01Z 的貼文早於 S010 的 04:58Z，使用者擷取雖寫 parent_id 為較晚的 DgwWaqDEnDg，但從時間及頁面嵌入可判定是引用／嵌入內容，而不是當日 04:58 發文後的新直接回覆。"
+      - "認識該帳號的宣稱是其第一人稱證言，尚未獨立核實身分、認識程度或所述遭封鎖經過。"
+
 facts:
   - id: F001
     statement: "johnny.yuzu.tpe 公開要求 vanessayang0903 刪文，並表示保留法律追訴權，引用刑法第310條及民法第184、195條。"
@@ -157,6 +200,28 @@ facts:
     evidence_summary: "影像第二點寫有『看看幫假帳號說話的人po了什麼？』；應區分發出身分懷疑與將對方稱為假帳號兩種不同語力的表述。"
     tags: ["原話", "指控力度"]
 
+  - id: F010
+    statement: "lichihwu 除在原串留言外，另於2026年12月10日12:32（台灣時間）獨立發佈同文貼文 DgwTYaujx4n，並於12:52對 Jessie 發出說明更名14次線索與舉證責任的完整回文。"
+    status: verified
+    observed_at: "2026-12-10T04:59:21.409Z"
+    source_ids: [S008, S009]
+    evidence_summary: "使用者擷取提供兩篇不同 URL、時間與全文；現有分頁直接確認第二篇已發出。"
+    tags: ["已公開發言", "時間線"]
+  - id: F011
+    statement: "Jessie 於12:58發文宣稱被指控帳號是真人、不是網軍或假帳號，稱自己留言告知是『因為知道』，並把對方更名幾次是否相關作為反駁。"
+    status: verified
+    observed_at: "2026-12-10T04:59:21.409Z"
+    source_ids: [S010]
+    evidence_summary: "瀏覽器原串顯示其貼文全文，與使用者擷取中此筆 text 空值不同；verified 指有此公開說法，並非已獨立認證帳號身分。"
+    tags: ["公開主張", "反證", "身分"]
+  - id: F012
+    statement: "Jessie 的新貼文引用 i_am_paula_lee 先前的第一人稱說法：她認識遭指控帳號的使用者，留言告知後遭封鎖，自己也被列入懷疑／檢舉範圍。"
+    status: verified
+    observed_at: "2026-12-10T04:59:21.409Z"
+    source_ids: [S010, S011]
+    evidence_summary: "引用來源與較早原貼文時間可核對；此證言可支持帳號是真人之反假說，但被告訴的遭遇、真實帳號身分及與 Vanessa 指控是否相符尚未直接獨立核實。"
+    tags: ["證言", "第三人", "來源時間序"]
+
 claims:
   - id: C001
     statement: "vanessayang0903 已由事證證明為網軍或假帳號。"
@@ -197,6 +262,17 @@ claims:
     related_facts: [F007, F008, F009]
     reasoning_notes: "現有材料顯示疑問與更名截圖，且另有『假帳號』較強稱呼；需核對其完整貼文及指控依據才能評估真假，不能直接從一方否認與檢舉推導明知虛假的主觀要件。"
 
+  - id: C008
+    statement: "Jessie 及 i_am_paula_lee 的說法足以構成與『假帳號』指控相反的身分線索。"
+    status: supported
+    supports: [F011, F012]
+    reasoning_notes: "兩人公開聲稱知道／認識對方，屬支持其是真人帳號的第一人稱或轉述證言；不能當成已獨立核實的身分認證，也不能憑熟識自動排除協同性政治帳號行為。"
+  - id: C009
+    statement: "Jessie 提供對帳號真假的反證，因此已經回答 lichihwu 對檢舉標準與要求代為勸刪的批評。"
+    status: unsupported
+    related_facts: [F002, F003, F006, F011, F012]
+    reasoning_notes: "這是不同命題：證言可反駁身份懷疑，但不會自動解釋原作者按讚號召檢舉的相對標準，也不使第三人產生要求他人刪文之義務。"
+
 searches:
   - id: Q001
     observed_at: "2026-12-10T04:28:04.998Z"
@@ -222,6 +298,14 @@ searches:
     result: found
     notes: "補得可檢核線索，修正『無憑無據』的判斷；尚未直接核對 Instagram 帳號介面或兩方完整發文脈絡。"
 
+  - id: Q004
+    observed_at: "2026-12-10T04:59:21.409Z"
+    platform: "使用者新擷取及開啟中的 Threads Browser tab"
+    query: "https://www.threads.com/@lichihwu/post/DgwVvH4j0Nk"
+    scope: "比對獨立貼文、公開回覆、Jessie 新回覆及先前 Paula 被引用貼文"
+    result: found
+    notes: "平台 DOM 補足新回覆的空 text 欄位；更正擷取的 parent_id 時序誤導，把較早的 Paula 貼文視為引用內容，不當作較晚貼文的直接回覆。"
+
 promotion:
   cases: []
   comparators: []
@@ -234,3 +318,4 @@ notes:
   - "後續回覆（見 S005/F006）：jessieinsh 以先後因果解釋檢舉理由；本次論證修正為：檢舉不當與否須各自核查，不可因雙方都發動檢舉直接定性惡意；因果與反擊動機亦不能取代對『惡意造謠』的證明。"
   - "2026-12-10 追加兩張原尺寸圖片與 SHA256：Vanessa 曾提出『使用者名稱更改14次』的 IG 介面截圖作為質疑線索。應撤回『她毫無證據』的絕對說法，但並未確認帳號真偽與所在地；同時保存其文中『假帳號』的較強指稱。"
   - "比較檢舉號召用語：Vanessa 截圖稱『我說檢舉，你就一定要照做嗎？』；jessieinsh 原文為『請大家手動點擊檢舉』。兩者皆涉及檢舉，但具體呼籲強度與行為不同，不宜直接說完全對稱。"
+  - "2026-12-10 12:59 補充：Jessie 新文與她引用的 Paula 第一人稱證言，是反駁『假帳號』的具體材料，不得再稱其完全沒有提出相關線索；但其身分認證未獨立完成。這不直接回答對檢舉標準、法律威嚇及代為要求刪文的批評。"
