@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "Threads 誹謗提告威嚇、刪文要求與同串號召檢舉：SLAPP 討論案例"
   started_at: "2026-12-10T12:28:04+08:00"
-  updated_at: "2026-12-10T12:59:21+08:00"
+  updated_at: "2026-12-10T13:04:17.410+08:00"
   status: active
 
 topics:
@@ -120,14 +120,65 @@ sources:
   - id: S011
     source_type: primary
     publisher: "i_am_paula_lee（Threads）"
-    title: "受引用貼文：稱自己認識被指控的帳號，留言後遭封鎖並被標註"
+    title: "Paula 回覆 Jessie：『圖片一就是我朋友』，承接此前被她封鎖的多年水滴朋友"
     url: "https://www.threads.com/@i_am_paula_lee/post/Dgv0ZOgEg1F"
     published_at: "2026-12-10T00:01:26Z"
-    observed_at: "2026-12-10T04:59:21.409Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
     retrieval_status: reachable
     notes:
-      - "2026-12-10 00:01Z 的貼文早於 S010 的 04:58Z，使用者擷取雖寫 parent_id 為較晚的 DgwWaqDEnDg，但從時間及頁面嵌入可判定是引用／嵌入內容，而不是當日 04:58 發文後的新直接回覆。"
-      - "認識該帳號的宣稱是其第一人稱證言，尚未獨立核實身分、認識程度或所述遭封鎖經過。"
+      - "前次歸檔錯把 Paula 認識的『多年朋友』指向被檢舉帳號，並把『留言遭封鎖』歸到 Paula；原始上下文顯示後者是 Jessie 自述，應予撤回。"
+      - "Paula 的留言承接其 2026-12-09 15:31Z 原文（S012），其朋友是遭指責號召檢舉的那位，而不是 Jessie 自稱認識、遭人質疑為假帳號的對象。圖片一的具體人名仍以原圖及對話對照，不作真實身分鑑定。"
+  - id: S012
+    source_type: primary
+    publisher: "i_am_paula_lee（Threads）"
+    title: "Paula 原串：最近封鎖一位多年朋友，因其激進水滴言行與被指號召集體檢舉"
+    url: "https://www.threads.com/@i_am_paula_lee/post/Dgu6BTpEsaP"
+    published_at: "2026-12-09T15:31:22Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
+    retrieval_status: reachable
+    notes:
+      - "Paula 提到是『多年朋友』、因激進而封鎖，並稱看到他人說其四處檢舉；對檢舉內容屬轉述/觀感，不視為獨立核實。"
+  - id: S013
+    source_type: primary
+    publisher: "jessieinsh（Threads）"
+    title: "Jessie 在 Paula 原串回覆：被推送看到檢舉我認識的帳號，留言後遭封鎖"
+    url: "https://www.threads.com/@jessieinsh/post/DgvM84HElb5"
+    published_at: "2026-12-09T18:16:47Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
+    retrieval_status: reachable
+    notes:
+      - "Jessie 『我認識的帳號』指她所稱被 Vanessa 質疑及號召檢舉的帳號，與 Paula 自述的多年朋友分屬不同指稱。"
+  - id: S014
+    source_type: primary
+    publisher: "i_am_paula_lee（Threads）"
+    title: "Paula 續說多年朋友帳號未被盜，並評論其政治言論變化"
+    url: "https://www.threads.com/@i_am_paula_lee/post/Dgv_Wfukhyg"
+    published_at: "2026-12-10T01:37:11Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
+    retrieval_status: reachable
+    notes:
+      - "此留言接續其『多年朋友』敘事，是帳號未遭盜用的第一人稱宣稱；對政治立場及造謠的指控仍屬 Paula 主張。"
+  - id: S015
+    source_type: primary
+    publisher: "johnny.yuzu.tpe（Threads）"
+    title: "Johnny 感謝 Paula 『指證她是真人帳號』，稱已構成犯罪要件"
+    url: "https://www.threads.com/@johnny.yuzu.tpe/post/DgwSpmYowJO"
+    published_at: "2026-12-10T04:25:49Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
+    retrieval_status: reachable
+    notes:
+      - "Johnny 使用『她是真人帳號』與『她教唆小水滴們不實檢舉』連貫主詞，可能皆指涉嫌號召檢舉者，而非 Jessie 認識的被檢舉帳號；不能未經語境核對宣稱 Johnny 必然認錯人。"
+      - "Johnny 的『已構成犯罪要件』是公開法律主張，不等於法院或獨立調查已認定。"
+  - id: S016
+    source_type: primary
+    publisher: "i_am_paula_lee（Threads）"
+    title: "Paula 請 Johnny 如使用截圖隱藏其帳號照片"
+    url: "https://www.threads.com/@i_am_paula_lee/post/DgwVD0YFI50"
+    published_at: "2026-12-10T04:46:52Z"
+    observed_at: "2026-12-10T05:02:43.261Z"
+    retrieval_status: reachable
+    notes:
+      - "Paula 稱已封鎖該人、不希望對方看到是她；不能從此推定 Paula 已授權公開真實身分或參與報案。"
 
 facts:
   - id: F001
@@ -215,12 +266,42 @@ facts:
     evidence_summary: "瀏覽器原串顯示其貼文全文，與使用者擷取中此筆 text 空值不同；verified 指有此公開說法，並非已獨立認證帳號身分。"
     tags: ["公開主張", "反證", "身分"]
   - id: F012
-    statement: "Jessie 的新貼文引用 i_am_paula_lee 先前的第一人稱說法：她認識遭指控帳號的使用者，留言告知後遭封鎖，自己也被列入懷疑／檢舉範圍。"
+    statement: "Jessie 於新貼文引用 Paula 的言論，但『Paula 認識遭檢舉帳號、Paula 留言遭封鎖』是先前歸檔的錯誤歸屬；Paula 的原串其實是在說一名被她封鎖的多年朋友被指號召集體檢舉。"
+    status: superseded
+    observed_at: "2026-12-10T05:02:43.261Z"
+    source_ids: [S010, S011, S012, S013]
+    evidence_summary: "Jessie 與 Paula 分別談自己認識的不同對象；前次 F012 的證言歸屬已被更完整原始回覆樹推翻。以 F013、F014、F015 取代前次解讀。"
+    verification_notes:
+      - "保留 F012 作可追蹤的更正紀錄；不得再拿 Paula 的朋友關係去證明被 Vanessa 質疑的帳號是真人。"
+    tags: ["更正", "指涉歸屬", "來源時間序"]
+  - id: F013
+    statement: "Paula 2026-12-09 原帖說自己封鎖多年朋友，理由是對方激進，且看到他人指稱此朋友到處檢舉並邀人集體檢舉；她後續說『圖片一就是我朋友』。"
     status: verified
-    observed_at: "2026-12-10T04:59:21.409Z"
-    source_ids: [S010, S011]
-    evidence_summary: "引用來源與較早原貼文時間可核對；此證言可支持帳號是真人之反假說，但被告訴的遭遇、真實帳號身分及與 Vanessa 指控是否相符尚未直接獨立核實。"
-    tags: ["證言", "第三人", "來源時間序"]
+    observed_at: "2026-12-10T05:02:43.261Z"
+    source_ids: [S012, S011]
+    evidence_summary: "原帖和後續回覆指涉同一『多年朋友』，敘述行為者為被指發動檢舉的一方；不是證明『被檢舉帳號』身分的熟人證言。此處僅確認 Paula 這樣說。"
+    tags: ["原始脈絡", "證言", "指涉"]
+  - id: F014
+    statement: "Jessie 在 Paula 原帖留言說『號召檢舉封鎖我認識的帳號』，並說她留言後遭封鎖；這是 Jessie 自述，不是 Paula 自述。"
+    status: verified
+    observed_at: "2026-12-10T05:02:43.261Z"
+    source_ids: [S013]
+    evidence_summary: "主詞『我認識的帳號』與被封鎖經過都出現在 Jessie 本人的回覆；明確區別 Paula 說的『我多年朋友』。"
+    tags: ["引述校對", "指涉"]
+  - id: F015
+    statement: "Johnny 感謝 Paula 並稱『指證她是真人帳號』『她教唆小水滴們不實檢舉』『她已構成犯罪要件』。"
+    status: verified
+    observed_at: "2026-12-10T05:02:43.261Z"
+    source_ids: [S015]
+    evidence_summary: "這是 Johnny 的原話，並非真正司法判斷；其中『她』與『教唆檢舉』連續，很可能指被控號召檢舉者本人，不能單憑這句證明 Johnny 把兩名不同帳號認成同一人。"
+    tags: ["原話", "法律指控"]
+  - id: F016
+    statement: "Paula 在 Johnny 使用證言的後續留言要求截圖時遮住其帳號照片，因其已封鎖該人、不希望對方知道是她。"
+    status: verified
+    observed_at: "2026-12-10T05:02:43.261Z"
+    source_ids: [S016]
+    evidence_summary: "保留保護第三方隱私的原始公開要求；不額外推定她同意報案或提供私人資料。"
+    tags: ["隱私", "原始要求"]
 
 claims:
   - id: C001
@@ -263,15 +344,27 @@ claims:
     reasoning_notes: "現有材料顯示疑問與更名截圖，且另有『假帳號』較強稱呼；需核對其完整貼文及指控依據才能評估真假，不能直接從一方否認與檢舉推導明知虛假的主觀要件。"
 
   - id: C008
-    statement: "Jessie 及 i_am_paula_lee 的說法足以構成與『假帳號』指控相反的身分線索。"
-    status: supported
-    supports: [F011, F012]
-    reasoning_notes: "兩人公開聲稱知道／認識對方，屬支持其是真人帳號的第一人稱或轉述證言；不能當成已獨立核實的身分認證，也不能憑熟識自動排除協同性政治帳號行為。"
+    statement: "Jessie 的『我認識的帳號』與 Paula 的『多年朋友』是同一個被 Vanessa 質疑的帳號，因此 Paula 可證明該被質疑帳號是真人。"
+    status: contradicted
+    contradicts: [F013, F014]
+    related_facts: [F012]
+    reasoning_notes: "原帖脈絡分開指涉：Paula 朋友是被指號召檢舉者，Jessie 說她認識的是被檢舉帳號。前次把 Paula 的證言算作被檢舉帳號之身分反證是錯誤；Jessie 自己的熟識宣稱則保留為尚待獨立核實的證言。"
   - id: C009
     statement: "Jessie 提供對帳號真假的反證，因此已經回答 lichihwu 對檢舉標準與要求代為勸刪的批評。"
     status: unsupported
     related_facts: [F002, F003, F006, F011, F012]
     reasoning_notes: "這是不同命題：證言可反駁身份懷疑，但不會自動解釋原作者按讚號召檢舉的相對標準，也不使第三人產生要求他人刪文之義務。"
+
+  - id: C010
+    statement: "Paula 的第一人稱經歷，足以直接證明 Vanessa 發動的檢舉必為不實，或證明 Vanessa 已滿足刑事犯罪要件。"
+    status: unsupported
+    related_facts: [F013, F015]
+    reasoning_notes: "熟人對帳號是否本人使用及其政治言行變化的觀察，即便可信，也不直接證明具體檢舉內容真假、意圖或法定犯罪構成要件。Johnny 的法律結論需要獨立要件分析。"
+  - id: C011
+    statement: "Johnny 的『她是真人帳號』必然是指被 Vanessa 檢舉的帳號，因此足以證明他誤認 Paula 所說的對象。"
+    status: unsupported
+    related_facts: [F015]
+    reasoning_notes: "從『她是真人帳號，她教唆小水滴…』語法連貫可合理解讀為 Johnny 仍在指 Vanessa（被指教唆者）；不能在欠缺後續明確指涉下，將誤認對象當作已證事實。確定的錯誤是先前 evidence 以 Paula 朋友關係替被質疑帳號背書。"
 
 searches:
   - id: Q001
@@ -306,6 +399,14 @@ searches:
     result: found
     notes: "平台 DOM 補足新回覆的空 text 欄位；更正擷取的 parent_id 時序誤導，把較早的 Paula 貼文視為引用內容，不當作較晚貼文的直接回覆。"
 
+  - id: Q005
+    observed_at: "2026-12-10T05:02:43.261Z"
+    platform: "使用者完整 Threads 擷取與瀏覽器原串"
+    query: "Paula Dgu6BTpEsaP / Jessie DgvM84HElb5 / Paula Dgv0ZOgEg1F / Johnny DgwSpmYowJO"
+    scope: "原始回覆樹、證言指涉、被引用的原圖與后續法律定性"
+    result: found
+    notes: "更正『Paula 認識被檢舉帳號』的先前推論；辨識 Jessie 自稱認識被檢舉帳號、Paula 自稱認識被指號召檢舉者。新擷取中 DgvHVaGI2AF 的關係/內文與前次主串不一致，不能覆蓋先前已核對的 Johnny 貼文。"
+
 promotion:
   cases: []
   comparators: []
@@ -319,3 +420,5 @@ notes:
   - "2026-12-10 追加兩張原尺寸圖片與 SHA256：Vanessa 曾提出『使用者名稱更改14次』的 IG 介面截圖作為質疑線索。應撤回『她毫無證據』的絕對說法，但並未確認帳號真偽與所在地；同時保存其文中『假帳號』的較強指稱。"
   - "比較檢舉號召用語：Vanessa 截圖稱『我說檢舉，你就一定要照做嗎？』；jessieinsh 原文為『請大家手動點擊檢舉』。兩者皆涉及檢舉，但具體呼籲強度與行為不同，不宜直接說完全對稱。"
   - "2026-12-10 12:59 補充：Jessie 新文與她引用的 Paula 第一人稱證言，是反駁『假帳號』的具體材料，不得再稱其完全沒有提出相關線索；但其身分認證未獨立完成。這不直接回答對檢舉標準、法律威嚇及代為要求刪文的批評。"
+  - "2026-12-10 13:02 完整原串顯示 Paula 的『多年朋友』是被指號召檢舉者；Jessie 的『我認識的帳號』才是被檢舉者。前次 S011/F012/C008 的混同已更正並留存紀錄，避免將 Paula 誤用為被檢舉帳號的真人證人。"
+  - "Johnny 的『指證她是真人帳號，她教唆小水滴…』可能指 Vanessa，不可直接斷言 Johnny 誤認人；但『已構成犯罪要件』超越單憑 Paula 發言可證範圍。"
