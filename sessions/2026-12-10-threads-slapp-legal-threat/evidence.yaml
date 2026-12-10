@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "Threads 誹謗提告威嚇、刪文要求與同串號召檢舉：SLAPP 討論案例"
   started_at: "2026-12-10T12:28:04+08:00"
-  updated_at: "2026-12-10T12:37:36+08:00"
+  updated_at: "2026-12-10T12:39:30+08:00"
   status: active
 
 topics:
@@ -22,7 +22,7 @@ sources:
     retrieval_status: reachable
     notes:
       - "使用者提交 Threads YAML 擷取；並透過使用者目前開啟的瀏覽器分頁讀到貼文和留言。觀察只證明貼文及其指控存在，不證明被指控者確為網軍或違法。"
-      - "貼文同時含兩張圖片；本次未逐張核對圖片截圖中的完整原文，不把截圖描述提升為查證結論。"
+      - "初次存證未逐張核對兩張圖片；2026-12-10 後續取得使用者提交的原尺寸圖後已核對文字（S006、S007）。圖片仍非 IG 帳號後台的直接查證。"
   - id: S002
     source_type: primary
     publisher: "jessieinsh（Threads）"
@@ -64,6 +64,27 @@ sources:
     retrieval_status: reachable
     notes:
       - "使用者擷取與當前開啟瀏覽器分頁均呈現全文。作者所稱『惡意造謠』為其指控而非查證結論。"
+
+  - id: S006
+    source_type: primary
+    publisher: "Vanessa Yang 帳號貼文截圖（經 Johnny K. 附圖轉傳，使用者提供原尺寸圖）"
+    title: "Vanessa：質問台北真人帳號的舉證依據、檢舉是否必須跟從"
+    url: "https://www.threads.com/@johnny.yuzu.tpe/post/DgvHVaGI2AF"
+    observed_at: "2026-12-10T04:39:30.192Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供圖片 949861001_17982931800156380_3854226308935003785_n.webp；SHA256 7843a25d9911a5a30d8ef79ca36a924941b6eaa3dbea873559cd7b633bbb92aa。"
+      - "此圖為他人發文截圖的影像，核實截圖所呈現之文字；尚未獨立核對 Vanessa 原始貼文、完整脈絡與原始發布時間。"
+  - id: S007
+    source_type: primary
+    publisher: "Vanessa Yang 帳號貼文及 IG 關於此個人檔案介面截圖（使用者提供原尺寸圖）"
+    title: "Vanessa 質疑真正台北人，附 missfala1211 先前使用者名稱更改次數畫面"
+    url: "https://www.threads.com/@johnny.yuzu.tpe/post/DgvHVaGI2AF"
+    observed_at: "2026-12-10T04:39:30.192Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供圖片 950023486_17982931770156380_6787544204759257419_n.webp；SHA256 4481ce3d21d8b34c093e5cd3b03f198e3a7c88ff1a03b6598d0b56915f16b49e。"
+      - "畫面顯示 missfala1211 的『先前的用戶名稱』欄位為14；是改使用者名稱的介面計數，不是人是否住台北的證明；未直接登入 IG 查驗該計數是否仍相同或影像是否完整。"
 
 facts:
   - id: F001
@@ -110,12 +131,38 @@ facts:
     evidence_summary: "原始回覆文字存在，並未附上能獨立判定前述指控為真假的資料。"
     tags: ["原始回覆", "檢舉理由", "論點"]
 
+  - id: F007
+    statement: "在轉傳的 Vanessa 貼文截圖中，她質疑另一人有何證據認定相關帳號為『台北市民真人帳號』，並稱『我說檢舉，你就一定要照做嗎？』，稱檢舉或封鎖是各自選擇。"
+    status: verified
+    observed_at: "2026-12-10T04:39:30.192Z"
+    source_ids: [S006]
+    evidence_summary: "圖片可讀到對『台北市民真人帳號』的反問、關於他人自決檢舉的陳述；同張圖片另有『幫假帳號說話的人』的較強斷言措辭，不宜全篇簡化為純粹疑問。"
+    verification_notes:
+      - "verified 只指影像中出現相關言論，不保證帖文影像未經編修或內容指控屬實。"
+    tags: ["截圖原文", "質疑", "檢舉"]
+  - id: F008
+    statement: "在 Vanessa 相關截圖中，她貼出 missfala1211 的 Instagram 介面顯示『先前的用戶名稱 14』，並以『真正台北人？我是相信不了』表達懷疑。"
+    status: partial
+    observed_at: "2026-12-10T04:39:30.192Z"
+    source_ids: [S007]
+    evidence_summary: "可確認影像呈現『14』這項可查驗線索與 Vanessa 的懷疑措辭，但本次沒有獨立進入 IG 介面核實實際更名計數、帳號身分或所在地。"
+    verification_notes:
+      - "改名次數即使真實，也不能單獨推出是假帳號、非台北市民或網軍；然而它是具體證據入口，不能說 Vanessa 完全沒提出任何材料。"
+    tags: ["帳號更名", "線索", "身分懷疑"]
+  - id: F009
+    statement: "Vanessa 的同張截圖也使用『幫假帳號說話的人』這個較強的身分標籤。"
+    status: verified
+    observed_at: "2026-12-10T04:39:30.192Z"
+    source_ids: [S006]
+    evidence_summary: "影像第二點寫有『看看幫假帳號說話的人po了什麼？』；應區分發出身分懷疑與將對方稱為假帳號兩種不同語力的表述。"
+    tags: ["原話", "指控力度"]
+
 claims:
   - id: C001
     statement: "vanessayang0903 已由事證證明為網軍或假帳號。"
     status: unresolved
-    related_facts: [F001]
-    reasoning_notes: "尚未取得其完整原始貼文、帳號行為資料或可獨立核對的真實身分；不能從本案指控兩方的說法判定。"
+    related_facts: [F001, F008, F009]
+    reasoning_notes: "更名14次的畫面是具體線索且反問真人/台北市民身分可作待證懷疑，但不能由改名次數直接推出假帳號或網軍；原文中『假帳號』一詞屬更強主張仍需額外依據。未獨立核實 IG 更名數據或身分。"
   - id: C002
     statement: "這起 Threads 衝突已構成司法認定的誹謗或 SLAPP 訴訟。"
     status: unresolved
@@ -132,6 +179,23 @@ claims:
     status: unsupported
     related_facts: [F002, F003, F006]
     reasoning_notes: "號召檢舉不等於惡意檢舉；行為是否正當需個別檢查被檢舉言論、檢舉理由與平台規則。因果時間順序亦不足單獨證明指控有據或檢舉正當。先前回文將兩者並列是可質疑的推論跳躍，應明確留存修正。"
+
+  - id: C005
+    statement: "Vanessa 完全無憑無據、沒有提供任何支撐質疑的客觀材料。"
+    status: contradicted
+    contradicts: [F008]
+    related_facts: [F007, F009]
+    reasoning_notes: "截圖顯示她附上 IG 帳號更名次數作為懷疑的依據；足以反駁『完全沒有提出材料』這個絕對說法，但不等於證明她所懷疑的身分結論。圖內較強的『假帳號』標籤仍需獨立查證。"
+  - id: C006
+    statement: "Vanessa 既然提出改名次數，便已證實該帳號不是台北市民、是假帳號或網軍。"
+    status: unsupported
+    related_facts: [F008, F009]
+    reasoning_notes: "IG 用戶名稱改動次數與使用者的戶籍/現居、真人身分、政治動員關係並無必然邏輯連結。這是可檢驗線索但非身分鑑定。"
+  - id: C007
+    statement: "Vanessa 因提出身分懷疑及檢舉主張，就已構成明知不實的惡意造謠。"
+    status: unsupported
+    related_facts: [F007, F008, F009]
+    reasoning_notes: "現有材料顯示疑問與更名截圖，且另有『假帳號』較強稱呼；需核對其完整貼文及指控依據才能評估真假，不能直接從一方否認與檢舉推導明知虛假的主觀要件。"
 
 searches:
   - id: Q001
@@ -150,6 +214,14 @@ searches:
     result: found
     notes: "已核對回覆正文及串文層級；尚未驗證原始指控者 vanessayang0903 所指稱的發文是否具有足夠事證。"
 
+  - id: Q003
+    observed_at: "2026-12-10T04:39:30.192Z"
+    platform: "使用者上傳之兩張影像"
+    query: "Vanessa Yang 原貼文截圖：帳號更名14次、台北市民真人帳號、我說檢舉"
+    scope: "補查原本未逐張讀取的 Johnny K. 貼文兩張附件"
+    result: found
+    notes: "補得可檢核線索，修正『無憑無據』的判斷；尚未直接核對 Instagram 帳號介面或兩方完整發文脈絡。"
+
 promotion:
   cases: []
   comparators: []
@@ -160,3 +232,5 @@ notes:
   - "原始回文草稿（2026-12-10 12:28 先存，12:30 已發布，見 S004/F005）：\n你指控別人「公開引導網民出征、惡意檢舉」，結果你的留言區有人直接貼出對方帳號，號召大家檢舉，你還按讚。\n\n所以你反對的是惡意檢舉，還是只有別人檢舉才叫惡意？\n\n至於引用刑法、民法，要求別人刪文，正好讓我們看到 SLAPP（策略性訴訟打壓公眾參與）所涉及的問題：利用訴訟威脅與法律成本，迫使他人停止發言。\n\n有權提告，不代表有權要求別人閉嘴。\n\n法律是用來保障權利的，不是拿來當禁言令的。"
   - "回文評論應避免宣稱原作者親自號召檢舉、被指控者必然無辜或本案已構成 SLAPP。"
   - "後續回覆（見 S005/F006）：jessieinsh 以先後因果解釋檢舉理由；本次論證修正為：檢舉不當與否須各自核查，不可因雙方都發動檢舉直接定性惡意；因果與反擊動機亦不能取代對『惡意造謠』的證明。"
+  - "2026-12-10 追加兩張原尺寸圖片與 SHA256：Vanessa 曾提出『使用者名稱更改14次』的 IG 介面截圖作為質疑線索。應撤回『她毫無證據』的絕對說法，但並未確認帳號真偽與所在地；同時保存其文中『假帳號』的較強指稱。"
+  - "比較檢舉號召用語：Vanessa 截圖稱『我說檢舉，你就一定要照做嗎？』；jessieinsh 原文為『請大家手動點擊檢舉』。兩者皆涉及檢舉，但具體呼籲強度與行為不同，不宜直接說完全對稱。"
