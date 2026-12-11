@@ -136,6 +136,25 @@ sources:
     notes:
       - "2006年桃園療養院美沙冬替代療法紀錄；清潔針具2005年試辦詳見本庫sessions/2026-10-06-shen-drug-policy/evidence.yaml S002-S006。"
 
+  - id: S013
+    source_type: primary
+    publisher: "立法院"
+    title: "吳玉琴第9屆及第10屆立委公開履歷"
+    url: "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1820"
+    published_at: ""
+    observed_at: "2026-12-11T11:30:00+08:00"
+    retrieval_status: reachable
+    notes: ["第10屆另見https://www.ly.gov.tw/Pages/List.aspx?nodeid=37327；兩屆均為民進黨不分區立委。"]
+  - id: S014
+    source_type: primary
+    publisher: "衛生福利部疾病管制署"
+    title: "2005年清潔針具計畫試辦"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/YLma89aSwEX1RzZobz9VYg?typeid=9"
+    published_at: "2005-11-26"
+    observed_at: "2026-12-11T11:30:00+08:00"
+    retrieval_status: reachable
+    notes: ["2005年起已在臺北市、臺北縣、桃園縣、臺南縣試辦清潔針具措施。"]
+
 facts:
   - id: F001
     statement: "2014沈伯洋在想想論壇主張台灣至少可效仿某些國家，設社區中心提供毒品、乾淨針頭並導入社工機制。"
@@ -188,8 +207,8 @@ facts:
     statement: "吳玉琴曾任民進黨第9、10屆不分區立委；林月琴為民進黨第11屆不分區立委。"
     status: verified
     observed_at: "2026-12-11T11:30:00+08:00"
-    source_ids: [S009]
-    evidence_summary: "立法院公開履歷，含不同屆別網址。"
+    source_ids: [S009, S013]
+    evidence_summary: "立法院公開履歷，分別核對吳玉琴第9、10屆與林月琴第11屆。"
     excerpt: ""
     verification_notes:
       - "個人黨籍不等於整個公會由政黨指揮。"
@@ -217,8 +236,8 @@ facts:
     statement: "台灣2005起已有清潔針具、2006起實施美沙冬療法；兩種措施並非同一實務。"
     status: verified
     observed_at: "2026-12-11T11:30:00+08:00"
-    source_ids: [S012]
-    evidence_summary: "延用2026-10-06-shen-drug-policy證據底稿S002-S006之同期資料。"
+    source_ids: [S012, S014]
+    evidence_summary: "疾管署2005清潔針具試辦及2006美沙冬治療同期公告；亦可對照2026-10-06舊底稿。"
     excerpt: ""
     verification_notes: []
     tags: [減害, 台灣, 政策史]
