@@ -1,0 +1,256 @@
+session:
+  id: "2026-12-11-shih-undercover-media"
+  project: Politics
+  title: "施芊妘臥底與館長上億元錄音指控：新聞敘事及證據層級"
+  started_at: "2026-12-11T11:25:00+08:00"
+  updated_at: "2026-12-11T11:25:00+08:00"
+  status: active
+
+topics:
+  - "媒體事證與認知作戰"
+  - "中國證件與貸款"
+  - "第三人錄音金流指控"
+
+sources:
+  - id: S001
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "2026-12-08 臥底掀統戰黑幕總篇"
+    url: "https://www.mirrormedia.mg/story/20261208soc002"
+    published_at: "2026-12-08T22:28:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+    notes:
+      - "搜尋索引節錄可查；全文開啟工具失敗，未逐段讀完完整報導。報導所載當事人經歷非獨立認定。"
+  - id: S002
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "2026-12-08 第一篇：詐貸原始目的與返台準備檢舉"
+    url: "https://www.mirrormedia.mg/story/20261208soc003"
+    published_at: "2026-12-08T22:28:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S003
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "2026-12-08 第二篇：我有辦中國身分證、聯繫八炯、刻意中斷申辦"
+    url: "https://www.mirrormedia.mg/story/20261208soc004"
+    published_at: "2026-12-08T22:28:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S004
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "2026-12-08 第三篇：關於共諜招募的『她聽說』"
+    url: "https://www.mirrormedia.mg/story/20261208soc005"
+    published_at: "2026-12-08T22:28:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S005
+    source_type: secondary
+    publisher: "鏡週刊"
+    title: "2026-12-08 第四篇：11月中旬交付國安資料"
+    url: "https://www.mirrormedia.mg/story/20261208soc006"
+    published_at: "2026-12-08T22:28:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S006
+    source_type: secondary
+    publisher: "中央社"
+    title: "2024-12-29 八炯紀錄片下集涉及中國身分證及貸款"
+    url: "https://www.cna.com.tw/news/acn/202412290106.aspx"
+    published_at: "2024-12-29"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S007
+    source_type: secondary
+    publisher: "三立新聞（鏡週刊轉載）"
+    title: "2026-12-09 14:09 館長一、兩億錄音指控報導"
+    url: "https://www.mirrormedia.mg/external/setn_1952376"
+    published_at: "2026-12-09T14:09:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S008
+    source_type: secondary
+    publisher: "Newtalk"
+    title: "2026-12-10 施先提台灣網紅，中間人接話點名館長"
+    url: "https://newtalk.tw/news/view/2026-12-10/1076222"
+    published_at: "2026-12-10T11:26:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+    notes:
+      - "是轉述，未鑑識原始完整未剪輯錄音，不能據此證明館長真實收款。"
+  - id: S009
+    source_type: primary
+    publisher: "鏡新聞 Facebook 及圖卡"
+    title: "2026-12-10 臥底中國2年、館長國家政策賺一兩億圖卡"
+    url: "https://www.facebook.com/mnewstw/posts/1559023062989407"
+    published_at: "2026-12-10T07:37:00Z"
+    observed_at: "2026-12-11T03:09:54.288Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供 1080x1080 WebP，137542 bytes；SHA256 83422582282c0ab19280ae65f3bb902261c14c8cdd14e33f1a8eb548dc6cb71c。"
+      - "原圖 bytes 保留於本次對話與交付 ZIP，沒有上傳到 politics-db 或 R2。"
+  - id: S010
+    source_type: secondary
+    publisher: "中央社"
+    title: "2026-12-10 梁文傑公布2025年以來132人因四類中國證件失台灣身分"
+    url: "https://www.cna.com.tw/news/acn/202612100287.aspx"
+    published_at: "2026-12-10T18:19:00+08:00"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S011
+    source_type: secondary
+    publisher: "中央社"
+    title: "2026-12-09 陸委會稱已移請查處辦證貸款情訊"
+    url: "https://www.cna.com.tw/news/acn/202612090287.aspx"
+    published_at: "2026-12-09"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+  - id: S012
+    source_type: secondary
+    publisher: "NOWnews"
+    title: "2026-12-10 館長否認上億元等指控"
+    url: "https://www.nownews.com/amp/news/6899812"
+    published_at: "2026-12-10"
+    observed_at: "2026-12-11"
+    retrieval_status: reachable
+
+facts:
+  - id: F001
+    statement: "鏡週刊報導施芊妘最初赴中目的為詐貸，後來才聯繫八炯決定臥底。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S001, S002, S003]
+    evidence_summary: "verified 僅指媒體如此引述當事人；非刑事詐欺成立或後續臥底真實的獨立認定。"
+  - id: F002
+    statement: "鏡週刊第二篇既引述私訊『我有辦中國身分證』，也稱她避免真的領到居民身分證。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S003]
+    evidence_summary: "『有辦』可能指申辦而非已取得；具體核發進度未獨立確認。"
+  - id: F003
+    statement: "2024年12月28日八炯紀錄片下集已公開中國身分證與貸款議題。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S006]
+    evidence_summary: "中央社 2024-12-29 同期報導確認；不能把2026年底人物報導當成議題首曝。"
+  - id: F004
+    statement: "鏡週刊第三篇將被吸收為共諜的一項關鍵機制歸於『她聽說』。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S004]
+    evidence_summary: "這是傳聞引述；沒有從該句取得被吸收者身分、具體案件或司法認定。"
+  - id: F005
+    statement: "鏡週刊不同篇對11月資料帶回及交國安的時間與完成狀態使用不同描述。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S002, S005]
+    evidence_summary: "一篇用上月底準備檢舉，另篇用中旬交國安；可能是不同批次，不能未查便斷定造假。"
+  - id: F006
+    statement: "館長上億元第三人錄音指控在12月9日下午即有媒體報導，同晚紀錄片才公開。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S007]
+    evidence_summary: "三立轉載稿發布於14:09，文中寫當晚影片公開；是傳播次序，非內部協調證據。"
+  - id: F007
+    statement: "媒體轉述錄音中施芊妘先提到台灣網紅，第三人接話點名館長聲稱一兩億。"
+    status: partial
+    observed_at: "2026-12-11"
+    source_ids: [S007, S008]
+    evidence_summary: "二手轉述可查，未核對未剪輯原始音檔及實際金流。"
+  - id: F008
+    statement: "鏡新聞圖卡將兩年臥底、統戰貸款及館長上億元指控在同張大字新聞圖卡呈現。"
+    status: verified
+    observed_at: "2026-12-11T03:09:54.288Z"
+    source_ids: [S009]
+    evidence_summary: "使用者提供原尺寸圖卡可直接閱讀；圖卡本身不是收款證明。"
+  - id: F009
+    statement: "梁文傑公布132人因四類中國證件失去台灣身分的行政統計。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S010]
+    evidence_summary: "僅驗證官員發表此統計說法，未核逐件處分；沒有資料證明132人與本案有關。"
+  - id: F010
+    statement: "陸委會12月9日說已將相關情訊移請相關機關查處。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S011]
+    evidence_summary: "政府說移請查處，不等於共諜犯罪已獲獨立證明。"
+  - id: F011
+    statement: "館長公開否認相關上億元中國金流指控。"
+    status: verified
+    observed_at: "2026-12-11"
+    source_ids: [S012]
+    evidence_summary: "由媒體紀錄否認，並非反向證明金流必定不存在。"
+
+claims:
+  - id: C001
+    statement: "私訊『我有辦中國身分證』足以確定她已領證並喪失台灣身分。"
+    status: unsupported
+    related_facts: [F002, F009]
+    reasoning_notes: "申辦不必然等於領證；需核對申辦、核發、戶政資料，132人統計無法取代個案紀錄。"
+  - id: C002
+    statement: "施芊妘原始詐貸目的足以直接證明她之後臥底蒐證全部虛假。"
+    status: unsupported
+    related_facts: [F001, F002]
+    reasoning_notes: "前後動機及行為各須查證；後來的揭弊敘事不能追溯合法化原始詐貸目的，但也不能從原始目的推論後來全部造假。"
+  - id: C003
+    statement: "館長已被證實收受中國一至二億元及配合國家政策。"
+    status: unresolved
+    related_facts: [F006, F007, F011]
+    reasoning_notes: "第三人聲稱與已驗證的收款人、付款人、幣別、時間、合約及銀行紀錄不同；目前沒有獨立金流。"
+  - id: C004
+    statement: "公開證件被稱作真件，所以已證明申辦人從事共諜或介選。"
+    status: unsupported
+    related_facts: [F004]
+    reasoning_notes: "物件真假與具體犯罪屬不同命題，關鍵共諜機制來源仍含『她聽說』。"
+  - id: C005
+    statement: "鏡新聞圖卡將多層轉述合成確定性敘事，造成不同證據層級難以辨認。"
+    status: supported
+    supports: [F004, F007, F008]
+    reasoning_notes: "可由公開媒體文字與編排推論其傳播功能，不能由此推定有具體政黨指令或金流。"
+  - id: C006
+    statement: "媒體傳播及政府回應同時出現，已證明事前協同的政治認知作戰。"
+    status: unsupported
+    related_facts: [F006, F008, F010]
+    reasoning_notes: "時序和政治效果值得查，但不足證明具體事前串通、收錢或指示。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-11"
+    platform: "public web search index"
+    query: "site:mirrormedia.mg/story/20261208soc 施芊妘 我有辦中國身分證 她聽說"
+    scope: "鏡週刊系列報導與相互差異的申辦、交付說法"
+    result: partial
+    notes: "來源搜尋節錄可讀，web全文 open 回傳 internal error；未宣稱已取得所有完整原文及原始錄音。"
+  - id: Q002
+    observed_at: "2026-12-11"
+    platform: "public web search index"
+    query: "2024 12 八炯 林金城 中國身分證 貸款"
+    scope: "2024年12月底同期報導"
+    result: found
+    notes: "找到2024-12-29中央社；舊題目已有公開基礎。"
+  - id: Q003
+    observed_at: "2026-12-11"
+    platform: "public web search index"
+    query: "2026 12 9 館長 1 2億 福建中間人 施芊妘"
+    scope: "錄音二手報導、影片時序與否認"
+    result: partial
+    notes: "尚未取得原始未剪輯錄音、收款證明或合同。"
+  - id: Q004
+    observed_at: "2026-12-11T03:09:54.288Z"
+    platform: "使用者提交圖卡和Facebook deterministic capture"
+    query: "https://www.facebook.com/mnewstw/posts/1559023062989407"
+    scope: "鏡新聞圖卡文字、畫面、來源與SHA256"
+    result: found
+    notes: "圖卡位元組由本次附件保存，repo只記雜湊；不可推論圖卡主張都已核實。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "found 不等於 proven；政府公告證明政府如此宣稱，不因此提升到原始物證。"
+  - "媒體圖卡保存原始擷取的指紋與來源；不是政治動機、金流、犯罪的直接證據。"
