@@ -1,0 +1,296 @@
+{
+  "session": {
+    "id": "2026-12-12-shen-po-yang-hk-report-response",
+    "project": "Politics",
+    "title": "沈伯洋對黃國昌赴港《鏡報》爆料的公開轉述及事後澄清：2025貼文與2026聲明對照",
+    "started_at": "2026-12-12T12:40:48+08:00",
+    "updated_at": "2026-12-12T12:40:48+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "沈伯洋",
+    "黃國昌",
+    "鏡報",
+    "香港",
+    "公開傳播",
+    "查證責任",
+    "政治評論",
+    "民事判決",
+    "言行一致性"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "沈伯洋 Facebook",
+      "title": "2025-10-31 沈伯洋貼文：黃國昌被爆料之前曾去香港；國安法案遭阻擋",
+      "url": "https://www.facebook.com/pumashen/posts/10173116121970654",
+      "published_at": "2025-10-31",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "本次未能直接抓取Facebook原貼文；由S002及S003新聞轉錄核對其文字與發文日期。",
+        "原文使用『黃國昌被爆料』，未明示自己有獨立查證赴港事實。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "secondary",
+      "publisher": "壹蘋新聞網",
+      "title": "要沈伯洋為抹黑道歉 黃國昌：這種人選北市長「笑死台灣的悲哀」",
+      "url": "https://news.nextapple.com/politics/20260704/D7D0298D7A2138B0DBE23E42EF0713EF",
+      "published_at": "2026-07-04",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "記載沈伯洋2025-10-31 Facebook 發文原句與政治脈絡。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "沈伯洋台北市長競選總部",
+      "title": "【闢謠】喊話驗證報導真實性 沈伯洋遭黃國昌抹黑散播假消息",
+      "url": "https://puma.taipei/fact-checks/fact-check-15",
+      "published_at": "2026-07-04",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "頁面標示2026-09-01 18:22最後更新；記載『沈伯洋從未主動流傳此說法』與受訪要求驗證說法。",
+        "官方競選網站為當事人立場的第一手資料，不等於其否認已獲獨立證明。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "secondary",
+      "publisher": "太報",
+      "title": "遭黃國昌批配合鏡報造謠 沈伯洋澄清：有明確表態應查證",
+      "url": "https://www.taisounds.com/news/content/71/265787",
+      "published_at": "2026-07-04",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導沈伯洋面對媒體時提醒仍須驗證報導真實性。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "臺灣臺北地方法院（判決全文由法律人轉載）",
+      "title": "114年度訴字第6971號損害賠償等民事一審判決",
+      "url": "https://lawplayer.com/judgment/TPDV,114,%E8%A8%B4,6971,20260703,1_43ea7d5e70f19b5526f93883447cde0685d58390",
+      "published_at": "2026-07-03",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "判決正文為一審，非最終確定判決；判決原文可供後續逐項核對證據及入出境紀錄。",
+        "本次確認判決頁存在；細部證據引用請回到判決原文逐段核對。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "聯合新聞網",
+      "title": "嗆沈伯洋跟風造謠 黃國昌把話送還：選北市長 笑死 台灣的悲哀",
+      "url": "https://udn.com/news/story/124652/9606291",
+      "published_at": "2026-07-04",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "交叉核對黃國昌提出的批評與競辦『沒有主動散布』回應。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "沈伯洋於2025-10-31在個人Facebook主動發布提及黃國昌被爆料去香港的文字，並與其立委赴中港澳報備法案遭阻擋的批評連寫。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "source_ids": [
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "可從壹蘋轉錄辨識原始貼文、日期及脈絡；是否「主動發文」與是否曾自行查證為不同問題。",
+      "excerpt": "黃國昌被爆料，之前自己有在去香港。",
+      "verification_notes": [
+        "原Facebook連結已知但本次無法直接擷取，經二手新聞轉錄確認。",
+        "沒有證明沈伯洋本人斷言自己查證黃赴港。"
+      ],
+      "tags": [
+        "公開貼文",
+        "傳播"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "沈伯洋競選團隊在2026-07-04闢謠頁明文表示『沈伯洋從未主動流傳此說法』，並引用受訪要求查證的內容。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "source_ids": [
+        "S003",
+        "S004"
+      ],
+      "evidence_summary": "競選網站明文否認主動流傳，並以媒體詢問時的查證提醒為核心說明。",
+      "excerpt": "沈伯洋從未主動流傳此說法",
+      "verification_notes": [
+        "此為當事人自我澄清，須與2025 Facebook實際貼文對照。"
+      ],
+      "tags": [
+        "澄清",
+        "言行對照"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "2026-07-04報導及競辦澄清載沈伯洋於受訪時曾表示應驗證赴港爆料的真實性。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "source_ids": [
+        "S003",
+        "S004"
+      ],
+      "evidence_summary": "此有利於沈的資料應保留；受訪要求查證與另行公開貼文並不互斥。",
+      "verification_notes": [
+        "現有主要來源為競辦片段及新聞引用，未在本次另行逐字核對完整受訪影片。"
+      ],
+      "tags": [
+        "要求查證",
+        "反證"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "臺北地方法院2026-07-03就《鏡報》黃國昌赴港報導作出民事一審判決，判該媒體及相關責任人敗訴並移除報導及賠償。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "source_ids": [
+        "S005",
+        "S004",
+        "S006"
+      ],
+      "evidence_summary": "存在114年度訴字第6971號民事判決；各方新聞報導賠償10萬元，需以判決正文確認細節。",
+      "verification_notes": [
+        "不得將一審判決說成確定判決。",
+        "判決所涉『黃國昌赴港』不等於同年另一件『高翬出資凱思』案件。"
+      ],
+      "tags": [
+        "判決",
+        "案件區分"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "公開論述中同時存在沈伯洋自行發布Facebook轉述與團隊的『從未主動流傳』澄清。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "source_ids": [
+        "S002",
+        "S003"
+      ],
+      "evidence_summary": "兩個公開紀錄可直接對照，至少反映澄清未完整說明已發布的貼文。",
+      "verification_notes": [
+        "『主動流傳』涵義可能被團隊限縮為主動散播確定性指控；其文字仍值得追問此限縮與FB行為是否一致。"
+      ],
+      "tags": [
+        "前後言行",
+        "澄清範圍"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "沈伯洋曾在個人Facebook主動轉述未獨立證實的黃國昌赴港爆料，並將其納入政治批評。",
+      "status": "supported",
+      "supports": [
+        "F001"
+      ],
+      "reasoning_notes": "以公開貼文本身為範圍，不需假定其事前與媒體協調。"
+    },
+    {
+      "id": "C002",
+      "statement": "競辦『從未主動流傳此說法』可在不交代2025 Facebook貼文情況下完整描述沈的行為。",
+      "status": "contradicted",
+      "contradicts": [
+        "F001",
+        "F005"
+      ],
+      "related_facts": [
+        "F002",
+        "F003"
+      ],
+      "reasoning_notes": "在一般語義『主動流傳』包含自行發布轉述時，明顯不完整；須區分直接斷言與轉述及是否刻意忽略。"
+    },
+    {
+      "id": "C003",
+      "statement": "沈伯洋在2025年發文時即明知原爆料不實。",
+      "status": "unresolved",
+      "related_facts": [
+        "F001",
+        "F003"
+      ],
+      "reasoning_notes": "現有發文、提醒查證及後來判決不能直接證明其當時主觀知悉，需其他外部事證。"
+    },
+    {
+      "id": "C004",
+      "statement": "沈伯洋與《鏡報》曾事先協調相關爆料。",
+      "status": "unresolved",
+      "related_facts": [
+        "F001"
+      ],
+      "reasoning_notes": "現有資料無可驗證的事前聯繫紀錄；這不妨礙就公開傳播責任進行評估。"
+    },
+    {
+      "id": "C005",
+      "statement": "競選團隊事後回應可合理被質疑選擇性呈現受訪查證片段、淡化個人社群傳播責任。",
+      "status": "supported",
+      "supports": [
+        "F001",
+        "F002",
+        "F003",
+        "F005"
+      ],
+      "reasoning_notes": "屬依公開內容與論證功能的合理評價，而不是宣稱已證明內心惡意或有事前串通。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "platform": "GitHub politics-db",
+      "query": "凱思",
+      "scope": "repo lichih/politics-db code search default branch",
+      "result": "not_found",
+      "notes": "本次檢索未返回結果；不能解讀為庫內絕無相關案件。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "platform": "web",
+      "query": "沈伯洋 2025 10 31 黃國昌 香港 647 次 + 2026 7 4 從未主動流傳",
+      "scope": "公開網頁與相關新聞",
+      "result": "found",
+      "notes": "取得壹蘋2026-07-04對2025-10-31原帖的轉錄及競辦闢謠原文。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-12T12:40:48+08:00",
+      "platform": "web",
+      "query": "Facebook https://www.facebook.com/pumashen/posts/10173116121970654",
+      "scope": "Facebook單則貼文",
+      "result": "partial",
+      "notes": "網站限制無法直接讀取，仍保留已知永久連結與二手轉錄。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "研究對象為『赴港《鏡報》爆料』，不得混為2026-12-11鏡週刊『高翬出資凱思』民事判決。",
+    "分清發表已知行為、推論之政治效果與具體外部事實（明知不實、事先串通）。",
+    "競辦官方澄清為當事人言論證據，不能以官方身分提高其事實主張權重。"
+  ]
+}
