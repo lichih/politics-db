@@ -1,0 +1,554 @@
+{
+  "session": {
+    "id": "2026-12-12-media-politicians-prosecutors-public-narrative",
+    "project": "Politics",
+    "title": "媒體、政治人物及檢調的未審先判敘事與問責落差：凱思、赴港與周曉芸案比較",
+    "started_at": "2026-12-12T12:46:54+08:00",
+    "updated_at": "2026-12-12T12:46:54+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "媒體與司法",
+    "敘事擴散",
+    "司法新聞稿",
+    "未審先判",
+    "無罪推定",
+    "偵查不公開",
+    "舉證責任",
+    "公權力問責",
+    "黃國昌",
+    "高翬",
+    "王義川",
+    "沈伯洋",
+    "周曉芸",
+    "柯昱安",
+    "比較研究"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "稱黃國昌小姨子為凱思國際金主 鏡週刊挨告判賠20萬加刪報導",
+      "url": "https://udn.com/news/story/7315/9935066",
+      "published_at": "2026-12-11",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導詳述2025-10-21鏡週刊百萬元指控及2026-12-11民事一審判賠20萬與移除報導。",
+        "法院認定登記90萬、10萬及現金存入不能證明高翬／耘力出資，原報導查證不足。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "三立《新台派上線》官方YouTube",
+      "title": "黃國昌小姨子高翬注資100萬成立凱思？是收賄？王義川稱：像SOGO案！",
+      "url": "https://www.youtube.com/watch?v=dzdMFwxiYFs",
+      "published_at": "2025-10-21",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "官方節目影片與標題確認媒體將高翬出資、王義川SOGO案類比與收賄疑慮連結。",
+        "尚未逐字聽錄完整節目；節目標題只能證明節目對外呈現，不等同於每一句都是王義川逐字原話。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "secondary",
+      "publisher": "台灣放送",
+      "title": "國會速報／沈伯洋（轉載2025-10-31 Facebook貼文）",
+      "url": "https://www.telltaiwan.org/17881",
+      "published_at": "2025-10-31",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "轉錄沈伯洋個人Facebook貼文，原文先說法案遭擋、再說『黃國昌被爆料，之前自己有在去香港』，最後批評台灣悲哀。",
+        "原始Facebook貼文見S004，現未直接擷取。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "沈伯洋Facebook",
+      "title": "2025-10-31沈伯洋個人貼文（原始連結）",
+      "url": "https://www.facebook.com/pumashen/posts/10173116121970654",
+      "published_at": "2025-10-31",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "直接頁面未能獨立抓取；交叉核對S003及既有politics-db同案session。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "primary",
+      "publisher": "沈伯洋台北市長競選總部",
+      "title": "喊話驗證報導真實性 沈伯洋遭黃國昌抹黑散播假消息",
+      "url": "https://puma.taipei/fact-checks/fact-check-15",
+      "published_at": "2026-07-04",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "競辦明文聲稱『沈伯洋從未主動流傳此說法』，並以受訪有提醒查證回應批評。",
+        "競辦聲明屬當事人主張，不等於對原貼文的客觀反證。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "台灣在場",
+      "title": "黃國昌赴港報導案：一審命鏡報下架、上訴待補正",
+      "url": "https://taiwanonrecord.com/cases/huang-kuo-chang-hong-kong-report",
+      "published_at": "2026-07-03",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "整理2026-07-03臺北地院《鏡報》赴港報導民事一審判賠10萬、移除報導與法院對出入境紀錄的認定。",
+        "判決程序與高翬百萬元案不同；不將刑民事一審當最終確定。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "primary",
+      "publisher": "周曉芸Facebook（使用者提供擷取）",
+      "title": "周曉芸2026-12-12澄清牛棚、柯昱安與檢察署資訊揭露差異",
+      "url": "https://www.facebook.com/miss.chou0308/posts/pfbid0qSLK3obAWuYLb9nn98n8HGZNbbf6r2UG6yXoDnRqFMQspLw4CndMiS9RfLV9aBg5l",
+      "published_at": "2026-12-12",
+      "observed_at": "2026-12-12T12:40:10+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "依用戶提供YAML之captured_at 2026-12-12T04:40:10.022Z及貼文文字存記，非獨立Facebook頁面驗證。",
+        "周稱不認識柯昱安、正常商業合作、未收中資，並質疑檢署給特定媒體起訴書『新聞資料』及未審先判。這些屬當事人可查核主張，不能自動當成已證實。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "primary",
+      "publisher": "臺灣新北地方檢察署",
+      "title": "新聞稿索引：2026-11-20桃園市某議員候選人涉反滲透法偵結起訴",
+      "url": "https://www.pcc.moj.gov.tw/293833/293987/293989/",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "官網索引可確認2026-11-20確有偵結起訴新聞稿。",
+        "官網新聞稿是機關發布主張的證據，非所述犯罪事實已由法院認定。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "primary",
+      "publisher": "臺灣新北地方檢察署",
+      "title": "2026-11-20偵結起訴新聞稿原始PDF（10頁）",
+      "url": "https://www.pcc.moj.gov.tw/media/461398/115-11-20%E6%96%B0%E5%8C%97%E6%AA%A2%E5%81%B5%E8%BE%A6%E6%A1%83%E5%9C%92%E5%B8%82%E6%9F%90%E8%AD%B0%E5%93%A1%E5%80%99%E9%81%B8%E4%BA%BA%E6%B6%89%E9%81%95%E5%8F%8D%E5%8F%8D%E6%BB%B2%E9%80%8F%E6%B3%95%E7%AD%89%E6%A1%88%E4%BB%B6%E5%81%B5%E7%B5%90%E8%B5%B7%E8%A8%B4%E6%96%B0%E8%81%9E%E7%A8%BF.pdf",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "原始PDF可由第三方專題找到連結，但本次web工具無法開啟原檔，因此尚未逐頁作PDF截圖檢查。",
+        "勿把二手摘要稱為已獨立審閱原PDF。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "secondary",
+      "publisher": "中國威脅報告",
+      "title": "政黨、黑幫、中國：民眾黨周曉芸《反滲透法》起訴案的接觸過程與人物誌",
+      "url": "https://cnthreats.report/zh-hant/blog/articles/18741",
+      "published_at": "2026-11-21",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "根據新北檢十頁起訴新聞稿製作逐頁摘要與資料來源；2026-11-20周曉芸稱尚未取得起訴書。",
+        "內容屬二手整理；即使保留頁碼也不表示檢方指控已經獲法院證實。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "桃園市議員候選人周曉芸涉反滲透法、背信遭訴",
+      "url": "https://udn.com/vote2026/story/7321/9891708",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "記錄媒體同日廣泛轉述新北檢起訴指控：金流、網軍、個資、公司資金等。",
+        "這些是檢方單方起訴內容。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "primary",
+      "publisher": "法務部主管法規查詢系統",
+      "title": "偵查不公開作業辦法（第9條及第11條）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010028",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "偵查中不得公開宣稱被告有罪或預斷審判結果，並有違規處理機制。",
+        "起訴後偵查終結，不能未經論證將偵查中禁止事項直接等同起訴新聞稿違法。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "全國法規資料庫",
+      "title": "國家賠償法第13條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0020004",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "審判或追訴職務公務員因執行相關職務侵害權利，於該規範範圍內須職務犯罪判決有罪確定。",
+        "是否涵蓋特定檢方對外新聞發布需個案分析；不能概括寫成檢方無法被追究。"
+      ]
+    },
+    {
+      "id": "S014",
+      "source_type": "primary",
+      "publisher": "法務部主管法規查詢系統",
+      "title": "檢察機關書類公開應行注意事項",
+      "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL089359&LawNo=4",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "規範起訴書於第一審裁判書公開後公開的通常程序。",
+        "起訴時發布新聞稿與公開完整起訴書是不同性質；媒體引用『起訴書』需另查是否取得書類原件。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "《鏡週刊》2025-10-21指高翬／耘力出資凱思百萬元；2026-12-11臺北地院民事一審認定證據不足以證明該資金來源，判賠20萬元並移除報導。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "已公開的判決報導同時列出原始指控與法院查證不足理由。",
+      "verification_notes": [
+        "判決一審、可上訴；法院否定的是該特定出資證據，不代表其他凱思爭議一概不實。"
+      ],
+      "tags": [
+        "凱思",
+        "高翬",
+        "未查證報導"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "三立2025-10-21《新台派上線》節目標題將高翬出資百萬元、王義川SOGO案類比與收賄疑問組合成對外敘事。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S002"
+      ],
+      "evidence_summary": "官方上傳影片標題可核對該敘事並存，顯示媒體與評論擴張；王義川實際逐字發言未完全核對。",
+      "verification_notes": [
+        "影片節目標題與嘉賓原話不必然一致。"
+      ],
+      "tags": [
+        "政治人物",
+        "媒體擴散"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "沈伯洋2025-10-31自行在個人Facebook發文轉述黃國昌被爆料曾赴港，並與其法案遭阻擋批評併置；2026-07競辦對外稱『從未主動流傳此說法』。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S003",
+        "S004",
+        "S005"
+      ],
+      "evidence_summary": "轉載原貼文與競辦原文形成可核對的前後對照；可見2026澄清未完整處理個人Facebook主動轉述。",
+      "verification_notes": [
+        "競辦亦提供受訪時曾要求查證的有利材料；不應略去。",
+        "既有個案完整紀錄見sessions/2026-12-12-shen-po-yang-hk-report-response/evidence.yaml。"
+      ],
+      "tags": [
+        "沈伯洋",
+        "赴港案",
+        "事後澄清"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "臺北地院2026-07-03就《鏡報》黃國昌赴港爆料民事一審判賠10萬元並命移除相關報導，與高翬百萬元出資報導為不同案件。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S006"
+      ],
+      "evidence_summary": "公開判決整理明確案件時間與責任；兩案不可混同。",
+      "verification_notes": [
+        "需追蹤是否上訴與終局結果。"
+      ],
+      "tags": [
+        "鏡報",
+        "判決",
+        "案件區分"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "新北地檢署官網2026-11-20刊出周曉芸涉反滲透法等案的偵結起訴新聞稿，第三方專題收有十頁稿件與逐頁摘要。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S008",
+        "S009",
+        "S010"
+      ],
+      "evidence_summary": "機關發布主張並藉媒體公開傳播，是可確定的訊息發布鏈；新聞稿被報導不等於法院認定犯罪成立。",
+      "verification_notes": [
+        "此時為偵查終結起訴，與偵查中非法洩密的法律判斷不同。",
+        "原始PDF未由本次工具逐頁直接開啟。"
+      ],
+      "tags": [
+        "新北檢",
+        "官方發布",
+        "起訴"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "2026-11-20已有媒體大量報導新北檢對周曉芸的具體起訴指控，周同日對媒體表示當時尚未拿到起訴書。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S010",
+        "S011"
+      ],
+      "evidence_summary": "起訴與新聞稿傳播先於當事人完整回應的時間差有可核對的公開記載。",
+      "verification_notes": [
+        "媒體得知『新聞稿內容』不等於已證明其優先取得完整起訴書。",
+        "周尚未收到起訴書為當事人自述，仍須送達時點及相關資料核對。"
+      ],
+      "tags": [
+        "資訊不對稱",
+        "程序公平"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "周曉芸2026-12-12個人貼文否認認識柯昱安及收受中資，並質疑新北檢將起訴書『新聞資料』提供特定媒體、以起訴內容進行輿論公審。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S007"
+      ],
+      "evidence_summary": "用戶提供完整YAML擷取，確有上述聲明；該聲明是她的主張而非已獨立證明的洩密事實。",
+      "verification_notes": [
+        "直接社群原頁尚未讀取；其起訴書外流指控待核對對象、版本、發送紀錄。",
+        "企業開發票、付款與個別負責人明知中資或犯罪參與是不同命題。"
+      ],
+      "tags": [
+        "當事人回應",
+        "洩密疑義"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "《偵查不公開作業辦法》明文規範偵查中公開資訊，禁止偵查中宣稱被告有罪或預斷審判，並設違反處理程序。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S012"
+      ],
+      "evidence_summary": "法規規範的是調查階段及相關司法機關人員；不起訴／起訴後的公開問題應按程序時點另判斷。",
+      "verification_notes": [
+        "發布新聞稿本身不因與起訴同日就自動構成違法。"
+      ],
+      "tags": [
+        "法律基準",
+        "偵查不公開"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "國家賠償法第13條針對審判及追訴職務侵權設定職務犯罪有罪確定的特別門檻。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S013"
+      ],
+      "evidence_summary": "法條支持司法追訴活動與一般公務員侵權賠償門檻不同的制度比較。",
+      "verification_notes": [
+        "不可直接推論所有檢察署新聞發布行為都適用第13條；仍有其他民刑事、行政、評鑑處理機制。"
+      ],
+      "tags": [
+        "司法責任",
+        "國賠門檻"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "《檢察機關書類公開應行注意事項》以一審裁判書公開後公開起訴書為通常規則；起訴新聞稿與完整起訴書的提供應分別查證。",
+      "status": "verified",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "source_ids": [
+        "S014"
+      ],
+      "evidence_summary": "用以界定「官方發布起訴新聞稿」與「提前提供完整起訴書」兩種不同資訊流。",
+      "verification_notes": [
+        "不得僅憑新聞直接使用起訴書字樣推論檢方違規提供書類。"
+      ],
+      "tags": [
+        "公開制度",
+        "新聞稿",
+        "起訴書"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "三案均有尚未經終局法院認定的指控先透過新聞、政治評論或機關新聞稿形成公共敘事的可比較傳播結構。",
+      "status": "supported",
+      "supports": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F006"
+      ],
+      "reasoning_notes": "共同性在『指控如何取得公眾可見度』，不在於各案指控真偽或事實階段相同；檢方已起訴與媒體未查證爆料不可直接視為證據品質相同。"
+    },
+    {
+      "id": "C002",
+      "statement": "公權力機關掌握調查權、原始證據與資訊發布權時，相比一般媒體與評論者具有特定資訊優勢，對選擇性揭露及公開必要性需要更高的可問責性。",
+      "status": "supported",
+      "supports": [
+        "F005",
+        "F006",
+        "F008",
+        "F010"
+      ],
+      "reasoning_notes": "屬權責與資訊結構分析，不預設某機關必然洩密或捏造。司法權威不能自動提升其具體指控的證據權重。"
+    },
+    {
+      "id": "C003",
+      "statement": "周曉芸案已證實新北檢將起訴書全文或偵查秘密違法洩漏給特定媒體。",
+      "status": "unresolved",
+      "related_facts": [
+        "F005",
+        "F006",
+        "F007",
+        "F010"
+      ],
+      "reasoning_notes": "已核實十頁新聞稿發布與媒體報導，尚未核實完整起訴書是否被特定媒體提前獲取、何時誰提供與法律適用。"
+    },
+    {
+      "id": "C004",
+      "statement": "媒體、特定政治人物與檢調在上述案件存在事前串通或共同操作政治案件的固定組織。",
+      "status": "unresolved",
+      "related_facts": [
+        "F001",
+        "F002",
+        "F003",
+        "F005"
+      ],
+      "reasoning_notes": "共同傳播樣態與時間先後不足單獨證明具體事前聯繫／指示；應持續找通訊、交稿、發布時序及利益關係，而非因尚無直接證據取消公開言行的評價。"
+    },
+    {
+      "id": "C005",
+      "statement": "沈伯洋競辦後來以『未主動流傳』及受訪曾要求查證回應，足以消除他本人曾自行發布Facebook轉述的責任問題。",
+      "status": "contradicted",
+      "contradicts": [
+        "F003"
+      ],
+      "reasoning_notes": "受訪提醒查證與自主發布貼文可同時存在，政治評論目的可依公開內容討論，無需預先證明媒體串通。"
+    },
+    {
+      "id": "C006",
+      "statement": "司法機關對外公開案件資訊即依法完全免責，不能被告發、懲戒或要求賠償。",
+      "status": "contradicted",
+      "contradicts": [
+        "F008",
+        "F009"
+      ],
+      "reasoning_notes": "現行制度有規範與處理路徑；但第13條對特定追訴職務有更高國賠門檻，程序與個案適用仍應具體比較。"
+    },
+    {
+      "id": "C007",
+      "statement": "跨案研究的核心應優先比較『證據可見性、發布時點、查證門檻、後續更正、受害救濟』，而非僅比較表面上誰遭控訴。",
+      "status": "supported",
+      "supports": [
+        "F001",
+        "F003",
+        "F005",
+        "F006",
+        "F009",
+        "F010"
+      ],
+      "reasoning_notes": "比較研究方法論：逐案分別建立原始主張→媒體轉述→政治運用→更正/判決→問責記錄，特別檢視檢調權力與人民資訊不對稱。"
+    },
+    {
+      "id": "C008",
+      "statement": "周曉芸涉反滲透法的起訴內容已經由法院認定為真實。",
+      "status": "unsupported",
+      "related_facts": [
+        "F005",
+        "F006",
+        "F007"
+      ],
+      "reasoning_notes": "本次僅確認新北檢起訴與其新聞稿的存在，並無法院判決認定相關犯罪事實；不得將檢察官說法作為獨立定罪證據。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "platform": "GitHub politics-db",
+      "query": "沈伯洋／周曉芸／鏡週刊／司法新聞稿",
+      "scope": "linked github code search + known prior session",
+      "result": "partial",
+      "notes": "GitHub全域程式碼搜尋未回傳相關檔，但直接讀取已知 sessions/2026-12-12-shen-po-yang-hk-report-response/evidence.yaml 成功；搜尋未回傳不可當不存在。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "platform": "web",
+      "query": "2026-11-20 新北檢 周曉芸 起訴 新聞稿",
+      "scope": "檢方官網索引及第三方全文頁碼摘要",
+      "result": "found",
+      "notes": "找到官網新聞稿列表、原PDF連結及十頁逐頁摘要；PDF原檔於web工具受阻未逐頁核對。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "platform": "web",
+      "query": "周曉芸 12/12 檢方 提供特定媒體 起訴書",
+      "scope": "公開頁面與使用者提供Facebook YAML",
+      "result": "partial",
+      "notes": "找到本人聲明及起訴報導，未找到能確認『特定媒體比當事人優先獲完整起訴書』的可公開驗證物件。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-12T12:46:54+08:00",
+      "platform": "web",
+      "query": "王義川 2025/10/21 凱思 SOGO 高翬 三立",
+      "scope": "三立官方節目影片",
+      "result": "found",
+      "notes": "可確認節目標題，但需逐字聽錄再將所有指控歸因王義川本人。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "跨案比較的目的：用相同標準核對媒體、政治人物、檢察署傳播未經法院認定之指控，分析資訊權力不對稱與事後責任；比較非等同全部案例的證據品質或違法性。",
+    "個案A：鏡週刊高翬百萬元案；個案B：鏡報赴港／沈伯洋公開貼文；個案C：周曉芸案起訴新聞稿及其2026-12-12聲明；王義川的2025-10-21節目為A的擴散研究線索。",
+    "司法新聞稿能證明機關主張，不足以獨立證明起訴內容真實；法院判決有其審理證據，但一審結果亦不等於確定。",
+    "下次研究優先取得：新北檢原十頁PDF可讀版並逐頁比對、2026-11-20新聞發送時程／媒體收到材料種類、起訴書送達時間、原始媒體標題修訂與更正、王義川節目逐字稿。",
+    "高翬金流與黃國昌赴港是兩個獨立敗訴新聞案，不得將不同事件的判決混合成單一判決。",
+    "參考既有獨立證據檔：sessions/2026-12-12-shen-po-yang-hk-report-response/evidence.yaml（PR #303）。"
+  ]
+}
