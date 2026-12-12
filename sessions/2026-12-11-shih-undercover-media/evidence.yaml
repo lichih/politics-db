@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "施芊妘臥底與館長上億元錄音指控：新聞敘事及證據層級"
   started_at: "2026-12-11T11:25:00+08:00"
-  updated_at: "2026-12-11T11:25:00+08:00"
+  updated_at: "2026-12-12T14:36:00+08:00"
   status: active
 
 topics:
@@ -116,6 +116,48 @@ sources:
     observed_at: "2026-12-11"
     retrieval_status: reachable
 
+  - id: S013
+    source_type: secondary
+    publisher: "新唐人亞太電視台"
+    title: "2026-12-09 化妝師臥底兩年揭統戰：原先經濟困難赴中辦證及貸款"
+    url: "https://www.ntdtv.com.tw/b5/20261209/video/412727.html"
+    published_at: "2026-12-09T13:45:17+08:00"
+    observed_at: "2026-12-12T14:36:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "搜尋索引顯示此篇交代原始赴中貸款動機；此篇並未直接證明其實際辦證、款項與臥底時間。"
+  - id: S014
+    source_type: secondary
+    publisher: "新唐人電視台"
+    title: "2026-12-11 台灣女臥底揭中共統戰黑幕：證據是用命換的（視頻）"
+    url: "https://www.ntdtv.com/b5/2026/12/11/a104158250.html"
+    published_at: "2026-12-11"
+    observed_at: "2026-12-12T14:36:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "已查到官方網頁搜尋索引；直接 web open 返回錯誤，補核 PTT 轉貼的文字；尚未取得可獨立鑑識的錄音、金流或申辦紀錄。"
+      - "報導引述施芊妘具名公開並自稱『證據都是真的』，以及申辦人遭脅迫、每週團數與年人次估算；這些是當事人說法，不是受訪者自我確信的獨立證明。"
+  - id: S015
+    source_type: primary
+    publisher: "新唐人電視台 Facebook (NTDChinese)"
+    title: "2026-12-12 07:36（台灣）轉傳『證據是用命換的』"
+    url: "https://www.facebook.com/NTDChinese/posts/pfbid0jGfpvqCAGQRpqm6NZfs8uvwNoy4yDp6TxbMhfVkyb4HfQFrgLHSREprJEGk9TM6Ml"
+    published_at: "2026-12-11T23:36:00Z"
+    observed_at: "2026-12-12T06:36:23.700Z"
+    retrieval_status: reachable
+    notes:
+      - "使用者提供社群擷取 YAML，非完整留言母體。原始擷取 12125 bytes，SHA-256 14e031f17a59e8bedf3ce91be728a1275652d8501a8295be2e42ed0556f55ede。"
+      - "主文寫施芊妘自曝臥底兩年，聲稱公開露臉要證明『證據都是真的，是我用生命帶回來的』。觀察到讀者有支持也有質疑，不能由非隨機留言推論整體民意。"
+  - id: S016
+    source_type: secondary
+    publisher: "PTT 新聞轉貼（MoPTT 鏡像）"
+    title: "2026-12-11 23:08 新唐人新聞轉貼全文"
+    url: "https://moptt.tw/p/Gossiping.M.1797001728.A.90A"
+    published_at: "2026-12-11"
+    observed_at: "2026-12-12T14:36:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "作為新唐人 12/11 全文索引的替代檢視；不能當作獨立第二來源，日期以貼文標示為準。"
 facts:
   - id: F001
     statement: "鏡週刊報導施芊妘最初赴中目的為詐貸，後來才聯繫八炯決定臥底。"
@@ -184,6 +226,34 @@ facts:
     source_ids: [S012]
     evidence_summary: "由媒體紀錄否認，並非反向證明金流必定不存在。"
 
+  - id: F012
+    statement: "新唐人亞太12月9日的報導交代施芊妘最初因經濟困難赴中申辦身分證及貸款；12月11日全球版新稿及12月12日Facebook貼文則把『臥底兩年』與『證據是用命換的』放在標題及開頭。"
+    status: verified
+    observed_at: "2026-12-12T14:36:00+08:00"
+    source_ids: [S013, S014, S015]
+    evidence_summary: "可核兩篇報導與FB貼文的編排與相對重點；不推定同一編輯的意圖、指令或未來所有版面內容一致。"
+    tags: ["跨媒體傳播", "框架比較"]
+  - id: F013
+    statement: "新唐人Facebook 2026-12-12 07:36（台灣）引述施芊妘宣稱『這些證據都是真的，是我用生命帶回來的』。"
+    status: verified
+    observed_at: "2026-12-12T06:36:23.700Z"
+    source_ids: [S015]
+    evidence_summary: "verified指引述發生且貼文存在；當事人自我保證、公開露臉與願冒風險，不能獨立證明錄音、文件或金流的真實性。"
+    tags: ["發言紀錄", "自我背書"]
+  - id: F014
+    statement: "新唐人12月11日文章轉述『辦了大陸身分證的台灣人都被脅迫效力』及『每週一團二三十人、每年至少千人、福建至少五個代辦團體』等當事人主張。"
+    status: partial
+    observed_at: "2026-12-12T14:36:00+08:00"
+    source_ids: [S014, S016]
+    evidence_summary: "以新聞全文轉貼檢視句子，原站索引另可查；目前沒有逐人脅迫證明、逐團名冊、銀行紀錄或可重算的母體統計。"
+    tags: ["間接指控", "數字估算", "待查證"]
+  - id: F015
+    statement: "新唐人貼文的可見留言同時出現『女英雄』『要保護她』與質疑『詐騙案就詐騙案』『臥底』等相反意見。"
+    status: verified
+    observed_at: "2026-12-12T06:36:23.700Z"
+    source_ids: [S015]
+    evidence_summary: "只反映提交擷取中可見的留言及其用語；非隨機、非完整樣本，不能由此算出支持者比例或政黨身分。"
+    tags: ["支持者言論樣本", "非代表性"]
 claims:
   - id: C001
     statement: "私訊『我有辦中國身分證』足以確定她已領證並喪失台灣身分。"
@@ -216,6 +286,21 @@ claims:
     related_facts: [F006, F008, F010]
     reasoning_notes: "時序和政治效果值得查，但不足證明具體事前串通、收錢或指示。"
 
+  - id: C007
+    statement: "施芊妘既具名露臉並表示冒生命危險，其帶回的證據與對每名申辦者的指控就已經獨立獲證實。"
+    status: unsupported
+    related_facts: [F013, F014]
+    reasoning_notes: "具名受訪與行動風險不是物證驗證程序；必須依指控項目提供原件、鑑識、統計、金流或直接證人證言。"
+  - id: C008
+    statement: "不同新聞段落把最初的貸款目的放在背景，把生命風險及確信放到主標題，形成以人物可信度替代部分證據問題的敘事效果。"
+    status: supported
+    supports: [F001, F012, F013, F014]
+    reasoning_notes: "這是可由公開標題／前言比較的傳播功能分析，不等於證明同一媒體明知虛假、特定政黨指示或跨媒體事前串通。"
+  - id: C009
+    statement: "新唐人12月11日新稿中的『所有申辦人都受脅迫』及『至少千人／年』已由客觀名冊與行政資料核實。"
+    status: unresolved
+    related_facts: [F014]
+    reasoning_notes: "新聞引述當事人說法，公開轉貼未附供讀者獨立核對的母體、統計方法與個案資料。缺乏核對不等於斷言實際人數為零。"
 searches:
   - id: Q001
     observed_at: "2026-12-11"
@@ -246,6 +331,20 @@ searches:
     result: found
     notes: "圖卡位元組由本次附件保存，repo只記雜湊；不可推論圖卡主張都已核實。"
 
+  - id: Q005
+    observed_at: "2026-12-12T14:36:00+08:00"
+    platform: "使用者社群擷取與目前開啟的Facebook分頁"
+    query: "https://www.facebook.com/NTDChinese/posts/pfbid0jGfpvqCAGQRpqm6NZfs8uvwNoy4yDp6TxbMhfVkyb4HfQFrgLHSREprJEGk9TM6Ml"
+    scope: "新唐人主文、來源留言、可見反應、擷取時間"
+    result: partial
+    notes: "使用者完整YAML可讀；連線瀏覽器頁面錯誤回到動態牆，不能把該頁當成完整原帖二次驗證。"
+  - id: Q006
+    observed_at: "2026-12-12T14:36:00+08:00"
+    platform: "web public search and indexed news copy"
+    query: "site:ntdtv.com 施芊妘 台灣女臥底 證據是用命換的 2026-12-11"
+    scope: "2026-12-09亞太台與2026-12-11全球版同媒體兩篇文字對照"
+    result: partial
+    notes: "兩篇的搜尋索引可得；12/11原站全文開啟錯誤，輔以PTT當日晚間轉貼檢視。此報導屬同一事件重述，不視為新的獨立證據。"
 promotion:
   cases: []
   comparators: []
@@ -254,3 +353,4 @@ promotion:
 notes:
   - "found 不等於 proven；政府公告證明政府如此宣稱，不因此提升到原始物證。"
   - "媒體圖卡保存原始擷取的指紋與來源；不是政治動機、金流、犯罪的直接證據。"
+  - "12月12日新增跨媒體傳播節點；同一家媒體的不同版本不可當作彼此獨立佐證。"
