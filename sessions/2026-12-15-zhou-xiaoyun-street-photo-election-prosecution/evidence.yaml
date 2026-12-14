@@ -1,0 +1,523 @@
+{
+  "session": {
+    "id": "2026-12-15-zhou-xiaoyun-street-photo-election-prosecution",
+    "project": "Politics",
+    "title": "周曉芸案續查：街拍影像、個資法刑責、選前起訴與公權力舉證責任",
+    "started_at": "2026-12-15T00:29:35+08:00",
+    "updated_at": "2026-12-15T00:29:35+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "周曉芸",
+    "新北地檢署",
+    "2026地方選舉",
+    "選前起訴",
+    "公開街拍",
+    "個人資料保護法第41條",
+    "個人資料保護法第51條",
+    "反滲透法",
+    "起訴舉證責任",
+    "偵查不公開",
+    "選舉公平",
+    "Google街景類比",
+    "網路假帳號"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "林冠任 Facebook",
+      "title": "2026-12-14貼文：街景直播、Google街景與間諜質疑",
+      "url": "https://www.facebook.com/ren.f.qing/posts/pfbid02HV9VdysZG164uyikWo2LmNF4rvAvSeGqLxtzmVxKJKKbtG4DiQaKNnoe99dsvw2Ml",
+      "published_at": "2026-12-14",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者Social Capture 0.13.7於2026-12-14T10:00:42.602Z擷取；同時曾讀取已開啟Facebook browser tab確認正文。包含留言者蔡換的『兩萬個容顏』指控。帖文不提供直播原檔或嫌疑證據。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "民眾黨議員參選人周曉芸涉反滲透法遭約談 50萬交保",
+      "url": "https://www.cna.com.tw/news/asoc/202611100309.aspx",
+      "published_at": "2026-11-10",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導檢方11月9日搜索18處、約談14人等程序事實；有關犯罪目的與案情仍為偵查機關指控。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "疑收中共金援網軍 桃園市議員候選人周曉芸遭起訴",
+      "url": "https://www.cna.com.tw/news/asoc/202611200283.aspx",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導11月20日檢方起訴5人、對周反滲透法部分求刑3年6月，以及20,000假帳號/2,000人背景資料/影像指控；這些犯罪內容來自檢方或起訴書轉述，不是媒體獨立驗證。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "周曉芸控只因赴中旅遊遭辦 新北檢澄清非全貌、無司法介選",
+      "url": "https://www.cna.com.tw/news/asoc/202611120209.aspx",
+      "published_at": "2026-11-12",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "同時呈現當事人否認與檢方聲明；檢方否認介選是檢方主張，並非獨立調查結論。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "選前被起訴反滲透法 民眾黨周曉芸控司法成政治攻防工具",
+      "url": "https://udn.com/vote2026/story/7321/9892135",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "引用周於起訴當日公開聲明：否認境外指示資金、尚未收到起訴書、質疑投票前8天起訴及隔日造勢時序。聲明為當事人陳述。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "primary",
+      "publisher": "中央選舉委員會",
+      "title": "2026地方公職人員選舉公告（投票日期）",
+      "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+      "published_at": "2026-08-20",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "公開搜尋結果及中選會選務資料均記錄2026年11月28日為投票日；本次未逐頁檢視PDF原檔。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "個人資料保護法第41、51條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?Pcode=I0050021",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第41條涉及不法利益/損害他人利益意圖、違法蒐集處理利用與足生損害；第51條第1項第2款排除公開場所/活動中未結合其他個資的影音。需依行為時有效版本與具體用途核對，不將公開攝影等同違法或一律合法。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "刑事訴訟法第251條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0010001",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "起訴須依偵查所得證據認為有犯罪嫌疑；未獨立核驗本案起訴書證據清單、法院卷證與搜索票。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "secondary",
+      "publisher": "沃草 Watchout",
+      "title": "解析民眾黨周曉芸臉書留言帳號：疑似中國網軍假扮台灣人挺民眾黨",
+      "url": "https://beta.watchout.tw/reports/jQjIS9kEEOPANf3sR85v",
+      "published_at": "2026-11-26",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "研究者報告分析11月21日社群擷取，指出39個相似可疑帳號、3帳號以相同順序留言。此為外部公開帳號觀察；本次未重做帳號取樣或排除其他解釋；不能直接證明帳號操作者與境外指示鏈。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "secondary",
+      "publisher": "台灣民主實驗室 Doublethink Lab",
+      "title": "AI助攻，席捲社群：2026台灣地方選舉境外資訊操作與影響觀察報告",
+      "url": "https://medium.com/doublethinklab-tw/ai-%E5%8A%A9%E6%94%BB-%E5%B8%AD%E6%8D%B2%E7%A4%BE%E7%BE%A4-2026-%E5%8F%B0%E7%81%A3%E5%9C%B0%E6%96%B9%E9%81%B8%E8%88%89%E5%A2%83%E5%A4%96%E8%B3%87%E8%A8%8A%E6%93%8D%E4%BD%9C%E8%88%87%E5%BD%B1%E9%9F%BF%E8%A7%80%E5%AF%9F%E5%A0%B1%E5%91%8A-a7899dc08838",
+      "published_at": "2026-12",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "研究聲稱從周曉芸Facebook觀察217個符合特徵的帳號；須留意研究與檢方敘事互有參照，不可視為已驗明中國控制2萬帳號。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "primary",
+      "publisher": "臺灣新北地方檢察署",
+      "title": "115-11-20新北檢偵辦桃園市某議員候選人涉違反反滲透法等案件偵結起訴新聞稿（索引）",
+      "url": "https://www.pcc.moj.gov.tw/293833/293987/293989/",
+      "published_at": "2026-11-20",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "機關新聞稿清單搜尋能定位11月20日稿；直接開啟網頁及所連PDF失敗；未逐頁檢視完整新聞稿，不能將媒體詳細轉述標成已核對原始起訴書。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "secondary",
+      "publisher": "台灣前進 2026選罷法相關案件平台",
+      "title": "桃園市議員候選人周曉芸涉嫌違反反滲透法等罪",
+      "url": "https://cases2026.taiwangogo.tw/cases/north-072",
+      "published_at": "2026-11",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第三方程序彙整：11月9日搜索、11月20日起訴5人且張某不起訴；整理的是官方公開程序與新聞，非獨立重查犯罪證據。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "偵查不公開作業辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010028",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "規範偵查資訊公開與例外；需進一步查本案11月20日公開稿內容、批准程序及是否遵守比例/必要性。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "2026年11月9日新北檢指揮搜索18處，11月10日周曉芸50萬元交保並有出境等限制。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S002",
+        "S012"
+      ],
+      "evidence_summary": "新聞與第三方程序彙整相符；此處僅記錄搜索、交保及限制措施，不推定犯罪。",
+      "verification_notes": [],
+      "tags": [
+        "程序",
+        "時序"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "2026年11月20日新北檢起訴周曉芸等共5人；該日距11月28日地方選舉投票8天。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S003",
+        "S006",
+        "S012"
+      ],
+      "evidence_summary": "以公開報導起訴日期及中選會投票日計算；選前8天是客觀時序，並非介選動機之直接證據。",
+      "verification_notes": [],
+      "tags": [
+        "起訴",
+        "選舉"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "檢方對外指稱周曉芸接受境外資金及網軍操作支援；網軍計畫需2,000份人物背景資料、操作約20,000個假帳號，並涉及下載/街拍民眾照片。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S003",
+        "S011"
+      ],
+      "evidence_summary": "verified僅表示可驗證檢方有此主張；境外資金、指示、帳號規模、照片傳輸及使用均未獨立證實。",
+      "verification_notes": [
+        "2萬是帳號數，不是2萬張人臉；來源具體量詞不可互換。",
+        "本次未取得完整新聞稿PDF、起訴書或原始聊天/金流/帳號資料。"
+      ],
+      "tags": [
+        "檢方主張",
+        "數量口徑"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "中央社報導檢方指江姓被告蒐集照片而依個資法起訴。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S003",
+        "S012"
+      ],
+      "evidence_summary": "是起訴罪名及檢方敘事的程序記錄，並不證明單純下載公開照片或街拍已符合第41條所有構成要件。",
+      "verification_notes": [],
+      "tags": [
+        "江瑋倫",
+        "個資法"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "周曉芸在11月20日起訴當日透過聲明否認境外勢力指示與資金，並稱當時尚未正式收到起訴書。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S005"
+      ],
+      "evidence_summary": "僅證明公開發表的當事人聲明存在；是否實際送達、送達時刻需核對法院文書。",
+      "verification_notes": [],
+      "tags": [
+        "當事人說法",
+        "答辯"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "新北檢11月12日公開否認司法介選，稱案件並非僅因赴中旅遊而偵辦。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S004"
+      ],
+      "evidence_summary": "僅確立機關的反駁主張；不因此排除對辦案時機、證據充分程度及對外發布必要性的檢驗。",
+      "verification_notes": [],
+      "tags": [
+        "檢方主張",
+        "反證"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "《個資法》第51條第1項第2款對公開場所或公開活動中未與其他個人資料結合的影音設有不適用規定；第41條有主觀目的、違反法定規定及足生損害的要件。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S007"
+      ],
+      "evidence_summary": "法條是規範文本；具體資料是否與其他個資結合、用途是否符合例外、行為時法版本，須逐項分析。",
+      "verification_notes": [],
+      "tags": [
+        "法律",
+        "公開攝影"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "《刑事訴訟法》第251條規定依偵查所得證據認為有犯罪嫌疑才應提起公訴。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "不因有人被起訴就可推定檢方已在公開資料中證明全部構成要件；也不能因公開卷證不足而推論檢方全無證據。",
+      "verification_notes": [],
+      "tags": [
+        "法律",
+        "起訴門檻"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "沃草公開報告稱觀察到39個高度相似的可疑帳號；台灣民主實驗室另報告217個符合特徵的帳號。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S009",
+        "S010"
+      ],
+      "evidence_summary": "verified僅證明兩研究者公布這些觀察與分類；未獨立重做鑑識，不等於已證明中國控制2萬假帳號或同案照片被使用。",
+      "verification_notes": [
+        "39及217來自不同方法、可能交疊，不能相加。"
+      ],
+      "tags": [
+        "外部觀察",
+        "網路帳號"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "2026年12月14日林冠任貼文把街頭直播爭議連結Google街景與衛星公開影像；留言者蔡換稱有『兩萬個容顏』蒐集指令。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "為使用者提供的社群原文快照；未取得直播原始影片及路人完整發言，兩萬人臉的說法混淆檢方所稱兩萬假帳號。",
+      "verification_notes": [],
+      "tags": [
+        "社群論述",
+        "數量誤讀"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "此前politics-db的2026-11-10周曉芸案session已保存搜索、交保與偵查資訊外流疑義，當時未有11月20日起訴。",
+      "status": "verified",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "source_ids": [
+        "S002",
+        "S012"
+      ],
+      "evidence_summary": "既存基線路徑 sessions/2026-11-10-zhou-xiaoyun-anti-infiltration/evidence.yaml；本次為新增後續觀察，不覆寫原時點。",
+      "verification_notes": [],
+      "tags": [
+        "版本追蹤"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "本案已證實中國網軍操作2萬個假台灣人帳號，並使用街拍人臉。",
+      "status": "unresolved",
+      "related_facts": [
+        "F003",
+        "F009"
+      ],
+      "reasoning_notes": "檢方指控與社群帳號異常觀察不能直接合併成已完成的控制鏈鑑識；待調指示原文、金流、帳號控制證據、照片匹配、原始傳輸紀錄。"
+    },
+    {
+      "id": "C002",
+      "statement": "僅因下載公開照片、街頭攝影，即能成立個資法第41條犯罪。",
+      "status": "unsupported",
+      "related_facts": [
+        "F004",
+        "F007"
+      ],
+      "reasoning_notes": "個資法第51條有適用排除，且第41條須個別證明構成要件。若與其他個資結合、冒名或為非法目的利用，評價可能不同；不可把兩種情形混同。"
+    },
+    {
+      "id": "C003",
+      "statement": "Google Maps也大量利用公開街景，因此應受刑事處罰。",
+      "status": "unsupported",
+      "related_facts": [
+        "F007",
+        "F010"
+      ],
+      "reasoning_notes": "這是對『公開影像具有潛在情報價值即足以追究刑責』的歸謬，而不是主張Google已犯罪；檢驗應根據具體違法行為、用途、法定要件、主觀目的。"
+    },
+    {
+      "id": "C004",
+      "statement": "選前8天起訴足以證明檢方蓄意司法介選。",
+      "status": "unresolved",
+      "related_facts": [
+        "F002",
+        "F005",
+        "F006"
+      ],
+      "reasoning_notes": "選前時序與資訊落差已足以構成嚴肅的制度審查理由，尚缺案件立案日、偵查進度、搜索票、保全急迫性、新聞稿決策與有無選擇性發布的比較資料。不能把未證目的當成事實，亦不能用檢方否認取代獨立檢驗。"
+    },
+    {
+      "id": "C005",
+      "statement": "當事人未收到起訴書時，已受到選前公開起訴新聞與犯罪敘事的政治效果。",
+      "status": "supported",
+      "related_facts": [
+        "F002",
+        "F005"
+      ],
+      "supports": [
+        "F002",
+        "F005"
+      ],
+      "reasoning_notes": "起訴日期與公開報導存在，當事人當日自稱未收到起訴書。『可能造成名譽與選舉影響』是合理制度風險，不等於已量化對個別選票影響或確定檢方動機。"
+    },
+    {
+      "id": "C006",
+      "statement": "江瑋倫應為何種個資犯罪犯意負責，以及是否知道非法冒名/特定用途。",
+      "status": "unresolved",
+      "related_facts": [
+        "F004",
+        "F007"
+      ],
+      "reasoning_notes": "單純接獲工作指示不能自動推定全部刑事要件；也不能因不知道『境外滲透』即推定不知道非法利用。待核完整起訴書、工作委託、對話、交付內容、收入及本人陳述。"
+    },
+    {
+      "id": "C007",
+      "statement": "檢方公開案件資訊的時間與內容是否必要、適法、合乎偵查不公開及選舉公平要求。",
+      "status": "unresolved",
+      "related_facts": [
+        "F002",
+        "F005",
+        "F006",
+        "F008"
+      ],
+      "reasoning_notes": "應獨立於有罪/無罪判斷，檢驗偵查不公開作業辦法例外與公開必要性；事後判決不能自動證明當時公開方式妥適。"
+    },
+    {
+      "id": "C008",
+      "statement": "檢方完全沒有證據就起訴。",
+      "status": "unresolved",
+      "related_facts": [
+        "F003",
+        "F004",
+        "F008"
+      ],
+      "reasoning_notes": "目前未取得完整卷證，是查核缺口，不可推成客觀上完全沒有證據；但也不應要求質疑者先證明不存在證據，負有舉證責任者仍為檢方。"
+    },
+    {
+      "id": "C009",
+      "statement": "民間發現可疑帳號證實候選人已與中國網軍串通。",
+      "status": "unsupported",
+      "related_facts": [
+        "F003",
+        "F009"
+      ],
+      "reasoning_notes": "帳號相似性、內容重合可支持協同操作假說，無法單獨辨識控制者、付款者及與候選人的具體主觀聯繫。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "platform": "GitHub repo tree / fetch_file",
+      "query": "zhou-xiaoyun / sessions evidence",
+      "scope": "lichih/politics-db main",
+      "result": "found",
+      "notes": "發現 sessions/2026-11-10-zhou-xiaoyun-anti-infiltration/evidence.yaml，完整讀取為基線；本次新增12月續案。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "platform": "web.run",
+      "query": "新北檢 周曉芸 11月20日 起訴；2026年11月28日選舉；個資法41/51；刑訴251",
+      "scope": "CNA、中央選舉委員會、法規資料庫、第三方案件彙編",
+      "result": "found",
+      "notes": "日期與法律文字已核對；未將媒體轉述犯罪內容升級為獨立證明。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "platform": "web.run",
+      "query": "pcc.moj.gov.tw 115-11-20新北檢...新聞稿 PDF",
+      "scope": "官方新聞稿索引及連結 PDF",
+      "result": "partial",
+      "notes": "找到官方索引，但 web.open/click PDF 均出錯；尚未逐頁核對原始新聞稿及起訴書，更未取得卷證。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-15T00:29:35+08:00",
+      "platform": "web.run",
+      "query": "沃草 周曉芸39帳號 台灣民主實驗室217帳號",
+      "scope": "社群研究報告",
+      "result": "found",
+      "notes": "找到研究者公開描述，不等於本次獨立重做帳號鑑識。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "舊案基線：sessions/2026-11-10-zhou-xiaoyun-anti-infiltration/evidence.yaml。新session保留2026-12-14至15的後續查核與論證，不把新證據倒灌成11月10日當時已知。",
+    "本次由使用者提供2026-12-14 Facebook YAML 觸發；討論首先涉及另一起女實況主街景直播遭國安疑慮盤問的社群敘事。該直播事件與周曉芸起訴案沒有已知可驗證的直接事實連結，不得混同。",
+    "最關鍵推論鏈：一般行為（公開照/街拍/行銷委託）不能自動構成刑罪；檢方必須依各被告所涉法律逐一證明主觀要件、違法性、損害、指示與控制關係。第51條排除並非冒名使用肖像的概括免責。",
+    "Google Maps/地籍/衛星/行車記錄器比較只用於反駁『可能遭敵國利用即構成犯罪』的過寬標準；並不宣稱Google因同樣行為必然違法，也不否認公開來源可供情報分析。",
+    "司法程序與選舉的獨立爭點：11月9日搜索、11月20日公開起訴、11月28日投票；即使日後有罪，也不自動證成偵查資訊公開時點/範圍的正當性。候選人是否實質失票目前無法量化，亦無證據直接證成檢方主觀介選目的。",
+    "需補查的原始材料：11月20日完整官方新聞稿PDF逐頁、正式起訴書與證據目錄、照片及帳號對應鑑識、指示/轉帳原始紀錄、江瑋倫接案與知情程度、搜索票與偵辦/公開決策時間線、新聞稿審核依據、送達證明、與其他選前起訴案件公開尺度比較。",
+    "研究方法：政府/檢方聲明先記錄為機關主張而非經證實事實；相反當事人否認也非無罪證明。未知卷證屬目前查核缺口，不把『尚未取得』寫成『不存在』。"
+  ]
+}
