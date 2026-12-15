@@ -1,0 +1,580 @@
+{
+  "session": {
+    "id": "2026-12-15-wu-shunmin-appeal-and-interrogation-records",
+    "project": "Politics",
+    "title": "京華城吳順民案：二審新增共同圖利主張、樓下等公文證詞鏈與偵訊筆錄爭議",
+    "started_at": "2026-12-15T00:25:20+08:00",
+    "updated_at": "2026-12-15T21:59:11+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "京華城",
+    "吳順民",
+    "二審",
+    "犯罪事實同一性",
+    "變更起訴法條",
+    "圖利罪",
+    "收賄罪",
+    "筆錄",
+    "邵琇珮",
+    "胡方瓊",
+    "楊智盛",
+    "李得全",
+    "舉證責任"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "commentary",
+      "publisher": "翟本喬 Facebook（使用者提供擷取）",
+      "title": "變更起訴法條，可以連共犯都變更嗎？",
+      "url": "https://www.facebook.com/ben.jai/posts/pfbid02WCyFsCrwKmh7cGTWq6jRsJGR8YwJvnttsTLXqwDXeet73ubE1v1u29qz7hcUvThdl",
+      "published_at": "2026-12-14",
+      "observed_at": "2026-12-15T00:25:20+08:00",
+      "retrieval_status": "blocked",
+      "notes": [
+        "使用者提供 Social Capture YAML，captured_at 2026-12-14T16:25:20.318Z；未直接取得該原頁正文。旁聽者報告及法律評論，不是庭訊逐字紀錄。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "commentary",
+      "publisher": "y姐的法院筆記夾 Facebook",
+      "title": "吳順民二審第二次準備程序",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid01PjK9ULBbUZfXDULDMsu7vUQPttnemEKqBC7dGREe8pZwHSfsYKh68xSMXFjxXwxl&id=61578480447159",
+      "published_at": "2026-12-15",
+      "observed_at": "2026-12-15T21:55:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者擷取時間2026-12-15T13:54:29.422Z；本次透過開啟的瀏覽器頁面讀得正文並核對一致。作者稱為12月14日旁聽與一審回顧，不是逐字筆錄；不將其對檢方或監察院的評價視為已證事實。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "臺灣臺北地方法院／司法院",
+      "title": "113年度金訴字第51號判決新聞稿",
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1516567-f62f6-1.html",
+      "published_at": "2026-03-26",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "核對吳順民無罪理由；此為一審法院認定，不是上訴確定判決。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "臺灣臺北地方法院／司法院",
+      "title": "113年度金訴字第51號刑事判決（第156至157頁）",
+      "url": "https://judgment.judicial.gov.tw/FILES/TPDM/113%2C%E9%87%91%E8%A8%B4%2C51%2C20260326%2C16.pdf#page=157",
+      "published_at": "2026-03-26",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "本次可讀PDF索引文字，第156頁引用楊智盛偵查及庭上證詞（A2卷300-301頁、甲27卷47-48頁），第157頁作出公文上陳因果認定；PDF頁面截圖請求失敗，未核對原始頁面影像。另printData URL本次無法讀取。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "secondary",
+      "publisher": "法律人 LawPlayer",
+      "title": "113年度金訴字第51號判決網頁轉載",
+      "url": "https://lawplayer.com/judgment/TPDM%2C113%2C%E9%87%91%E8%A8%B4%2C51%2C20260326%2C16_b97162d422ba8e8152dad874495331715532a7d5",
+      "published_at": "2026-03-26",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "核對判決所載吳順民參與會議及公文催促的敘事；不得將判決內轉述起訴主張與法院採信事實混同。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "柯文哲京華城案開庭...沈慶京盼「全台走透透」 應曉薇痛心希望判無罪",
+      "url": "https://udn.com/news/story/7321/9867482",
+      "published_at": "2026-11-09",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導檢方已主張吳順民共同圖利，辯方反對超出原起訴範圍。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "京華城案二審 檢方指吳順民涉圖利盼改判有罪",
+      "url": "https://www.cna.com.tw/news/asoc/202612140203.aspx",
+      "published_at": "2026-12-14",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "二審12月14日程序及雙方主張；聯合新聞網同一中央社稿：https://udn.com/news/story/7321/9939561 。不是兩個獨立報導。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "secondary",
+      "publisher": "自由時報／LINE TODAY",
+      "title": "京華城案吳順民無罪 律師二審批檢擴張解釋筆錄",
+      "url": "https://org-today.line-apps.com/tw/v3/article/l2LrZav",
+      "published_at": "2026-12-14",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "確認律師質疑證據解釋與待證事實，不等於已證實筆錄造假。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "secondary",
+      "publisher": "Yahoo新聞轉載",
+      "title": "京華城案結辯在即！「他」最後陳述激動落淚 柯文哲嘆：最難過的一天",
+      "url": "https://tw.news.yahoo.com/%E4%BA%AC%E8%8F%AF%E5%9F%8E%E6%A1%88%E7%B5%90%E8%BE%AF%E5%9C%A8%E5%8D%B3-%E4%BB%96-%E6%9C%80%E5%BE%8C%E9%99%B3%E8%BF%B0%E6%BF%80%E5%8B%95%E8%90%BD%E6%B7%9A-%E6%9F%AF%E6%96%87%E5%93%B2%E5%98%86-%E6%9C%80%E9%9B%A3%E9%81%8E%E7%9A%84%E4%B8%80%E5%A4%A9-105501451.html",
+      "published_at": "2025-12-18",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋摘要載辯護律師孫小萍指出陳俊源、李得全及邵琇珮證述爭議；非錄音原件。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "secondary",
+      "publisher": "Yahoo新聞轉載",
+      "title": "柯文哲案開庭！吳順民痛哭失聲 控檢莫須有罪名起訴毀一生清譽",
+      "url": "https://tw.news.yahoo.com/%E6%9F%AF%E6%96%87%E5%93%B2%E6%A1%88%E9%96%8B%E5%BA%AD-%E5%90%B3%E9%A0%86%E6%B0%91%E7%97%9B%E5%93%AD%E5%A4%B1%E8%81%B2-%E6%8E%A7%E6%AA%A2%E8%8E%AB%E9%A0%88%E6%9C%89%E7%BD%AA%E5%90%8D%E8%B5%B7%E8%A8%B4%E6%AF%80-%E7%94%9F%E6%B8%85%E8%AD%BD-115700375.html",
+      "published_at": "2025-12-18",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "同日辯論報導，亦載邵琇珮指檢察官為消息來源。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "京華城案筆錄催促爭議 廉政署：全程合法合規",
+      "url": "https://www.cna.com.tw/news/asoc/202507080351.aspx",
+      "published_at": "2025-07-08",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "同時記錄胡方瓊庭上陳述及廉政署答覆。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "secondary",
+      "publisher": "TVBS",
+      "title": "京華城案證人胡方瓊控檢查筆錄被催 自責用詞被曲解害慘邵秀珮",
+      "url": "https://news.tvbs.com.tw/local/2926167",
+      "published_at": "2025-07-08",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "胡方瓊表示筆錄不完全反映意思，並稱受到催促。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "刑事訴訟法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=c0010001",
+      "published_at": "",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "核對條文索引與法規轉載；第2、100-1、159至159-5、160、161、265、267、268、300條為本案研究入口；非個案裁判。"
+      ]
+    },
+    {
+      "id": "S014",
+      "source_type": "secondary",
+      "publisher": "太報",
+      "title": "曾留「黃色便利貼」反京華城案？李得全：只是提醒有容獎「應附條件」才公平",
+      "url": "https://dev.taisounds.news/news/content/71/206194",
+      "published_at": "2025-08-07",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋摘要及標題支持李得全就公平性條件的庭上說明；其完整證詞須回查庭訊。"
+      ]
+    },
+    {
+      "id": "S015",
+      "source_type": "secondary",
+      "publisher": "法律人 LawPlayer",
+      "title": "刑事訴訟法條文轉載",
+      "url": "https://lawplayer.com/act/6437d05be800e5f0b9301674",
+      "published_at": "",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "核對不告不理及起訴不可分之條文。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "2026-03-26北院判決吳順民無罪，認為其不具相應法定職權或公務員身分，2017至2024年領取的威京集團款項為顧問工作對價，未證明其知悉應曉薇收賄或共同收賄。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S003",
+        "S005"
+      ],
+      "evidence_summary": "法院新聞稿列出聘書、薪資及稅務、交易資料等；對同時任無給職顧問及關切案件仍有不當評價。",
+      "verification_notes": [
+        "法院判斷不等於所有相關事實已終局確定。"
+      ],
+      "tags": [
+        "一審",
+        "無罪"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "2026-11-09二審準備程序時，檢方已主張吳順民與沈慶京、柯文哲、彭振聲、黃景茂、邵琇珮共同圖利；辯方認為超出原起訴範圍。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S006"
+      ],
+      "evidence_summary": "12月14日非首次新增該罪名主張。",
+      "verification_notes": [],
+      "tags": [
+        "二審",
+        "時間線"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "2026-12-14檢方仍請求就收賄改判有罪，並主張應曉薇、吳順民與市府官員共同圖利；辯方反對並指出形同追加起訴，合議庭後續判斷。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S007",
+        "S008",
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "中央社報導將應曉薇亦列於共同圖利主張，不能說她必然被排除；兩份旁聽紀錄指出共犯範圍和法律評價變動。",
+      "verification_notes": [
+        "尚未取得二審書狀、正式庭訊紀錄或合議庭對事實同一性的裁定。"
+      ],
+      "tags": [
+        "二審",
+        "圖利"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "高院分政治獻金及眾望基金會、議員行收賄、市府人員圖利三部分審理；12月14日吳順民出庭屬議員行收賄續行準備程序。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S002",
+        "S007"
+      ],
+      "evidence_summary": "程序分組與起訴範圍不是同一概念；辯方需釐清是否須對另一部分準備防禦。",
+      "verification_notes": [],
+      "tags": []
+    },
+    {
+      "id": "F005",
+      "statement": "2025-12-18吳順民辯方已提出樓下等公文情節的證據來源爭議：陳俊源稱不知道有人在樓下等，李得全稱不記得都發局有人告知，邵琇珮據律師稱曾指消息來自檢察官而非楊智盛。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S009",
+        "S010",
+        "S002"
+      ],
+      "evidence_summary": "核實的是該具體質疑已於一審公開提出，非錄音與筆錄差異已獨立證實。",
+      "verification_notes": [
+        "邵琇珮實際原話、完整上下文及筆錄有無遺漏需錄音勘驗。"
+      ],
+      "tags": [
+        "樓下等公文",
+        "證詞來源"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "一審判決第156至157頁援引楊智盛偵查及庭上證述，認為楊向李得全報告市長室秘書告知吳順民在樓下等待，並要求不要退回公文。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S004",
+        "S005"
+      ],
+      "evidence_summary": "第156頁引用A2卷300-301頁、甲27卷47-48頁，楊的庭上證述屬接獲通知而不是親眼看見吳在樓下；法院將其納入公文上陳原因的敘事。",
+      "verification_notes": [
+        "不能從邵琇珮筆錄爭議直接否定楊智盛另一條消息來源；需追溯秘書等原始消息來源。",
+        "PDF索引文字可讀，但頁面截圖失敗。"
+      ],
+      "tags": [
+        "一審",
+        "證詞鏈"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "2025-07-08胡方瓊庭上指出偵訊筆錄未充分呈現本意，並指核對時被廉政官催促；廉政署當天否認不實記載，稱2024-07-15確認階段為15:38至16:16並有更正。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "同日公開兩方主張；38分鐘為廉政署說法，不單獨證明內容忠實。",
+      "verification_notes": [
+        "待取得錄音錄影、修改前後筆錄及勘驗紀錄。"
+      ],
+      "tags": [
+        "胡方瓊",
+        "筆錄"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "翟本喬12月14日旁聽紀錄列舉五類辯方爭點：錄音與筆錄不符、證詞與待證事實反向、審判內外陳述不同、主觀推測、事實與犯罪構成無關。y姐12月15日記錄亦提到筆錄與待證事實問題。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S008"
+      ],
+      "evidence_summary": "兩份公開旁聽記錄與媒體報導相符於辯方提出質疑的層次；不是兩份獨立錄音勘驗結果。",
+      "verification_notes": [
+        "S001為使用者擷取文本；S002已由瀏覽器核對原文。"
+      ],
+      "tags": []
+    },
+    {
+      "id": "F009",
+      "statement": "刑訴第265條追加起訴限第一審辯論終結前，第268條禁止審判未起訴犯罪，第300條得就起訴犯罪事實變更適用法條；第267條另規定起訴效力及於犯罪事實全部。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S013",
+        "S015"
+      ],
+      "evidence_summary": "應分辨追加起訴、事實同一性、起訴不可分與防禦權；共犯變化不是法條所列的獨立自動排除條件。",
+      "verification_notes": [
+        "個案是否同一待取得完整起訴書、上訴理由及法院判斷。"
+      ],
+      "tags": [
+        "法源",
+        "程序"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "刑訴第100-1條第2項直接規範被告陳述與錄音錄影不符部分；第159條以下有傳聞法則及例外，第160條限制非實際經驗的意見或推測；第2、161條涉及客觀義務與舉證責任。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S013",
+        "S015"
+      ],
+      "evidence_summary": "不可一概將第100-1條直接套用於所有證人，也不能以審判內外陳述不一逕斷證據無能力。",
+      "verification_notes": [
+        "應分別檢查取得程序、證據能力、證明力及證明對象。"
+      ],
+      "tags": [
+        "法源",
+        "證據"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "2025-08-07李得全庭上就公展簽呈便利貼說明涉及公平性及附加條件。",
+      "status": "partial",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S014",
+        "S004"
+      ],
+      "evidence_summary": "本次找到標題與判決文字；先前對話所列其完整庭上說明未全部重新取回。",
+      "verification_notes": [
+        "須再核對完整庭訊及原始公文。"
+      ],
+      "tags": []
+    },
+    {
+      "id": "F012",
+      "statement": "判決文本所載原始起訴／犯罪敘事已包含吳順民參與協調及公文關切等行為。",
+      "status": "verified",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "source_ids": [
+        "S005",
+        "S004"
+      ],
+      "evidence_summary": "原始行為敘事與二審所稱共同圖利犯意、實行行為是否同一不可直接等同。",
+      "verification_notes": [
+        "須取得起訴書及二審具體書狀逐項比較，而非只用罪名或共犯姓名。"
+      ],
+      "tags": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "二審檢方在原收賄主張之外提出共同圖利主張。",
+      "status": "supported",
+      "related_facts": [
+        "F001",
+        "F002",
+        "F003"
+      ],
+      "reasoning_notes": "至少11月9日已提出；12月14日續行準備程序。"
+    },
+    {
+      "id": "C002",
+      "statement": "共犯名單不同就必然不是同一犯罪事實，不能變更法條。",
+      "status": "unsupported",
+      "related_facts": [
+        "F003",
+        "F009",
+        "F012"
+      ],
+      "reasoning_notes": "事實同一性須比對行為及其基本社會事實，不能只比姓名；仍有實質的起訴範圍爭議。"
+    },
+    {
+      "id": "C003",
+      "statement": "吳順民二審共同圖利主張確實超出原始起訴範圍。",
+      "status": "unresolved",
+      "related_facts": [
+        "F002",
+        "F003",
+        "F004",
+        "F009",
+        "F012"
+      ],
+      "reasoning_notes": "檢方稱同一犯罪事實，辯方否認；須比較原始起訴書、二審書狀及共同犯意、行為分擔的具體待證事實。"
+    },
+    {
+      "id": "C004",
+      "statement": "邵琇珮筆錄把檢察官提供的消息記為楊智盛所述，形成循環舉證。",
+      "status": "unresolved",
+      "related_facts": [
+        "F005",
+        "F006",
+        "F008"
+      ],
+      "reasoning_notes": "已有一審及二審公開的具體質疑；尚未取得原始錄音、完整筆錄與檢方實際引用方式。若對照屬實，會影響該證詞來源及獨立證明力。"
+    },
+    {
+      "id": "C005",
+      "statement": "吳順民確實在樓下等待公文且施壓使李得全改變決定。",
+      "status": "unresolved",
+      "related_facts": [
+        "F005",
+        "F006",
+        "F011"
+      ],
+      "reasoning_notes": "判決採信消息與公文流程的連結；有辯方反證與轉述鏈限制，須分別證明實際在場、催促、因果影響與共同圖利犯意。"
+    },
+    {
+      "id": "C006",
+      "statement": "胡方瓊核對筆錄38分鐘足以證明筆錄忠實且沒有遭催促。",
+      "status": "unsupported",
+      "related_facts": [
+        "F007"
+      ],
+      "reasoning_notes": "時間本身不能證明內容或互動；錄音錄影可驗證。"
+    },
+    {
+      "id": "C007",
+      "statement": "檢方偽造筆錄或故意捏造證據已經獲獨立證實。",
+      "status": "unresolved",
+      "related_facts": [
+        "F005",
+        "F007",
+        "F008"
+      ],
+      "reasoning_notes": "目前證據足以確認具體爭議曾被提出；尚缺原件比對及足以認定故意的資料。不可反過來要求被告先證明造假才審查筆錄可信度。"
+    },
+    {
+      "id": "C008",
+      "statement": "即使吳順民最終維持無罪，樓下等公文證據爭議仍涉及其他被告的一審有罪理由。",
+      "status": "supported",
+      "related_facts": [
+        "F001",
+        "F006"
+      ],
+      "reasoning_notes": "一審第156至157頁已採用該消息鏈；並非指此單一證據必然決定全部判決。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "GitHub politics-db code search",
+      "query": "吳順民 / 胡方瓊 / 樓下等公文",
+      "scope": "lichih/politics-db default branch",
+      "result": "not_found",
+      "notes": "三次關鍵字搜尋未命中；不能推定既有資料不存在。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "web",
+      "query": "吳順民 二審 12月14日 圖利 2026；吳順民 2026 11月9日 圖利 變更起訴；京華城 吳順民 樓下 孫小萍 2025",
+      "result": "found",
+      "notes": "重新取得兩次二審報導、2025-12-18辯論報導及判決索引文字。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "web",
+      "query": "胡方瓊 廉政署 38分鐘 2025 7月8日；李得全 2025 8月7日 京華城 公展",
+      "result": "found",
+      "notes": "胡方瓊與機關說法；李得全完整庭訊未取得。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "web PDF",
+      "query": "113金訴51 20260326 判決 PDF 第156-157頁截圖及printData",
+      "result": "partial",
+      "notes": "可讀官方PDF索引文字，截圖及printData開啟失敗；另有LawPlayer轉載。"
+    },
+    {
+      "id": "Q005",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "browser",
+      "query": "使用者提供 y姐的法院筆記夾 Facebook permalink",
+      "result": "found",
+      "notes": "開啟頁面正文與擷取內容一致；翟本喬原文未獨立讀取。"
+    },
+    {
+      "id": "Q006",
+      "observed_at": "2026-12-15T21:59:11+08:00",
+      "platform": "web",
+      "query": "刑事訴訟法 265 268 300 100-1 159 160 161",
+      "result": "found",
+      "notes": "全國法規資料庫索引及法條轉載，未取得本案完整二審書狀。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "待補：原始起訴書、完整二審上訴理由及證據清單、邵琇珮及胡方瓊偵訊錄音錄影、筆錄版本、勘驗筆錄、楊智盛消息鏈原始來源、李得全完整庭訊及公文。",
+    "不把社群留言者的身份、黨籍或動機建檔；只保存可核對的公開作者主文及證據爭點。",
+    "先前對話部分引用ref已失效，已重新搜尋可取得URL；未能恢復的內容以partial或unresolved標示。",
+    "程序分組並不自動證明起訴事實不同；沒有公務員身分也不自動排除身分犯共犯（另查刑法31條、貪污治罪條例3條）。",
+    "核心判準：人在樓下、催促公文、施壓造成決定改變、共同違法圖利是不同待證命題；記錄不同來源的證明力，避免循環舉證。"
+  ]
+}
