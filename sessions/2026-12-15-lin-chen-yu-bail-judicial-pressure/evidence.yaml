@@ -1,0 +1,622 @@
+{
+  "session": {
+    "id": "2026-12-15-lin-chen-yu-bail-judicial-pressure",
+    "project": "Politics",
+    "title": "林宸佑（馬德）交保與抗告：偵查洩密、法官究責言論及羈押必要性",
+    "started_at": "2026-12-15T16:07:39+08:00",
+    "updated_at": "2026-12-15T16:07:39+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "林宸佑",
+    "馬德",
+    "羈押必要性",
+    "交保",
+    "抗告",
+    "司法獨立",
+    "偵查不公開",
+    "媒體敘事",
+    "王定宇",
+    "羅承宗",
+    "司法武器化"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "Michael Wang（Facebook轉貼；署名光影者MZ）",
+      "title": "光影分析｜馬德案的司法武器化：王定宇、羅承宗憑什麼拿國安逼法官押人？",
+      "url": "https://www.facebook.com/michael.wang.270050/posts/pfbid02YzbsrPWV9jnFa2gXgLAshCAcnRNhou8uLvcz9JJ3aLtqGqEMxDBQq3D4aFPuJGa7l",
+      "published_at": "2026-12-14T22:51:00+08:00",
+      "observed_at": "2026-12-15T15:57:07+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "Political Research Social Capture 0.13.7 擷取，captured_at=2026-12-15T07:57:07.195Z；另核對使用者目前開啟的 Facebook browser tab 主文。",
+        "以轉貼主文的存在及其論證為來源；不得把文中的轉述、評價或推論直接當作已證事實。",
+        "文中「明天橋院重新開庭」指作者2026-12-14發文時的次日2026-12-15；不能把它誤當本次核對時間仍未發生的事件。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "民間司法改革基金會",
+      "title": "聲明｜共諜案偵查大公開恐妨礙偵查　相關機關應速釐清洩密責任",
+      "url": "https://jrf.org.tw/articles/3121",
+      "published_at": "2026-01-26",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "逐項對照橋檢2026-01-09及01-17新聞稿與同期媒體報導，指出媒體另有訊問、扣押、資金與搜索票資訊，要求釐清來源。",
+        "司改會的比較可支持媒體確實刊載比新聞稿更多之說法；未單憑差異證明特定檢調人員洩密。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "臺灣橋頭地方檢察署",
+      "title": "臺灣橋頭地方檢察署偵辦某電視台主播記者涉犯反滲透法及行賄軍人洩密國安案件",
+      "url": "https://www.qtc.moj.gov.tw/10181/10255/10257/1395726/post",
+      "published_at": "2026-05-06",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "Google 搜尋索引可核對此官方新聞稿存在與其案由；全文可由2026-05-06華視報導引用內容核對。",
+        "新聞稿反映檢方主張及量刑意見，不是原始起訴書全文，也不等於法院完成證據審理。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "林宸佑涉行賄刺探機密遭起訴移審 法院裁定續押",
+      "url": "https://www.cna.com.tw/news/asoc/202605070391.aspx",
+      "published_at": "2026-05-07",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "記載2026-05-06起訴及05-07移審續押之時序、檢方指控及其轉述之被告供述。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "secondary",
+      "publisher": "公視新聞網",
+      "title": "「馬德」林宸佑日前交保 檢方抗告成功將發回重審",
+      "url": "https://news.pts.org.tw/article/840019",
+      "published_at": "2026-12-14T20:22:00+08:00",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導橋院2026-12-03交保理由含羈押近11個月、勾串滅證風險下降；同時報導檢方抗告及高分院撤銷發回。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "林宸佑涉共諜案50萬交保　高雄高分院撤銷發回",
+      "url": "https://www.cna.com.tw/news/asoc/202612140230.aspx",
+      "published_at": "2026-12-14T18:29:00+08:00",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "記載2026-01-17羈押、12-03交保、12-04獲釋、12-14高分院撤銷發回；具保條件含禁止對外評論案情。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "secondary",
+      "publisher": "中央通訊社",
+      "title": "林宸佑涉共諜案交保撤銷發回　審理結果估下午出爐",
+      "url": "https://www.cna.com.tw/news/asoc/202612150122.aspx",
+      "published_at": "2026-12-15T12:59:00+08:00",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "12月15日12:59報導重新開庭仍在審理，檢方認為原交保無科技監控、難以防逃防串。",
+        "此為當時可核對最新進度；不能據此推定當日稍後最終裁定結果。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "secondary",
+      "publisher": "民視新聞網",
+      "title": "快新聞／綠營3連霸立委氣炸了！見馬德50萬交保超火大　開嗆法官：沒有國安概念",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C14W0138",
+      "published_at": "2026-12-14T09:12:00+08:00",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "詳細轉述王定宇對交保、國安素養、法官懲戒或退場及『掩護犯罪』的評論，也引述羅承宗關於潛逃風險之說法。",
+        "媒體報導中的引述應與實際訪問或原貼文區分；未取得完整訪問影片。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "secondary",
+      "publisher": "自由時報",
+      "title": "獨家》協力者還在查！共諜案傳涉5名中籍金主 法院竟准「馬德」50萬交保",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670072",
+      "published_at": "2026-12-11",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋摘要及LINE TODAY轉載可核對標題『5名中籍金主』『法院竟准』，內文以『據了解』『據透露』稱5名中籍『匯幣者』。",
+        "媒體取得資訊不等於該資訊已由獨立證據證明，亦未證明洩密者身分。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "secondary",
+      "publisher": "自由時報（新文易數文章快照）",
+      "title": "共諜案「馬德」50萬交保 學者轟：若「人跑了」法官該自行請辭",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670796",
+      "published_at": "2026-12-12",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "引用羅承宗提出若林宸佑潛逃則法官應受懲戒或下台，並要求修法建立究責。",
+        "新文易數快照可提供同期標題與摘要；原始受訪錄音未取得。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "刑事訴訟法（第101、102、108、116之2、119條）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "查核羈押原因與必要性、延押、停止羈押、具保附帶限制及保證金之法律性質。",
+        "因法規資料庫內容頁本次部分開啟受限，法律結論另以憲法法庭公開解釋補核。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "primary",
+      "publisher": "憲法法庭",
+      "title": "司法院釋字第665號解釋",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310846",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "重罪仍需相當理由認為逃亡、滅證或勾串風險；具保限制住居等較小侵害手段不足時始得羈押。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "憲法法庭",
+      "title": "司法院釋字第392號解釋",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310573",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "憲法第8條之法院審問、法官決定羈押與人身自由保障之制度基礎。"
+      ]
+    },
+    {
+      "id": "S014",
+      "source_type": "primary",
+      "publisher": "法務部全國法規資料庫",
+      "title": "法官法（第30、49、50條）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030243",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "現行已有法官個案評鑑與懲戒規定，主張另立懲戒制度應先指出現行機制不足。"
+      ]
+    },
+    {
+      "id": "S015",
+      "source_type": "secondary",
+      "publisher": "華視新聞",
+      "title": "林宸佑涉共諜案　橋檢偵結起訴求刑12年",
+      "url": "https://news.cts.com.tw/cts/society/202605/202605063028228.html",
+      "published_at": "2026-05-06",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "引述橋檢2026-05-06新聞稿『量刑建議』使用『罪無可恕』及主張國安機密不適合公開審理等文字；新聞稿屬檢方指控，不是定罪。"
+      ]
+    },
+    {
+      "id": "S016",
+      "source_type": "secondary",
+      "publisher": "公視新聞網",
+      "title": "林宸佑涉共諜案50萬交保遭撤銷 橋頭地院今重開羈押庭",
+      "url": "https://news.pts.org.tw/article/840093",
+      "published_at": "2026-12-15T12:35:00+08:00",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導12/03原審認為已羈押約11個月、事證蒐集一定程度、勾串滅證風險降低；12/15中午重裁結果未定。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "2026-12-14晚間Michael Wang臉書轉貼署名光影者MZ的《馬德案的司法武器化》長文，分為偵查資訊來源、王定宇、羅承宗、法官究責及司法武器化等議題。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S001"
+      ],
+      "evidence_summary": "使用者擷取與已開啟browser tab內容相符；核實的是貼文存在及所述命題，不等於逐項成立。",
+      "verification_notes": [],
+      "tags": [
+        "source_record",
+        "2026"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "2026-01-26司改會逐項比對橋頭地檢署兩份新聞稿與媒體報導，指出後者披露了新聞稿未提供的訊問內容、查扣內容、金流與偵查方向，呼籲釐清洩密責任。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S002"
+      ],
+      "evidence_summary": "司改會原始聲明列舉具體報導引述與新聞稿差異，屬可重做之比較。",
+      "verification_notes": [],
+      "tags": [
+        "investigation_confidentiality",
+        "2026"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "2026-05-06橋頭地檢署宣布偵結起訴林宸佑等7人，對林宸佑合併建請求刑12年，公開新聞稿使用『罪無可恕』並主張涉及國安機密不適合公開審理。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S003",
+        "S015"
+      ],
+      "evidence_summary": "以橋檢官方公告入口及華視報導引述之新聞稿章節確認；只證明檢方提出指控與量刑意見。",
+      "verification_notes": [],
+      "tags": [
+        "indictment",
+        "presumption_of_innocence"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "2026-05-07起訴移審後橋頭地院再度裁定林宸佑羈押禁見。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S004"
+      ],
+      "evidence_summary": "中央社同期報導橋頭地院接押庭及裁定。",
+      "verification_notes": [],
+      "tags": [
+        "detention",
+        "procedure"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "2026-12-03橋頭地院裁定林宸佑50萬元交保，12-04獲釋；法院理由包含長時間羈押後卷證已蒐集、勾串與滅證風險下降。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S005",
+        "S006",
+        "S016"
+      ],
+      "evidence_summary": "同期報導引述法院公開說明；未取得12月3日裁定全文。",
+      "verification_notes": [
+        "『已無羈押必要』之說法須以原裁定完整理由區分羈押原因與必要性，不能直接當作所有風險為零。"
+      ],
+      "tags": [
+        "bail",
+        "court_reasoning"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "12月3日交保附帶限制住居、出境出海、不得接觸騷擾相關人員，並禁止對外揭露、評論或發布案情；當時未附科技監控。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S006",
+        "S007"
+      ],
+      "evidence_summary": "中央信媒體報導相關具保條件及檢方不滿未裝設科技監控；不得僅因有限制就推定所有條件都合乎比例。",
+      "verification_notes": [],
+      "tags": [
+        "bail_conditions",
+        "speech"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "2026-12-14高雄高分院撤銷50萬元交保裁定，發回橋頭地院另為裁定，並未直接作出重押決定。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S006"
+      ],
+      "evidence_summary": "法院對媒體訊息經中央社當日報導，程序結果為『撤銷發回』。",
+      "verification_notes": [],
+      "tags": [
+        "appellate_review",
+        "2026"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "2026-12-15上午橋頭地院重新訊問林宸佑，截至當日12:59中央社及13:02公視報導仍未發布更裁結果。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S007",
+        "S016"
+      ],
+      "evidence_summary": "僅此兩份報導之as-of時間尚未出爐，不代表當日更晚仍無裁定。",
+      "verification_notes": [],
+      "tags": [
+        "timeline",
+        "as_of"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "羅承宗在12月12日前後受訪，主張林宸佑若潛逃，承審法官應受懲戒或下台，並呼籲修法建立究責。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S010",
+        "S008"
+      ],
+      "evidence_summary": "兩家報導包含此說法；未取得完整原始錄音，僅能說同期媒體有具體引述。",
+      "verification_notes": [],
+      "tags": [
+        "public_statement",
+        "judicial_independence"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "王定宇公開批評林宸佑50萬元交保、防逃措施不足，支持檢方抗告，並主張若『輕縱』造成不良後果應有懲戒退場機制及了解有無掩護犯罪可能。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "民視2026-12-14詳述其發言；『有無掩護』是他提出的質疑，並非已證司法掩護。",
+      "verification_notes": [],
+      "tags": [
+        "public_statement",
+        "judicial_independence"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "12月11日自由時報報導標題使用『5名中籍金主』『法院竟准』，內文則以『據了解』『據透露』描述追查出5名中籍『匯幣者』。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S009"
+      ],
+      "evidence_summary": "標題與內文稱謂、語氣差異可對照；『金主』身分與所述金流未獲獨立核實。",
+      "verification_notes": [],
+      "tags": [
+        "media_framing",
+        "unverified_allegation"
+      ]
+    },
+    {
+      "id": "F012",
+      "statement": "釋字665要求即使重罪羈押仍須具體檢驗逃亡、滅證或勾串風險與較小侵害替代手段不足；涉嫌犯罪與現階段繼續羈押是不同法律問題。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "evidence_summary": "憲法法庭原始解釋明確支持羈押最後手段及比例原則。",
+      "verification_notes": [],
+      "tags": [
+        "legal",
+        "detention"
+      ]
+    },
+    {
+      "id": "F013",
+      "statement": "釋字392確認由有審判權的法院審問決定羈押，排除由檢察官逕行決定長期羈押之憲法問題。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S013"
+      ],
+      "evidence_summary": "憲法法庭原始解釋支持法官保留與人身自由保障的制度定位。",
+      "verification_notes": [],
+      "tags": [
+        "legal",
+        "judicial_independence"
+      ]
+    },
+    {
+      "id": "F014",
+      "statement": "《法官法》已規定法官個案評鑑、懲戒及相關處分機制；公開交保裁定不同見解本身並不等於法官已具懲戒事由。",
+      "status": "verified",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S014"
+      ],
+      "evidence_summary": "核對法官法第30、49、50條之制度；具體個案仍需判斷實際違失。",
+      "verification_notes": [],
+      "tags": [
+        "legal",
+        "judicial_accountability"
+      ]
+    },
+    {
+      "id": "F015",
+      "statement": "截至2026-12-15查證，尚未取得橋院12月3日交保裁定全文、高雄高分院12月14日完整撤銷理由及12月15日下午最終重裁資料。",
+      "status": "partial",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "source_ids": [
+        "S001",
+        "S005",
+        "S006",
+        "S007",
+        "S016"
+      ],
+      "evidence_summary": "這是本次已取得來源之工作缺口，而不是宣稱相關文件在客觀世界不存在。",
+      "verification_notes": [
+        "新聞稱國安案件不公開，仍須依法區分庭期不公開、裁判書可得性及公開說明程度。"
+      ],
+      "tags": [
+        "research_gap",
+        "as_of"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "偵查資訊已被媒體刊載於橋檢新聞稿之外，應獨立追查資訊流出管道。",
+      "status": "supported",
+      "supports": [
+        "F002",
+        "F011"
+      ],
+      "reasoning_notes": "已見可核對的新聞稿/媒體內容差異，足以建立調查必要性；不等於確定特定檢調人員違法洩密。"
+    },
+    {
+      "id": "C002",
+      "statement": "橋檢人員指示或故意非法提供案情給特定媒體，形成檢媒串通。",
+      "status": "unresolved",
+      "related_facts": [
+        "F002",
+        "F011"
+      ],
+      "reasoning_notes": "缺乏資料交付紀錄、授權揭露流程、通聯證據等；媒體內文『據了解』不能自動證明來源為檢方。"
+    },
+    {
+      "id": "C003",
+      "statement": "即使後續定罪證據增強，羈押的串證滅證必要性仍可能隨證據固定而減少。",
+      "status": "supported",
+      "supports": [
+        "F005",
+        "F012"
+      ],
+      "reasoning_notes": "屬由憲法法庭法理與法院公開理由支持的法律推論；不等於林宸佑已無任何逃亡或串證風險。"
+    },
+    {
+      "id": "C004",
+      "statement": "王定宇、羅承宗的公開發言對交保法官形成追責導向的輿論壓力。",
+      "status": "supported",
+      "supports": [
+        "F009",
+        "F010"
+      ],
+      "reasoning_notes": "其針對法官懲戒/退場的公開主張已可核實；屬對言論功能的推論，不等於法官確曾受其指示或因此改判。"
+    },
+    {
+      "id": "C005",
+      "statement": "高雄高分院12月14日撤銷發回，是受到政治人物或特定媒體施壓的結果。",
+      "status": "unresolved",
+      "related_facts": [
+        "F007",
+        "F009",
+        "F010",
+        "F015"
+      ],
+      "reasoning_notes": "已知事件先後及外部施壓言論；未取得完整裁定理由與能建立決策因果的證據，不將時序當作串通證明。"
+    },
+    {
+      "id": "C006",
+      "statement": "50萬元保證金代表對『賣國』犯罪的處罰價格，因此可用額度直接評量法官是否輕縱。",
+      "status": "contradicted",
+      "contradicts": [
+        "F012"
+      ],
+      "related_facts": [
+        "F006",
+        "F010"
+      ],
+      "reasoning_notes": "保證金功能是確保程序遵守，並非刑事罰金；金額與逃亡風險之間仍可作合理檢驗，但不可當成犯罪處罰定價。"
+    },
+    {
+      "id": "C007",
+      "statement": "林宸佑因起訴後審判進行而當然不可能串證，因此不能再羈押。",
+      "status": "contradicted",
+      "contradicts": [
+        "F012"
+      ],
+      "reasoning_notes": "起訴不是勾串可能性法律上自動消失的時點；真正需檢驗尚未到庭證人、未固定證據、個別化風險與替代處分。"
+    },
+    {
+      "id": "C008",
+      "statement": "若司法問責只放大錯放後果，忽略錯押自由損害，會形成讓法官偏向繼續羈押的制度誘因。",
+      "status": "supported",
+      "supports": [
+        "F009",
+        "F010",
+        "F012",
+        "F014"
+      ],
+      "reasoning_notes": "此為由公開言論及羈押法律原則支持的規範性風險評估，並非經驗研究已證明本案法官因此改變裁定。"
+    },
+    {
+      "id": "C009",
+      "statement": "12月11日《自由時報》將未核實的『匯幣者』寫成『金主』，提高對外界傳遞的確定性。",
+      "status": "supported",
+      "supports": [
+        "F011"
+      ],
+      "reasoning_notes": "具體可重驗的標題/內文差異；『金主』與『匯幣者』不是必然同義，對法院的『竟准』為報導語氣評價。"
+    },
+    {
+      "id": "C010",
+      "statement": "12月3日交保後禁止林宸佑對外評論本案案情之限制，已經確定違憲或違法。",
+      "status": "unresolved",
+      "related_facts": [
+        "F006",
+        "F012"
+      ],
+      "reasoning_notes": "可確認媒體報導具此條件，但尚未取得完整裁定、具體禁令範圍及理由；應審查法源、必要性、比例與言論自由限制，不可據文字逕下結論。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "platform": "GitHub connector",
+      "query": "林宸佑；馬德",
+      "scope": "lichih/politics-db 預設分支程式碼搜尋",
+      "result": "not_found",
+      "notes": "未見這兩組關鍵字的程式碼搜尋結果；另掃描 sessions/cases/research/comparators 目錄，找到2026-11-24 judicial-flight-reform、2026-12-12 media-politicians-prosecutors-public-narrative等相關比較紀錄，無專屬本案session。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-15T16:07:39+08:00",
+      "platform": "web",
+      "query": "司改會 2026-01-26 林宸佑 橋檢新聞稿媒體差異；橋檢2026-05-06起訴；林宸佑12月3日交保、12月14日撤銷發回、12月15日重裁；王定宇 羅承宗發言；釋字665",
+      "scope": "2026-12-15可得公開官方原始材料、民間團體聲明、同期媒體報導及法規",
+      "result": "found",
+      "notes": "成功取得橋檢官方新聞稿入口、司改會原始聲明、憲法法庭解釋、中央社/公視/民視/自由時報相關報導；未取得原起訴書全文、兩份法院完整裁定及12月15日更晚結果。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [
+      "2026-11-24-judicial-flight-reform"
+    ],
+    "research": []
+  },
+  "notes": [
+    "截至2026-12-15T16:07:39+08:00。對2026-12-15更裁進度僅核對至中央社12:59及公視13:02文章；新裁定出爐應附時點新增記錄，不事後改寫此as-of狀態。",
+    "研究主命題：對犯罪嫌疑的證明與對每一次延押必要性的證明分離；評估原裁定是否違法以裁定當時可得資料、法定權限與調查義務為準，不以事後逃亡或未逃亡直接倒推失職。",
+    "必須分清司改會能驗證的媒體資訊差異、橋檢確有發布新聞稿、特定人員是否違法洩密及媒體/政治人物是否與檢方協作，四者證據層級不同。",
+    "可比照既有政治DB：sessions/2026-11-24-judicial-flight-reform/evidence.yaml（防逃及法官責任）；sessions/2026-12-12-media-politicians-prosecutors-public-narrative/evidence.yaml（檢媒敘事/無罪推定）；勿以對其他陣營的推斷代替個案證據。",
+    "原貼文的『政治人物-媒體-檢方聯手讓法官用自由避險』屬根據已公開語言與事件順序推導之制度風險，不能升格為高分院裁定因受指示或串通而變更的已證外部事實。",
+    "待追：12月3日橋院原具保裁定全文、12月14日高分院撤銷發回完整理由、12月15日更裁結果；檢方取得報導所謂五名中籍匯幣者資料的時間是否晚於12月3日裁定；司改會2026-01-26質疑後調查進展與責任處理；禁止對外評論案情的裁定法源及具體比例。"
+  ]
+}
