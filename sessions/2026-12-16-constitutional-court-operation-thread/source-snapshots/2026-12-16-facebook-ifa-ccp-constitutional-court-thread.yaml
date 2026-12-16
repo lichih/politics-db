@@ -1,0 +1,323 @@
+# filename: facebook-pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l.yaml
+url: https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+platform: facebook
+captured_at: "2026-12-16T00:38:07.498Z"
+adapter: "Social Capture for Research 0.13.7"
+items:
+  - id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T02:56:09.000Z"
+    relation: root
+    text: "網路上一堆人說藍白讓憲法法庭不見了..可是瑞凡..我怎麼一直看到憲法法庭有判決出來..難道我是活在平行時空？"
+  - id: "29559769913703652"
+    author: "程議"
+    timestamp: "2026-12-15T03:12:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "那個是憲法法庭自己復活，很多人有意見，另外，藍白沒有承認這個憲法法庭的正當性，所以不會送案子去。藍白沒有想到的是當沒有憲法法庭的時候獨大的就是行政權了！"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652"
+  - id: "1857220338879510"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T03:15:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "29559769913703652"
+    text: "程議 請問癱瘓的依據在哪？一直都有判決啊..我只是說明一堆人用這個當藉口說行政院長不副署的合法性..另外沒有復活這件事..憲法法庭自始至終都在運作..從來沒有不運作"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1857220338879510"
+  - id: "1198317192850930"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T03:38:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2919663971737014"
+    text: "程議 你拿已經被宣告無效（114年)早就不存在的憲法訴訟法修正案來說行政院長可以自己宣告違憲的理由?!"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1198317192850930"
+  - id: "2380294876076406"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T03:43:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1217914144099420"
+    text: "程議 然後呢？這是沒人聲請還是所聲請的不符聲請程序？你有搞清楚嗎？原因是修正案害的？我在講的是客觀事實，你說的全是你自己的臆測"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=2380294876076406"
+  - id: "1377560441054595"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T04:06:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1703526534508419"
+    text: "程議 法令還沒生效..聲請釋憲的標的是什麼？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1377560441054595"
+  - id: "1035392316281262"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T10:16:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1512305694117809"
+    text: "彭首席 我換句話說好了...現在主張憲法法庭做出的判決是合法的是不是大部分都是民進黨支持者..既然主張憲法法庭的判決是合法有效的，在行政院長不副署這個議題又以憲法法庭不能運作為由主張沒法透過憲法法庭釋憲解決爭議，這樣的主張不矛盾嗎？難不成他們也是認為現在憲法法庭的判決都是無效？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1035392316281262"
+  - id: "30124366243835711"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-15T12:08:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2383403859161470"
+    text: "彭首席 我的貼文也是針對現在憲法法庭有正常運作這點在說啊..我的認知有錯誤嗎？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=30124366243835711"
+  - id: "1049895498179589"
+    author: "程議"
+    timestamp: "2026-12-15T22:53:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1035392316281262"
+    text: |
+      楊一帆 看樣子，我們的話題沒有聚焦！
+
+      第一、依據新的憲訴法，大法官人數不足，無法做違憲宣告，等同功能被廢一半，不然114憲判字第一號是在宣告心酸的！
+
+      第二、如果沒有114年憲判字第一號今年會有新的憲判字？
+
+      第三、如果認為現在的憲法法庭是正當性無疑，立院可以送聲請解釋行政院長有沒有不副署的權力？
+
+      你就可以知道立法院的態度！
+
+      執政黨送了兩次大法官人選去立法院，全部封殺？這對嗎？
+
+      有問題的不給過合理！但是這十個人選有沒有立場是非親執政黨的？是純學者的？也封殺！
+
+      為什麼？不就是不想讓憲法法庭能無疑義的運作？
+
+      現在憲法法庭做的每一個判決都有人質疑適法性，每次都有人不出席？不是嗎？
+
+      為什麼憲法機關會運作成這樣？不然你以為國民黨這次為什麼會選輸？以為救下雙北就是贏？
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1049895498179589"
+  - id: "4536387793270741"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-16T00:04:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1049895498179589"
+    text: "程議 我的貼文焦點一直很清楚..不能以憲法法庭不能運作作藉口賦予行政院長有事前審查法令違憲與否的權力..違憲審查是司法權的核心..那請問你的重點到底是什麼"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=4536387793270741"
+  - id: "984851091167912"
+    author: "程議"
+    timestamp: "2026-12-16T00:21:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "4536387793270741"
+    text: |
+      楊一帆 重點：你覺得行政院長違憲應該怎麼做？
+
+      一、聲請憲法判決！
+
+      二、提不信任案！
+
+      請選擇？😄
+
+      不然行政院長公然違憲你對他能怎樣？
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=984851091167912"
+  - id: "2294579328126671"
+    author:
+      handle: ifa.ccp
+      display_name: "楊一帆"
+    timestamp: "2026-12-16T00:29:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "984851091167912"
+    text: "程議 行政機關對違憲法令聲請釋憲不是民主國家正常的運作模式嗎"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=2294579328126671"
+  - id: "1146108275144381"
+    author:
+      handle: justsongit
+      display_name: "彭首席"
+    timestamp: "2026-12-15T12:11:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "30124366243835711"
+    text: |
+      楊一帆 認知有沒有誤我不敢說，價值判斷嘛每個人不同。
+
+      但，我上面說的針對「憲法法庭有沒有被癱瘓一陣子，有沒有復活」，￼這問題是上面有看到提出來的，說要具體說明，￼那我有回答到問題點上面了嗎？
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1146108275144381"
+  - id: "1703526534508419"
+    author: "程議"
+    timestamp: "2026-12-15T03:50:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2380294876076406"
+    text: |
+      楊一帆 你去請立法院藍白立委聲請行政院長不副署違憲啊？
+
+      為什麼不敢？😄
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1703526534508419"
+  - id: "4693778374244556"
+    author: "程議"
+    timestamp: "2026-12-15T04:19:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "1377560441054595"
+    text: "楊一帆 聲請解釋憲法條文本身，行政院長是否有不副署的權力？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=4693778374244556"
+  - id: "1880733886402835"
+    author: "程議"
+    timestamp: "2026-12-15T03:47:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2380294876076406"
+    text: |
+      楊一帆 問一個問題？115年憲判字第一號是在115年聲請的嗎？
+
+      還是114年無法？
+
+      如果不先宣告憲訴法違憲
+
+      要怎麼審？
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1880733886402835"
+  - id: "1217914144099420"
+    author: "程議"
+    timestamp: "2026-12-15T03:31:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "29559769913703652"
+    text: |
+      楊一帆 114年憲判字第一號
+
+      114年只有一個憲判字
+
+      整整一年只有一個
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1217914144099420"
+  - id: "2216192322270232"
+    author:
+      handle: wang.bai.xiang.757327
+      display_name: "Xiang BoBo"
+    timestamp: "2026-12-15T17:53:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "30124366243835711"
+    text: |
+      楊一帆 不用跟滴滴說那麼多 浪費口水而已
+
+      他們就圖卡說什麼 照搬上來而已
+
+      實際有沒有運作 他們根本不在乎
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=2216192322270232"
+  - id: "2232948647605684"
+    author:
+      handle: wang.bai.xiang.757327
+      display_name: "Xiang BoBo"
+    timestamp: "2026-12-15T17:52:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "29559769913703652"
+    text: "程議 送過去的案子都是幽靈還是異世界？🤔"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=2232948647605684"
+  - id: "997676809758142"
+    author:
+      handle: lordyune
+      display_name: "黃方元"
+    timestamp: "2026-12-15T22:58:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "30124366243835711"
+    text: "楊一帆 沒有人想討論行政院長為什麼不送憲法法庭，不副署本身就是院長的權力，為什麼要把自己的權力送給憲法法庭審判？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=997676809758142"
+  - id: "1373888214754278"
+    author:
+      handle: shen.ming.5
+      display_name: "Shen Ming"
+    timestamp: "2026-12-15T21:05:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "29559769913703652"
+    text: "程議 他是在諷刺"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=29559769913703652&reply_comment_id=1373888214754278"
+  - id: "2370613643698951"
+    author:
+      handle: hsian.yu
+      display_name: "Hsian Yu"
+    timestamp: "2026-12-15T22:15:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "大法官藍綠都想放自己人。看看阿扁～吳乃仁～徐佳青……法律都被玩壞了。台灣問題很多，選舉的時候不討論解決問題，只討論誰比較愛台灣……"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=2370613643698951"
+  - id: "1891253733001647"
+    author:
+      handle: lei.wen.teng
+      display_name: "雷文騰"
+    timestamp: "2026-12-16T00:18:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2370613643698951"
+    text: |
+      Hsian Yu 你是不是搞不清楚大法官跟法官？
+
+      請問哪一個憲法判決跟他們三人有關係❤️
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=2370613643698951&reply_comment_id=1891253733001647"
+  - id: "4421279851422489"
+    author:
+      handle: yang.zhi.wei.369516
+      display_name: "楊智惟"
+    timestamp: "2026-12-16T00:01:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: "2370613643698951"
+    text: "Hsian Yu 重點他們愛的是錢才可惡"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=2370613643698951&reply_comment_id=4421279851422489"
+  - id: "3691559067675874"
+    author:
+      handle: deathbead
+      display_name: "Andy Wang"
+    timestamp: "2026-12-16T00:02:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "因為青鳥很好騙~"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=3691559067675874"
+  - id: "4625821981021434"
+    author:
+      handle: gimi.shi.9
+      display_name: "水映真"
+    timestamp: "2026-12-15T23:47:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "600萬人支持你敢嘴？"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=4625821981021434"
+  - id: "1198284999401829"
+    author:
+      handle: xie.pei.xi.984253
+      display_name: "謝沛錫"
+    timestamp: "2026-12-15T21:58:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "你是"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=1198284999401829"
+  - id: "1038139789341770"
+    author:
+      handle: lei.wen.teng
+      display_name: "雷文騰"
+    timestamp: "2026-12-16T00:17:00.000Z"
+    relation:
+      kind: direct_reply
+      parent_id: pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l
+    text: "不是「一直」有憲法判決出來，是憲法法庭被癱瘓了一整年之後，有一部分的大法官覺得自己的職權應該是憲法賦予，不能被位階比較低的法律癱瘓，所以才繼續行使職權。"
+    url: "https://www.facebook.com/ifa.ccp/posts/pfbid02PE2AjRDvT1wr7ze84pohciPZdoezyy5L3YkXJ3JR8rxkAwiqGUPSFdoMuc67w1n1l?comment_id=1038139789341770"
