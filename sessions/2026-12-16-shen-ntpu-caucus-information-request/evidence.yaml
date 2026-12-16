@@ -1,0 +1,751 @@
+{
+  "session": {
+    "id": "2026-12-16-shen-ntpu-caucus-information-request",
+    "project": "Politics",
+    "title": "民眾黨團函詢國立臺北大學沈伯洋兼職、研究計畫：周立軒原文、公文及國會索資法制對照",
+    "started_at": "2026-12-16T20:33:08+08:00",
+    "updated_at": "2026-12-16T20:39:37+08:00",
+    "status": "active"
+  },
+  "topics": [
+    "沈伯洋",
+    "周立軒（周軒）",
+    "吳皇昇",
+    "民眾黨立法院黨團",
+    "國立臺北大學",
+    "國會索資",
+    "教師兼職",
+    "研究計畫",
+    "管理費",
+    "政府資訊公開法",
+    "憲法法庭113年憲判字第9號",
+    "選擇性揭露",
+    "媒體轉述"
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "source_type": "primary",
+      "publisher": "周立軒 Threads @victor31429",
+      "title": "選舉完，秋後算帳的時間到了？",
+      "url": "https://www.threads.com/@victor31429/post/DhAbX0JI5U2",
+      "published_at": "2026-12-16T18:49:53+08:00",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "經PTT轉錄的分享連結進入本人原帖，直接讀取全文及DOM time datetime=2026-12-16T10:49:53.000Z。",
+        "本人附一張可辨讀公文影像。"
+      ]
+    },
+    {
+      "id": "S002",
+      "source_type": "primary",
+      "publisher": "民眾黨立法院黨團函（周立軒公開影像）",
+      "title": "2026-12-15函詢國立臺北大學（公開之第1頁影像）",
+      "url": "https://www.threads.com/@victor31429/post/DhAbX0JI5U2/media",
+      "published_at": "2026-12-15",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "原始貼文媒體檢視器直接視讀，與吳皇昇另行標示紅線的影像交叉核對。",
+        "圖上方傳真列2026/12/15 15:00、頁01/01；底端紙本頁碼第1頁共2頁。僅確認公開第1頁所載文字；並未取得校方原始收文、第二頁或教育部回函。",
+        "不將兩個帳號發布同一影像視作兩份獨立原始公文，不保存非必要聯絡資料。"
+      ]
+    },
+    {
+      "id": "S003",
+      "source_type": "primary",
+      "publisher": "吳皇昇 Facebook",
+      "title": "周軒？你還好嗎？（回應周立軒索資貼文）",
+      "url": "https://www.facebook.com/huangsheng.wu.1/posts/pfbid0ZTUCMwMQe5mWgGP4y29VyaBgAttrWzbxVTdHha7jy7DHHdP8QrngPxCV6ot8CFCQl",
+      "published_at": "2026-12-16T19:45:00+08:00",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者 Social Capture for Research 0.13.7 captured_at=2026-12-16T12:33:08.060Z；已從目前開啟的瀏覽器 tab 直接核對根貼文及兩張圖。",
+        "第一張是周軒貼文截圖：https://www.facebook.com/photo/?fbid=10161728180587395&set=pcb.10161728180907395；第二張是函第1頁標示紅線的圖。",
+        "所附留言包含任職、網軍哄抬等未核實指控；不據此判定個人受雇關係或協同操作，亦不編列留言者名冊。"
+      ]
+    },
+    {
+      "id": "S004",
+      "source_type": "primary",
+      "publisher": "吳皇昇 Facebook（公文標示圖）",
+      "title": "黨團函第1頁之紅線標示影像",
+      "url": "https://www.facebook.com/photo/?fbid=10161728180722395&set=pcb.10161728180907395",
+      "published_at": "2026-12-16",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "獨立打開附件視讀，說明一、五與周本人所貼影像一致；紅線是後製標示。"
+      ]
+    },
+    {
+      "id": "S005",
+      "source_type": "secondary",
+      "publisher": "PTT.BEST（HatePolitics轉錄）",
+      "title": "[轉錄] 周軒 threads 選舉完秋後算帳？",
+      "url": "https://www.ptt.best/bbs/HatePolitics/M.1797418474.A.9C0.html",
+      "published_at": "2026-12-16T18:54:32+08:00",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋索引提供分享連結 https://www.threads.com/share/_9xhBRAK4；原文已直接由S001核實。"
+      ]
+    },
+    {
+      "id": "S006",
+      "source_type": "secondary",
+      "publisher": "民視新聞網／徐子為",
+      "title": "快新聞／選後算帳？白營竟向台北大學索資「要沈伯洋研究計畫清單」　還限明中午前給",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C16W0614",
+      "published_at": "2026-12-16T19:29:00+08:00",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "直接開啟內文；刊載周立軒的指稱與追殺框架，但未交代公文說明一及五的實際條件。",
+        "報導另稱周立軒為沈伯洋團隊媒宣中心召集人、國會助理；此為媒體所述身分，與留言主張其他雇主、網軍並非同一命題。"
+      ]
+    },
+    {
+      "id": "S007",
+      "source_type": "primary",
+      "publisher": "法務部（臺北市法規查詢系統公開函釋）",
+      "title": "105年5月12日法律字第10500563480號書函",
+      "url": "https://laws.gov.taipei/Law/Interpretation/Content/FE286174",
+      "published_at": "2016-05-12",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "回覆個別立委國會辦公室；以個人或辦公室名義請求資料，原則適用政府資訊公開法，不能直接等同院會調閱權。",
+        "本函所述為個別立委、國會辦公室，不逕稱其已明文解決所有黨團函詢之法律定位。"
+      ]
+    },
+    {
+      "id": "S008",
+      "source_type": "primary",
+      "publisher": "全國法規資料庫",
+      "title": "政府資訊公開法（第12、16、17、18條）",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0020026",
+      "published_at": "2005-12-28",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第16條否准須書面敘明理由，第18條依法限制公開、部分可分離原則；第17條規定非本機關作成/取得時之轉介。",
+        "第12條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=I0020026；一般申請原則15日准駁、必要時延長15日，涉及特定人權益的通知及表示意見期間10日（已同意例外）。"
+      ]
+    },
+    {
+      "id": "S009",
+      "source_type": "primary",
+      "publisher": "憲法法庭／司法院",
+      "title": "113年憲判字第9號判決摘要（理由219–225段）",
+      "url": "https://www.judicial.gov.tw/tw/cp-1887-1187874-5cd85-1.html",
+      "published_at": "2024-10-25",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "核對判決摘要第220–224段，另核對憲法法庭判決搜尋索引第223段。",
+        "正式判決：https://cons.judicial.gov.tw/docdata.aspx?fid=97&id=352966；本次全文頁開啟未成功，使用司法院摘要及索引，不冒稱逐段完整閱讀正式判決。"
+      ]
+    },
+    {
+      "id": "S010",
+      "source_type": "primary",
+      "publisher": "教育部",
+      "title": "公立各級學校專任教師兼職處理原則（112年2月2日修正版）",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030281",
+      "published_at": "2023-02-02",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第十點原則上事前申請並由學校書面核准，另有免核准情形。112年2月4日生效：https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029018/ch05/type2/gov40/num11/Eg.htm。",
+        "該版不能直接倒灌至2017–2022各年度；需逐次核對當時版本及具體職務類型。"
+      ]
+    },
+    {
+      "id": "S011",
+      "source_type": "primary",
+      "publisher": "國立臺北大學",
+      "title": "國立臺北大學產學合作實施辦法（111年12月14日修正）",
+      "url": "https://cms-carrier.ntpu.edu.tw/uploads/1111214_50458bd9b8.pdf",
+      "published_at": "2022-12-14",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第三至六條：適用範圍內由學校核可、簽約、統收統支，依不同計畫及委託方規定提列管理費。",
+        "沿革列2017-11-08修正前身建教合作辦法。不能假定單一版涵蓋所有研究計畫與全期間。"
+      ]
+    },
+    {
+      "id": "S012",
+      "source_type": "primary",
+      "publisher": "國立臺北大學",
+      "title": "國立臺北大學專任教師兼職或借調營利事業機構或團體回饋辦法",
+      "url": "https://cms-carrier.ntpu.edu.tw/uploads/1110427_52_baaa28f805.pdf",
+      "published_at": "2022-04-27",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "第2至4條所規範為教師依法至與學校建立產學合作之營利事業機構或團體兼職／借調，特定期間須簽約與收取學術回饋金；不等於所有校外兼職都應繳回饋金。"
+      ]
+    },
+    {
+      "id": "S013",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "內政部：李貞秀索資須守憲法分際　解職權仍在立法院",
+      "url": "https://www.cna.com.tw/news/aipl/202602060243.aspx",
+      "published_at": "2026-02-06",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "此前內政部曾就個別立委／辦公室索資適用政府資訊公開法及依法拒絕的界線說明；用以比對行政機關公開立場，不作為法源替代。"
+      ]
+    },
+    {
+      "id": "S014",
+      "source_type": "secondary",
+      "publisher": "politics-db既有事證",
+      "title": "2022科技部補助陰謀論研究：台灣民主實驗室雲端保管受試資料與申請機構監督責任",
+      "url": "https://github.com/lichih/politics-db/blob/main/sessions/2026-11-26-doublethinklab-study-data-custody/evidence.yaml",
+      "published_at": "2026-11-26",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "本次已讀取原YAML；既案連結公開招募公告及當年適用補助要點，說明機構監督、資料保存議題具有既存研究脈絡；不是這次發函起因或沈伯洋違法的證明。"
+      ]
+    },
+    {
+      "id": "S015",
+      "source_type": "primary",
+      "publisher": "林楚茵 Threads @linchuyin1010",
+      "title": "回覆周立軒索資貼文",
+      "url": "https://www.threads.com/@linchuyin1010/post/DhAcWVPEsi7",
+      "published_at": "2026-12-16",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "在周本人原文留言串直接觀察：提醒民眾黨立委中亦有在學校教書者，質疑是否會查到自己人。"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "statement": "2026-12-16 18:49:53（台灣時間），周立軒發文質疑民眾黨團直接向國立臺北大學索取沈伯洋資料，並以選後秋後算帳提問開頭。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S001",
+        "S005"
+      ],
+      "evidence_summary": "直接核實原文：他稱索取任教期間所有兼職、研究計畫，若校方交不出則須附法律意見，12/17中午前回覆。",
+      "verification_notes": [
+        "此為周本人公開說法；其附件是S002。"
+      ],
+      "tags": [
+        "原文",
+        "索資"
+      ]
+    },
+    {
+      "id": "F002",
+      "statement": "周立軒自己發布的黨團函影像，說明一載民眾黨團先向教育部索取校外兼職及研究計畫核准清冊，教育部答稱審核管理屬學校權責且未持有相關資料，故再向北大索取。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "evidence_summary": "兩張影像均能直接讀到此段。",
+      "verification_notes": [
+        "核實公文所載的程序說明，而非已直接取得先前往返函件；教育部實際回函內容、日期、文號待查。",
+        "周原文沒有交代此段；並非吳皇昇單方面新增的說法。"
+      ],
+      "tags": [
+        "公文",
+        "教育部",
+        "程序"
+      ]
+    },
+    {
+      "id": "F003",
+      "statement": "黨團函說明二、三請求2017年任教起經校方核准的校外兼職清冊，以及經校方許可承接之國內外委託及補助研究計畫清冊。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "evidence_summary": "兼職欄位含機構、職務、期間、有無報酬及核准日期；研究欄位含透過校外法人、學會或民間團體承接者，計畫名稱、委託補助機關、簽約主體、金額、執行期間、核准日期與管理費繳納情形。",
+      "verification_notes": [
+        "不等同所有私人工作或全部研究原始資料；範圍係校方核准／許可及相關紀錄。亦非命令非持有人自行調查第三人。"
+      ],
+      "tags": [
+        "公文",
+        "範圍"
+      ]
+    },
+    {
+      "id": "F004",
+      "statement": "黨團函說明四對未另編清冊的情形允許提供既有核准紀錄或行政文件；若無核准紀錄則請明確說明。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "evidence_summary": "公文對清冊不存在與核准紀錄不存在提供替代回覆路徑。",
+      "verification_notes": [
+        "未要求無紀錄時一律提出法律意見；不存在、依法限制提供、尚未整理或來不及並非同一狀況。"
+      ],
+      "tags": [
+        "公文",
+        "替代回覆"
+      ]
+    },
+    {
+      "id": "F005",
+      "statement": "黨團函說明五要求2026-12-17中午前以電子郵件回覆，且若部分資料依法限制提供，請具體說明法律依據及理由，交付其餘得公開者。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "evidence_summary": "公文標明可不用正式函覆，請求清冊為Excel格式；法律理由限定在依法限制提供之情形。",
+      "verification_notes": [
+        "不是無條件全面交付；亦非所有未能交付的情況皆須另附一份法律意見。",
+        "第1頁未見拒絕提供的處罰威脅，未知第二頁內容。"
+      ],
+      "tags": [
+        "公文",
+        "拒絕理由",
+        "部分提供"
+      ]
+    },
+    {
+      "id": "F006",
+      "statement": "公開影像函載發文日期2026年12月15日，傳真列為同日15:00；要求12月17日中午前回覆。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S002",
+        "S004"
+      ],
+      "evidence_summary": "以影像傳真時間計，至所要求的截止時間為45小時；索取範圍自2017年起至函詢時。",
+      "verification_notes": [
+        "傳真列不是已驗證的實際送達時間；不能據此確證校方實際可用整備時間。",
+        "回覆期限偏短、請求內容具體且涵蓋多年，此可構成合理討論點；並非自身證明動機或強制處罰。"
+      ],
+      "tags": [
+        "時序",
+        "期限"
+      ]
+    },
+    {
+      "id": "F007",
+      "statement": "周立軒本人媒體附件與吳皇昇標示公文皆顯示紙本第1頁共2頁，公開可辨識的內容僅為第1頁。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004"
+      ],
+      "evidence_summary": "周的附件只有一張公文影像；吳的兩張圖分別為周貼文截圖與同一公文第1頁。",
+      "verification_notes": [
+        "不以影像上方傳真頁01/01推翻紙本頁碼；可能是單頁傳真擷取，但未取得第二頁或完整原件。"
+      ],
+      "tags": [
+        "證據邊界"
+      ]
+    },
+    {
+      "id": "F008",
+      "statement": "吳皇昇於2026-12-16 19:45發文，以公文說明一、五反駁周立軒；其對這兩點的引述與周本人附件相符。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S003",
+        "S004",
+        "S002"
+      ],
+      "evidence_summary": "吳另以問政監督與校務管理作理由，並反問沈過往兼職／研究計畫是否有問題。",
+      "verification_notes": [
+        "前兩項文字可核對；反問不構成違規證據，也不代表發函已經證成所有資料都應公開。"
+      ],
+      "tags": [
+        "對照",
+        "回應"
+      ]
+    },
+    {
+      "id": "F009",
+      "statement": "民視新聞網於2026-12-16 19:29發稿，沿用周立軒所述未交資料須附法律意見及選後追殺框架，未在正文列出先向教育部索資或依法限制部分提供的條件。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S006",
+        "S001",
+        "S002"
+      ],
+      "evidence_summary": "文章在吳皇昇19:45回應前發布，但周自己18:49已公開附上有此條款的影像。",
+      "verification_notes": [
+        "證明報導呈現與原公開文件內容有所落差；不據此推定編採流程或故意程度。"
+      ],
+      "tags": [
+        "媒體轉述",
+        "選擇性呈現"
+      ]
+    },
+    {
+      "id": "F010",
+      "statement": "105年法務部函釋區分立委個人／國會辦公室的問政請求與立法院法定職權調取；前者原則上適用政府資訊公開法。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S007",
+        "S013"
+      ],
+      "evidence_summary": "個別立委一般索資並非不存在法律途徑；受限資訊須依法處理，並判斷公益。",
+      "verification_notes": [
+        "此函釋不直接證明本件黨團的一切法律效力。"
+      ],
+      "tags": [
+        "法律",
+        "一般索資"
+      ]
+    },
+    {
+      "id": "F011",
+      "statement": "政府資訊公開法第16、18條設有否准說明及部分公開制度，第12條另定一般申請的准駁及特定人表示意見期間。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S008"
+      ],
+      "evidence_summary": "第16條全部或部分駁回須書面記理由；第18條個人隱私、職業秘密、營業秘密等受限制並有公益等例外，可分離之其餘部分公開；第12條原則15日准駁，必要延長不逾15日，涉特定人權益原則通知其10日內表示意見。",
+      "verification_notes": [
+        "若本案依政資法申請程序處理，黨團自行請求的12/17期限不會取代法定程序；本案文件未明示依何法辦理。"
+      ],
+      "tags": [
+        "法律",
+        "資訊公開"
+      ]
+    },
+    {
+      "id": "F012",
+      "statement": "113年憲判字第9號理由第220至224段區分立法院參考資料獲取、文件調閱之決議程序及拒絕理由。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S009"
+      ],
+      "evidence_summary": "參考資料獲取經院會或委員會決議；調閱原本或與原本內容相符之複本、繕本、影本應經院會決議；相關機關於充分說明理由後得部分或全部不提供。",
+      "verification_notes": [
+        "本案出示為黨團函，未見院會／委員會決議；非僅由黨團函即可取得正式調取權或當然強制效力。"
+      ],
+      "tags": [
+        "法律",
+        "國會調查權"
+      ]
+    },
+    {
+      "id": "F013",
+      "statement": "教育部112年兼職處理原則第十點規定適用教師兼職原則事先申請、學校書面核准，另有免核准之情形。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S010"
+      ],
+      "evidence_summary": "這使校方核准紀錄成為可檢視的行政管理項目。",
+      "verification_notes": [
+        "2017起各年應適用該時版本、兼行政職務與否、兼職種類及例外，不可逕用2023版本認定歷史個案違法。"
+      ],
+      "tags": [
+        "教師兼職",
+        "學校權責"
+      ]
+    },
+    {
+      "id": "F014",
+      "statement": "國立臺北大學公開的2022年產學合作實施辦法第3至6條規範校方核可、書面契約、計畫管理費及校方經費處理。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S011"
+      ],
+      "evidence_summary": "針對該辦法範圍內之計畫，核准、簽約及管理費不是單純私人資料，而是具體校務管理與財務制度的查核項目。",
+      "verification_notes": [
+        "仍需按實際計畫性質及歷年適用規範確認；並非所有校外研究一律須繳相同費率。"
+      ],
+      "tags": [
+        "研究計畫",
+        "管理費"
+      ]
+    },
+    {
+      "id": "F015",
+      "statement": "北大2022年專任教師兼職或借調營利事業機構或團體回饋辦法對特定兼職／借調訂有合作與學術回饋金制度。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S012"
+      ],
+      "evidence_summary": "範圍侷限於與校方建立產學合作關係之營利機構或團體，符合條件時收取回饋金並納入校務基金。",
+      "verification_notes": [
+        "研究計畫管理費與教師兼職學術回饋金是不同制度；不可混為一談或推論沈必然應繳。"
+      ],
+      "tags": [
+        "學術回饋金",
+        "財務監督"
+      ]
+    },
+    {
+      "id": "F016",
+      "statement": "既有2026-11-26研究已記錄2022科技部補助研究、臺北大學與台灣民主實驗室合作的招募公開資料及當時申請機構督導、研究原始資料保存規範。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S014"
+      ],
+      "evidence_summary": "說明北大與校外團體合作之監督責任有本次事件之前的公共研究議題；不是單純因選舉結束才出現的議題。",
+      "verification_notes": [
+        "此處引用既有事證session的核實界線，而非據其斷言是黨團本次索資的真正起因，亦不證明任何個案違規。"
+      ],
+      "tags": [
+        "既有資料",
+        "研究監督"
+      ]
+    },
+    {
+      "id": "F017",
+      "statement": "林楚茵在周立軒原帖回覆提醒民眾黨八位立委中也有在學校任教者，質疑是否查到自己人。",
+      "status": "verified",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "source_ids": [
+        "S015"
+      ],
+      "evidence_summary": "實際公開回覆將議題連結至其他黨團成員；可作跨黨一致適用兼職及研究核准制度之比較起點。",
+      "verification_notes": [
+        "不把曾任教等同違規，亦未核對其所指的每一位立委個案。"
+      ],
+      "tags": [
+        "一致性",
+        "公開回覆"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "statement": "公開的黨團函未交代先向教育部索資，顯示直接跳過教育部。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F002"
+      ],
+      "related_facts": [
+        "F001"
+      ],
+      "reasoning_notes": "直接發函北大屬實，但公開函明載先索教育部；對公文內容的解讀不成立。先前往返函件尚未取得，不能進一步獨立驗證回函日期及內容。"
+    },
+    {
+      "id": "C002",
+      "statement": "北大只要交不出資料，就必須另附法律意見。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F004",
+        "F005"
+      ],
+      "related_facts": [
+        "F001",
+        "F011"
+      ],
+      "reasoning_notes": "實際有兩種不同回覆路徑：未有清冊、無核准紀錄的說明；依法限制提供的具體法律依據及理由。後者是部分公開、限制提供的條件，不是任意未能交件的統一要求。"
+    },
+    {
+      "id": "C003",
+      "statement": "函詢私人任教資料完全不涉及公共事務與校務監督。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F003",
+        "F013",
+        "F014",
+        "F015"
+      ],
+      "related_facts": [
+        "F016"
+      ],
+      "reasoning_notes": "核准、契約及校務基金管理具有可檢驗的公務管理及財務意義。特定教師之個資、營業秘密及必要性仍須逐案評估。"
+    },
+    {
+      "id": "C004",
+      "statement": "黨團發函本身即等同院會正式調取、北大負有12月17日中午前全面交件的法定強制義務。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [
+        "F005",
+        "F011",
+        "F012"
+      ],
+      "related_facts": [
+        "F006",
+        "F007",
+        "F010"
+      ],
+      "reasoning_notes": "尚無院會或委員會決議、強制法律效果的證據；一般函詢可能有合法路徑，但不可混同正式調取程序。特定期限亦不得逕認為法定強制義務。"
+    },
+    {
+      "id": "C005",
+      "statement": "周立軒對索資的描述欠缺會影響讀者判斷的關鍵條件，民視報導亦未補入。",
+      "status": "supported",
+      "supports": [
+        "F001",
+        "F002",
+        "F003",
+        "F004",
+        "F005",
+        "F009"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F008"
+      ],
+      "reasoning_notes": "對照其本人同時附圖即可核實，省略先詢教育部、校方核准或許可範圍、無紀錄及依法限制回覆的分流；不需假定其主觀故意或編採串通。"
+    },
+    {
+      "id": "C006",
+      "statement": "這次索資已證實是選後秋後算帳或政治報復。",
+      "status": "unresolved",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F001",
+        "F002",
+        "F003",
+        "F006",
+        "F007",
+        "F016"
+      ],
+      "reasoning_notes": "個案具名及選後時序可支持提出政治疑問，但公文列有具體校務管理項目、先洽教育部且已有更早相關研究脈絡；目前不能由選後時間單獨認定報復。缺教育部前函日期、發函前研究與決策紀錄、跨黨同類索資比較。"
+    },
+    {
+      "id": "C007",
+      "statement": "沈伯洋已被證實未依規核准兼職、未繳管理費或從事違法研究。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F003",
+        "F008",
+        "F013",
+        "F014",
+        "F015"
+      ],
+      "reasoning_notes": "索資目的是取得資料，不是已取得違規證據；須待校方實際紀錄、當時規範、契約、款項及例外條件。反問、緊張或反對索資本身不是違規證據。"
+    },
+    {
+      "id": "C008",
+      "statement": "12月15日發函要求12月17日中午回覆多年度資料，期限較短。",
+      "status": "supported",
+      "supports": [
+        "F006",
+        "F011"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "reasoning_notes": "可合理檢視行政負擔、資料整理可行性、第三人權益與延期處理；不能從短期限單獨推定非法或強制。"
+    },
+    {
+      "id": "C009",
+      "statement": "同樣教師兼職與研究計畫規則應對不同政黨公職人員一致適用。",
+      "status": "supported",
+      "supports": [
+        "F013",
+        "F014",
+        "F015"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F017"
+      ],
+      "reasoning_notes": "規範按教師及計畫類型而非政治陣營適用；是否針對特定人索資、何種範圍及不同案例事實，仍需比較。此為制度判準而非列名指控。"
+    }
+  ],
+  "searches": [
+    {
+      "id": "Q001",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "目前開啟的本機瀏覽器",
+      "query": "吳皇昇Facebook貼文及兩張附件",
+      "scope": "原頁與相片檢視",
+      "result": "found",
+      "notes": "核實原文、發布時間及兩張附件；逐頁辨讀公文第1頁。"
+    },
+    {
+      "id": "Q002",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "web search + 瀏覽器",
+      "query": "周軒 沈伯洋 台北大學 兼職 索資 12月16日 選舉完 秋後算帳；site:threads.com/@victor31429",
+      "scope": "周本人原帖／分享鏈結、附件與媒體轉述",
+      "result": "found",
+      "notes": "PTT轉錄提供分享連結，瀏覽器直接確認S001及S002、林楚茵回覆；民視S006直接讀取。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "GitHub",
+      "query": "politics-db 搜尋 沈伯洋 兼職／索資；遞迴tree main 及既有session",
+      "scope": "既有案例／研究／事證",
+      "result": "partial",
+      "notes": "GitHub程式碼搜尋未回傳匹配；tree確認已有沈伯洋與研究監督個案，直接讀取2026-11-26既案與2026-12-16直播抖內案；未找到本件獨立session。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "web search",
+      "query": "立法委員索資 政府資訊公開法 法務部 個人 國會辦公室；113憲判9 文件資料調取；政府資訊公開法12、16、18條",
+      "scope": "一般索資法規及正式立法院調查權界線",
+      "result": "found",
+      "notes": "找到105年法務部函釋、政資法與憲法法庭判決摘要。"
+    },
+    {
+      "id": "Q005",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "web search",
+      "query": "國立臺北大學 專任教師兼職／產學合作 管理費；教育部 公立各級學校專任教師兼職處理原則",
+      "scope": "北大校務規則、核准責任及歷史版本",
+      "result": "partial",
+      "notes": "查到2023教育部原則及2022北大兩份規範、產學合作沿革；未完成2017至今每個歷史版本及每筆計畫比對。"
+    },
+    {
+      "id": "Q006",
+      "observed_at": "2026-12-16T20:37:20+08:00",
+      "platform": "原始公開附件及當日web查詢",
+      "query": "沈伯洋 台北大學 黨團 索資 周軒 2026 12 16",
+      "scope": "教育部回函、公文第二頁、北大回覆或其他佐證",
+      "result": "partial",
+      "notes": "取得同一公文第一頁及兩方公開言論；截至本次查核未取得教育部原始回函、紙本第二頁或北大正式回覆。12/17中午尚未到；不能判定是否回覆、延長或拒絕。"
+    }
+  ],
+  "promotion": {
+    "cases": [],
+    "comparators": [],
+    "research": []
+  },
+  "notes": [
+    "本session保留可核對之公開政治事證，未查證的社群留言指控不轉寫為事實；沒有冒稱已取得實際私人兼職和研究資料。",
+    "後續優先：取得12/15前教育部索資及正式回函（日期、內容）；北大公文完整兩頁、收文時間、准駁與延期說明；跨政黨同類校務索資先例；按時間與個案類型核對兼職、產學合作、國科會補助等規範。",
+    "這次最重要的事證不是評論者之身分，而是周本人附圖已包含其敘述省略的兩種條件；民視報導的轉述也應以同一文件對照。"
+  ]
+}
