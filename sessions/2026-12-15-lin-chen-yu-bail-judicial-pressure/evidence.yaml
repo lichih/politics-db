@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "林宸佑（馬德）交保與抗告：偵查洩密、法官究責言論及羈押必要性",
     "started_at": "2026-12-15T16:07:39+08:00",
-    "updated_at": "2026-12-15T16:07:39+08:00",
+    "updated_at": "2026-12-17T19:12:34+08:00",
     "status": "active"
   },
   "topics": [
@@ -18,7 +18,13 @@
     "媒體敘事",
     "王定宇",
     "羅承宗",
-    "司法武器化"
+    "司法武器化",
+    "國民法官",
+    "國民參與審判轉軌",
+    "鄭銘謙",
+    "高金枝",
+    "張雅琳",
+    "國家機密"
   ],
   "sources": [
     {
@@ -232,6 +238,125 @@
       "retrieval_status": "reachable",
       "notes": [
         "報導12/03原審認為已羈押約11個月、事證蒐集一定程度、勾串滅證風險降低；12/15中午重裁結果未定。"
+      ]
+    },
+    {
+      "id": "S017",
+      "source_type": "primary",
+      "publisher": "聯合報 Facebook",
+      "title": "馬德案誰審？法務部長嗆司法院秘書長「不要插嘴」 反挨批「你說謊」",
+      "url": "https://www.facebook.com/udnplus/posts/pfbid035uoA97mt32yQnuWrPN3p7cHb2ks9xSJYHn5pEuDNcoY2wPD4GAdqzbLKEfsTAacl",
+      "published_at": "2026-12-17T12:17:00+08:00",
+      "observed_at": "2026-12-17T19:03:16.402+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 Social Capture for Research 0.13.7 原始擷取，captured_at=2026-12-17T11:03:16.402Z；讀取擷取檔核對，非本次直接開啟 Facebook 網頁。",
+        "主文指向聯合報同日報導；僅保存媒體主文及新聞入口，個人留言無涉案件事實，未匯入。"
+      ]
+    },
+    {
+      "id": "S018",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "馬德案誰審？法務部長嗆司法院秘書長「不要插嘴」 反挨批「你說謊」",
+      "url": "https://udn.com/news/story/7321/9945781",
+      "published_at": "2026-12-17T12:05:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "搜尋索引可核對王聖藜報導、質詢人、雙方互嗆及部長主張修法；直接開啟原文受限，細節另以 Newtalk 可讀全文核對。"
+      ]
+    },
+    {
+      "id": "S019",
+      "source_type": "secondary",
+      "publisher": "Newtalk新聞",
+      "title": "馬德案掀院檢互槓！鄭銘謙嗆「別插嘴」 高金枝回敬「你都講謊話」",
+      "url": "https://newtalk.tw/news/view/2026-12-17/1077465",
+      "published_at": "2026-12-17T11:27:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "全文可讀，記者金大鈞；報導張雅琳質詢時雙方關於罪名、證據開示、聲請轉軌、羈押及修法的具體發言。",
+        "同一質詢的媒體報導交叉核對，未取得完整原始錄影或逐字稿；報導中的發言不等於卷證事實已獨立證實。"
+      ]
+    },
+    {
+      "id": "S020",
+      "source_type": "primary",
+      "publisher": "臺灣橋頭地方法院",
+      "title": "臺灣橋頭地方法院115年度國審強處更一字第1號被告林宸佑涉嫌貪污治罪條例等國民參與審判案件新聞稿",
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1668912-29841-1.html",
+      "published_at": "2026-12-15",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "官方原始新聞稿，列裁定主文及主要理由；非裁定書完整全文，也非涉案犯罪證明。"
+      ]
+    },
+    {
+      "id": "S021",
+      "source_type": "secondary",
+      "publisher": "聯合新聞網",
+      "title": "「馬德」70萬交保再遭撤銷 高雄高分院今發回橋頭地院二度更裁",
+      "url": "https://udn.com/news/story/7321/9945414",
+      "published_at": "2026-12-17T10:34:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "記者巫鴻瑋報導12/03、12/04、12/14、12/15、12/17程序進度；轉述橋檢第二次抗告之理由。"
+      ]
+    },
+    {
+      "id": "S022",
+      "source_type": "secondary",
+      "publisher": "公視新聞網",
+      "title": "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
+      "url": "https://news.pts.org.tw/article/840189",
+      "published_at": "2026-12-15T19:52:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導第一次更裁結果及檢方再抗告，更新於當日20:27。"
+      ]
+    },
+    {
+      "id": "S023",
+      "source_type": "secondary",
+      "publisher": "TVBS新聞網",
+      "title": "快訊／前主播「馬德」才交保！檢二度抗告成功　發回地院開羈押庭",
+      "url": "https://news.tvbs.com.tw/local/4066461",
+      "published_at": "2026-12-17T10:30:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "轉述高雄高分院的案號及撤銷發回主文；未取得完整裁定理由。"
+      ]
+    },
+    {
+      "id": "S024",
+      "source_type": "secondary",
+      "publisher": "民視新聞網",
+      "title": "最新／前中天主播「馬德」交保又被撤！再度重返羈押庭　婦人喊加油畫面曝",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0370",
+      "published_at": "2026-12-17T13:53:00+08:00",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導被告下午到橋頭地院，預定14:30重開羈押庭；非當日更裁結果。"
+      ]
+    },
+    {
+      "id": "S025",
+      "source_type": "primary",
+      "publisher": "司法院",
+      "title": "國民法官制度（第6條不行國民參與審判裁定）",
+      "url": "https://www.judicial.gov.tw/tw/dl-105080-9f54f1361696493b9b5e1ee96f8a28ff.html#page=24",
+      "published_at": "",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "司法院制度簡介，搜尋結果載明法院依職權或聲請、聽取意見後得裁定不行國民參與審判，含有事實足認顯不適當之事由；非本案聲請或裁定原文。"
       ]
     }
   ],
@@ -475,6 +600,178 @@
         "research_gap",
         "as_of"
       ]
+    },
+    {
+      "id": "F016",
+      "statement": "2026-12-15橋頭地院115年度國審強處更一字第1號更裁，70萬元具保停止羈押，新增向派出所定期報到及電子腳鐶；並維持限制住居、出境出海8個月、不得接觸相關證人及接觸騷擾相關司法人員、不得向辯護人以外的人揭露或公開評論發布案情等條件。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S020",
+        "S022"
+      ],
+      "evidence_summary": "法院新聞稿列出主文六項條件；媒體同日報導已更裁。",
+      "verification_notes": [
+        "F008、F015保留12/15較早觀察時點；本筆補足同日下午結果。",
+        "不得將准予具保解釋成法院認定犯罪嫌疑或全部風險不存在。"
+      ],
+      "tags": [
+        "bail",
+        "speech",
+        "electronic_monitoring"
+      ]
+    },
+    {
+      "id": "F017",
+      "statement": "橋頭地院12/15公布更裁理由，記載起訴後羈押已近7個月、加計偵查共近11個月且接近羈押屆滿期限；另以訴訟進展、被告可能逐漸知悉檢方證據及從重量刑請求認有逃亡之虞，採用較高保金與多重替代措施。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S020"
+      ],
+      "evidence_summary": "法院公開理由明示時間、風險及具保附帶措施；這是裁定機關的公開說明，不是獨立驗證其風險判斷。",
+      "verification_notes": [
+        "法院未提供完整卷證；仍須追查個別具體風險、替代措施效果與禁言法源。"
+      ],
+      "tags": [
+        "detention",
+        "court_reasoning",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "F018",
+      "statement": "橋頭地檢署於12/15更裁70萬元交保後再次抗告，主張國安案件具有隱密、組織與跨境性，即使增設科技監控，仍擔憂勾串、滅證及逃亡並稱恐有國安破口。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S021",
+        "S022"
+      ],
+      "evidence_summary": "兩家報導確認檢方第二次抗告及公開理由；未取得抗告書原文或支撐理由的具體卷證。",
+      "verification_notes": [
+        "抗告理由是檢方主張，不能將風險當作已實現的事實。"
+      ],
+      "tags": [
+        "prosecutor_statement",
+        "bail"
+      ]
+    },
+    {
+      "id": "F019",
+      "statement": "2026-12-17高雄高分院第二次撤銷橋頭地院具保及科技監控裁定，發回另裁；據TVBS轉述院方通知，案號115年度國審抗字第13號、115年度科控抗字第3號。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S021",
+        "S023"
+      ],
+      "evidence_summary": "高分院程序結果由多家同期報導確認；這不是高分院逕行裁定重新羈押。",
+      "verification_notes": [
+        "未取得高分院完整裁定理由。"
+      ],
+      "tags": [
+        "appellate_review",
+        "timeline"
+      ]
+    },
+    {
+      "id": "F020",
+      "statement": "2026-12-17立法院司法及法制委員會，張雅琳質詢馬德案交保、科技監控與國民法官轉軌時，法務部長鄭銘謙與司法院秘書長高金枝公開爭執，高金枝當面指責部長說謊。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S017",
+        "S018",
+        "S019"
+      ],
+      "evidence_summary": "聯合報及Newtalk同日報導一致確認公開爭執；兩者對逐字語句記載略有不同。",
+      "verification_notes": [
+        "新聞轉述可核對發言事件，不能單憑指責即認定對方確實說謊；未取得完整質詢影片。"
+      ],
+      "tags": [
+        "public_statement",
+        "legislative_questioning"
+      ]
+    },
+    {
+      "id": "F021",
+      "statement": "高金枝在質詢中區分馬德個人被起訴的行賄、反滲透等罪嫌與其餘六名被告的國安罪嫌，並認為是否行國民參與審判與是否交保是不同問題；她批評檢方聲請轉軌有理由但證據不足。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S018",
+        "S019"
+      ],
+      "evidence_summary": "Newtalk完整報導載有高金枝要求檢察官提出資料讓法官了解及其批評；聯合報亦報導她要求檢方提供資料。",
+      "verification_notes": [
+        "範圍僅限其對排除國民參與審判聲請的舉證批評；不等於她認定全案犯罪證據不存在或被告無罪。",
+        "個別起訴罪名之真實內容仍須核對起訴書。"
+      ],
+      "tags": [
+        "trial_track",
+        "burden_of_proof",
+        "public_statement"
+      ]
+    },
+    {
+      "id": "F022",
+      "statement": "鄭銘謙表示馬德案涉及國家安全及軍事機密，檢方於5/19提出不宜由國民法官審理的聲請、已提出四項理由，並稱截至12/17法院尚未裁定；他把50萬元交保描述為重大國安破口。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S018",
+        "S019"
+      ],
+      "evidence_summary": "Newtalk記錄部長就聲請、檢方積極舉證及案件涉及機密的說法；聯合報亦記載他對具保的國安批評。",
+      "verification_notes": [
+        "驗證的是部長的公開主張；當時是否已提交足夠轉軌證據與法院是否因此延宕，須查聲請書、程序紀錄。",
+        "部長稱5/5起訴，既有F003與5/6新聞稿及媒體為5/6宣布起訴；兩個日期可能指程序與發布時間不同，未見起訴書不得逕行等同。求刑仍依F003及多家報導為12年。"
+      ],
+      "tags": [
+        "trial_track",
+        "prosecutor_statement",
+        "national_security"
+      ]
+    },
+    {
+      "id": "F023",
+      "statement": "鄭銘謙主張現行國民法官法第6條裁量空間過大，應修法將國安案件類型直接排除；高金枝表示個案若確涉國家機密且不宜提示證據，可能不適合國民參與審判，仍須由審判長依法判斷，司法院對修法議題持開放討論態度。",
+      "status": "verified",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S018",
+        "S019",
+        "S025"
+      ],
+      "evidence_summary": "兩家新聞報導確認部長排除適用主張，Newtalk也記錄司法院方回應；司法院制度資料證實現有個案裁定機制。",
+      "verification_notes": [
+        "修法主張針對國民法官適用範圍，不能誤寫成部長直接主張廢除羈押司法審查。"
+      ],
+      "tags": [
+        "trial_track",
+        "judicial_discretion",
+        "legislative_policy"
+      ]
+    },
+    {
+      "id": "F024",
+      "statement": "12/17下午林宸佑已到橋頭地院準備再次羈押訊問；截至本次查核未取得第三次地院裁定結果。",
+      "status": "partial",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "source_ids": [
+        "S023",
+        "S024"
+      ],
+      "evidence_summary": "TVBS與民視記載預計開庭及被告到場；本次公開搜尋僅見新裁定前的情報。",
+      "verification_notes": [
+        "未找到不等於尚未作成或從未公開。"
+      ],
+      "tags": [
+        "timeline",
+        "as_of",
+        "research_gap"
+      ]
     }
   ],
   "claims": [
@@ -582,6 +879,77 @@
         "F012"
       ],
       "reasoning_notes": "可確認媒體報導具此條件，但尚未取得完整裁定、具體禁令範圍及理由；應審查法源、必要性、比例與言論自由限制，不可據文字逕下結論。"
+    },
+    {
+      "id": "C011",
+      "statement": "12/17高金枝的無證據批評證明了檢方對馬德的全部犯罪指控都沒有證據。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F020",
+        "F021",
+        "F022"
+      ],
+      "reasoning_notes": "發言脈絡聚焦排除國民參與審判是否有足夠證據，不是全案實體犯罪證據之認定。"
+    },
+    {
+      "id": "C012",
+      "statement": "檢方聲請轉軌的證據是否充分、審判進度是否因檢方或法院而延宕，已有兩機關具名公開爭議，仍須以原始程序資料釐清。",
+      "status": "supported",
+      "supports": [
+        "F020",
+        "F021",
+        "F022"
+      ],
+      "contradicts": [],
+      "related_facts": [],
+      "reasoning_notes": "存在可核對的公開主張衝突，不得因官職採信任一方。需要聲請書及證據開示、協商準備程序紀錄、法院實際處理時序。"
+    },
+    {
+      "id": "C013",
+      "statement": "高雄高分院12/17撤銷發回即已再次裁定林宸佑羈押。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F019"
+      ],
+      "related_facts": [
+        "F024"
+      ],
+      "reasoning_notes": "撤銷發回由原審另裁，不等同抗告法院作成重新羈押之決定。"
+    },
+    {
+      "id": "C014",
+      "statement": "以國安作為免除個案轉軌舉證、降低審判方式司法裁量的立法論證，需要另證明現行制度與風險之間的具體關聯。",
+      "status": "supported",
+      "supports": [
+        "F021",
+        "F022",
+        "F023"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F016",
+        "F017"
+      ],
+      "reasoning_notes": "此為制度判準與合理論證要求；部長主張類型排除並不等於其已證明原制度失效。是否羈押與何種審判方式係不同決策；不得混同。"
+    },
+    {
+      "id": "C015",
+      "statement": "12/15更裁增加預防手段後，檢方仍以國安及風險反對具保，續押必要性應以個別卷證及替代措施不足之具體理由檢驗。",
+      "status": "supported",
+      "supports": [
+        "F012",
+        "F016",
+        "F017",
+        "F018"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F019"
+      ],
+      "reasoning_notes": "依既有釋字665與新公開程序資料形成規範性判準，並非斷言第二次抗告違法或法院確受政治干預。"
     }
   ],
   "searches": [
@@ -602,6 +970,33 @@
       "scope": "2026-12-15可得公開官方原始材料、民間團體聲明、同期媒體報導及法規",
       "result": "found",
       "notes": "成功取得橋檢官方新聞稿入口、司改會原始聲明、憲法法庭解釋、中央社/公視/民視/自由時報相關報導；未取得原起訴書全文、兩份法院完整裁定及12月15日更晚結果。"
+    },
+    {
+      "id": "Q003",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "platform": "GitHub connector; recursive tree",
+      "query": "馬德；林宸佑；made；main recursive tree",
+      "scope": "lichih/politics-db",
+      "result": "found",
+      "notes": "關鍵字 code search 無結果，改用 Git tree 路徑定位既有 2026-12-15-lin-chen-yu-bail-judicial-pressure/evidence.yaml 並完整讀取。"
+    },
+    {
+      "id": "Q004",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "platform": "web",
+      "query": "馬德案 鄭銘謙 高金枝 張雅琳 2026/12/17 國民法官；有理由沒有證據；國民法官法第6條",
+      "scope": "同期新聞及司法院原始制度資料",
+      "result": "found",
+      "notes": "聯合報索引、Newtalk可讀全文及司法院制度簡介；未取得質詢完整影片／公報、轉軌聲請全文。"
+    },
+    {
+      "id": "Q005",
+      "observed_at": "2026-12-17T19:12:34+08:00",
+      "platform": "web",
+      "query": "林宸佑 115/12/15 國審強處更一；12/17 高雄高分院撤銷 交保 羈押 下午結果",
+      "scope": "法院新聞稿及當日媒體報導",
+      "result": "partial",
+      "notes": "取得12/15橋頭地院主文及理由摘要、12/17第二次撤銷發回及下午開庭報導；本次未取得12/17地院更裁結果、歷次完整裁定或兩次抗告書。"
     }
   ],
   "promotion": {
@@ -615,6 +1010,9 @@
     "必須分清司改會能驗證的媒體資訊差異、橋檢確有發布新聞稿、特定人員是否違法洩密及媒體/政治人物是否與檢方協作，四者證據層級不同。",
     "可比照既有政治DB：sessions/2026-11-24-judicial-flight-reform/evidence.yaml（防逃及法官責任）；sessions/2026-12-12-media-politicians-prosecutors-public-narrative/evidence.yaml（檢媒敘事/無罪推定）；勿以對其他陣營的推斷代替個案證據。",
     "原貼文的『政治人物-媒體-檢方聯手讓法官用自由避險』屬根據已公開語言與事件順序推導之制度風險，不能升格為高分院裁定因受指示或串通而變更的已證外部事實。",
-    "待追：12月3日橋院原具保裁定全文、12月14日高分院撤銷發回完整理由、12月15日更裁結果；檢方取得報導所謂五名中籍匯幣者資料的時間是否晚於12月3日裁定；司改會2026-01-26質疑後調查進展與責任處理；禁止對外評論案情的裁定法源及具體比例。"
+    "待追：12月3日橋院原具保裁定全文、12月14日高分院撤銷發回完整理由、12月15日更裁結果；檢方取得報導所謂五名中籍匯幣者資料的時間是否晚於12月3日裁定；司改會2026-01-26質疑後調查進展與責任處理；禁止對外評論案情的裁定法源及具體比例。",
+    "2026-12-17追加查核：已取得12/15地院新聞稿及12/17質詢與抗告報導；保留12/15原查核的事實與不足，避免事後改寫。",
+    "起訴日須區分法務部長12/17稱5/5起訴與5/6檢方公開宣布；求刑12年已由既有F003及多家同期報導支持，17年為前次對話誤寫，不採入事證。",
+    "待追：12/17第二次更裁結果、原始質詢影音或公報、檢方5/19轉軌聲請與證據清單、法院協商準備程序時序、12/14及12/17高分院撤銷發回完整理由、具保禁言的法源及比例。"
   ]
 }
