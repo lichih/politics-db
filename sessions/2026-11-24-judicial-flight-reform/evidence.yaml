@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "重大刑案棄保逃亡、防逃制度改革及司法改革政治問責"
   started_at: "2026-11-24T21:05:00+08:00"
-  updated_at: "2026-11-24T21:05:00+08:00"
+  updated_at: "2026-12-18T08:27:21+08:00"
   status: active
 topics:
   - "防逃制度與重罪被告具保"
@@ -90,6 +90,56 @@ sources:
     published_at: "2026-04-16"
     observed_at: "2026-11-24T21:05:00+08:00"
     retrieval_status: reachable
+  - id: S011
+    source_type: primary
+    publisher: 黃國昌（Facebook，kcfor2016）
+    title: 院檢吵翻天 改變了什麼？
+    url: https://www.facebook.com/kcfor2016/posts/pfbid02tjtb4hyQKbrtjfphhhhRcvohupu6ijCZa9rFPjJk2Zqfpw4XSp6e2gvGZGRtR351l
+    published_at: '2026-12-18T08:00:00+08:00'
+    observed_at: '2026-12-18T08:21:43+08:00'
+    retrieval_status: reachable
+    notes:
+    - 使用者提供 Social Capture for Research 0.13.7，captured_at=2026-12-18T00:21:43.156Z；存主文可重用事證、未另搬運留言或私人資料。reachable指該時點已擷取主文，未獨立重開Facebook頁面。
+  - id: S012
+    source_type: primary
+    publisher: 總統府
+    title: 總統發表就職演說　宣示改革決心　打造「團結的民主」、「有效率的民主」、「務實的民主」
+    url: https://www.president.gov.tw/NEWS/20444
+    published_at: '2016-05-20'
+    observed_at: '2026-12-18T08:27:21+08:00'
+    retrieval_status: reachable
+    notes:
+    - 查閱原始演說司法改革段落，確認當年曾以人民信任、有效打擊犯罪與人民參與為改革的明示標準。
+  - id: S013
+    source_type: primary
+    publisher: 總統府
+    title: 總統主持「司法改革籌備委員會」首次會議　揭示建立回應人民需求的司法體制
+    url: https://www.president.gov.tw/NEWS/20908
+    published_at: '2016-11-25'
+    observed_at: '2026-12-18T08:27:21+08:00'
+    retrieval_status: reachable
+    notes:
+    - 官方原稿搜尋索引：蔡英文在會中回憶就職演說提及司法改革時有掌聲，並再次強調回應人民需求；此是其本人事後敘述。
+  - id: S014
+    source_type: secondary
+    publisher: FTNN新聞網
+    title: 洪毓祥轟司法信任度敬陪末座　司法院：那是因為加入內政部
+    url: https://www.ftnn.com.tw/news/606045
+    published_at: '2026-12-17T15:30:00+08:00'
+    observed_at: '2026-12-18T08:27:21+08:00'
+    retrieval_status: reachable
+    notes:
+    - 核對質詢事件；不可直接採用報導中其他被告案情或金額。
+  - id: S015
+    source_type: secondary
+    publisher: Dataly（立法院 IVOD AI transcript）
+    title: 洪毓祥 2026-12-17 質詢：交保審查
+    url: https://dataly.openfun.app/collection/item/ivod/172629/ai-transcript
+    published_at: '2026-12-17'
+    observed_at: '2026-12-18T08:27:21+08:00'
+    retrieval_status: reachable
+    notes:
+    - 讀得11:05:00至11:05:58的自動逐字稿；辨識可能有誤，必須與原始影音核對。
 facts:
   - id: F001
     statement: "基隆地院2026-11-24表示，運輸毒品等罪嫌之李姓被告經依刑訴法101-2以60萬元具保，並限制住居、出境、出海；當庭諭知記明筆錄並通知檢察官。"
@@ -145,6 +195,54 @@ facts:
     observed_at: "2026-11-24T21:05:00+08:00"
     source_ids: [S009]
     evidence_summary: "這是民間團體的公開評價，非政府全部改革作為的完整查核。"
+  - id: F010
+    statement: 2026-12-18黃國昌於個人Facebook就12/17院檢爭執與重大刑案防逃問題發表評論，同時批評法院、檢察體系的本位及卸責，並以蔡英文2016就職演說的司法改革承諾檢驗十年成果。
+    status: verified
+    observed_at: '2026-12-18T08:27:21+08:00'
+    source_ids:
+    - S011
+    evidence_summary: 使用者擷取主文顯示，他批評法務部長鄭銘謙，同時質疑司法院秘書長高金枝回答信任度問題的方式，並非因高金枝反駁鄭銘謙而全面肯定司法院。
+    verification_notes:
+    - 對個案罪嫌、涉案金額、政黨打手等政治評價仍須獨立查核，不納為已證事實。
+    tags:
+    - public_statement
+    - judicial_accountability
+  - id: F011
+    statement: 2016-05-20蔡英文就職演說明示司法未能親近民眾、信任不足、未能有效打擊犯罪等被視為改革問題，並宣布打算召開司法國是會議，以人民參與及回應人民需求為方向。
+    status: verified
+    observed_at: '2026-12-18T08:27:21+08:00'
+    source_ids:
+    - S012
+    evidence_summary: 原始演說已核對。司法信任與犯罪防制均為執政方自行提出的改革目標，而非事後外加的績效標準。
+    verification_notes:
+    - 這是政策承諾與目標，不能單憑演說證明後續達成或未達成。
+    tags:
+    - judicial_reform
+    - policy_commitment
+  - id: F012
+    statement: 蔡英文於2016-11-25司法改革籌備委員會首次會議回憶就職演說提及司改時得到掌聲，並再次提出回應人民需求的司法體制。
+    status: verified
+    observed_at: '2026-12-18T08:27:21+08:00'
+    source_ids:
+    - S013
+    evidence_summary: 與黃國昌12/18回顧的掌聲細節相互對照，但官方原稿是本人回憶，未獨立查證當日影音。
+    verification_notes: []
+    tags:
+    - policy_commitment
+    - public_statement
+  - id: F013
+    statement: 2026-12-17洪毓祥於司法及法制委員會質詢司法信任度，高金枝提及加入內政部的包裹性調查；後續在洪追問中亦表示司法院有不對之處，並說明擬再提出參考指引或提醒供法官評估。
+    status: verified
+    observed_at: '2026-12-18T08:27:21+08:00'
+    source_ids:
+    - S014
+    - S015
+    evidence_summary: 新聞與自動逐字稿11:05:08、11:05:12的記載相符；同段11:05:16及11:05:46後另有回應。
+    verification_notes:
+    - 不將不同問卷問題或機關合併分類之排名直接視為單獨司法院信任度；尚未取得質詢援引的原始調查及逐字影音。自動逐字稿不是原始公報。
+    tags:
+    - judicial_trust
+    - legislative_questioning
 claims:
   - id: C001
     statement: "基隆案當庭諭知且未另製書面裁定，因此法官必定違法。"
@@ -166,6 +264,60 @@ claims:
     status: unsupported
     related_facts: [F001, F002, F003, F004, F005, F006, F007, F008, F009]
     reasoning_notes: "截至2026-11-24取得的官方資料僅見具保裁定，未確認逃亡結果。"
+  - id: C005
+    statement: 2016司法改革承諾自身即包含人民信任與犯罪防制，政府對重大防逃與人權保障制度的成效負有公共政策說明責任。
+    status: supported
+    supports:
+    - F002
+    - F003
+    - F004
+    - F005
+    - F008
+    - F009
+    - F011
+    contradicts: []
+    related_facts:
+    - F010
+    - F013
+    reasoning_notes: 依就職演說及既有防逃具體事證；說明責任包括制度改革、可驗證進度、獨立究責及對不同類型風險的一致判準，不應由結果直接倒推個案裁判違法。
+  - id: C006
+    statement: 高金枝在洪毓祥質詢中完全否認司法院存在問題、完全沒有提出任何改善方向。
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts:
+    - F013
+    reasoning_notes: 報導確認包裹性調查說法；同段自動逐字稿也記載其承認有不對與指引方向，故不能把單一句話等同完整答詢。實質改善仍應追蹤。
+  - id: C007
+    statement: 司改十年間完全沒有任何究責或防逃改革成果。
+    status: contradicted
+    supports: []
+    contradicts:
+    - F002
+    - F003
+    - F005
+    related_facts:
+    - F008
+    - F009
+    - F011
+    - F013
+    reasoning_notes: 本庫已記有懲戒法院針對鍾文智案法官作出處分、監察院調查及2025年刑訴修法；個別成果不足以證明整體成功，亦不應忽略問責是否充分及制度是否有效。
+  - id: C008
+    statement: 司法問責應同時衡量不必要羈押的自由損害、具保後的程序保全風險，以及相關機關有無依法、充分履職。
+    status: supported
+    supports:
+    - F001
+    - F002
+    - F003
+    - F005
+    - F006
+    - F007
+    contradicts: []
+    related_facts:
+    - F010
+    - F011
+    - F013
+    reasoning_notes: 以F001至F009既有具保、逃亡、法官懲戒、制度修法為比較基準，並對照林宸佑案之反覆具保及延押與院檢公開程序爭議。問責不以單一結果或政治立場倒推判決違法；司法獨立與依法受監督可並存。
 searches:
   - id: Q001
     observed_at: "2026-11-24T21:05:00+08:00"
@@ -174,6 +326,13 @@ searches:
     scope: "司法機關、檢察機關、監察院及中央社公開紀錄"
     result: found
     notes: "比對前後案件與防逃制度改革節點；案件類型、程序失誤與結果不可等同。"
+  - id: Q002
+    observed_at: '2026-12-18T08:27:21+08:00'
+    platform: Social Capture; web; GitHub
+    query: 黃國昌 院檢吵翻天 改變了什麼；洪毓祥 高金枝 包裹性調查；2016 蔡英文就職演說 司法改革
+    scope: 使用者提供的FB主文、同期新聞、IVOD自動逐字稿、總統府原始演說、既有證據檔
+    result: found
+    notes: 核對主文表態及2016司改承諾、質詢發言脈絡；政黨之政治動機與各個案的責任仍需另查，未直接核對本次質詢引用的調查原表。
 promotion:
   cases: []
   comparators: []
@@ -182,3 +341,6 @@ notes:
   - "紀錄截至2026-11-24；基隆案只是具保爭議，不是已發生逃亡的案件。"
   - "保全羈押之2016研議、2025修法與改革成效應區分規劃、規範、施行及評估。"
   - "同一案例可呈現多個改革面向，但不同案例不可只因棄保逃亡就推定法官違法。"
+  - 2026-12-18追加：原始貼文以評論及研究入口保存。留言樣本不是整體民意，沒有搬運一般留言者資料。
+  - 本日林宸佑案更新見 sessions/2026-12-15-lin-chen-yu-bail-judicial-pressure/evidence.yaml：12/17改裁羈押、兩機關對起訴與開示的具名衝突；可與既有棄保逃亡、防逃措施及羈押比例問題比較。
+  - 後續研究：逐項對照2016就職承諾、2017司改國是會議決議及執行追蹤、2020與2023/2024後續承諾、監督及問責機制的設立/實際運作。司法信任調查應先比對題目、抽樣、分類、期間及原始資料，不自行拼接不相容數值。個案誤押/錯放責任不由結果倒推，並追查法院、檢方及其他機關的個別職權與履職事證。
