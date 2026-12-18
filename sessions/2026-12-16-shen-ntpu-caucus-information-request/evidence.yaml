@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "民眾黨團函詢國立臺北大學沈伯洋兼職、研究計畫：周立軒原文、公文及國會索資法制對照",
     "started_at": "2026-12-16T20:33:08+08:00",
-    "updated_at": "2026-12-16T20:39:37+08:00",
+    "updated_at": "2026-12-18T09:53:42+08:00",
     "status": "active"
   },
   "topics": [
@@ -20,7 +20,11 @@
     "政府資訊公開法",
     "憲法法庭113年憲判字第9號",
     "選擇性揭露",
-    "媒體轉述"
+    "媒體轉述",
+    "政治傳播",
+    "白色恐怖框架",
+    "民主實驗室",
+    "組織補助與個人研究"
   ],
   "sources": [
     {
@@ -228,6 +232,227 @@
       "notes": [
         "在周本人原文留言串直接觀察：提醒民眾黨立委中亦有在學校教書者，質疑是否會查到自己人。"
       ]
+    },
+    {
+      "id": "S016",
+      "source_type": "secondary",
+      "publisher": "天下雜誌",
+      "title": "洋流平均35歲團隊挑戰傳統選戰，敗選之後能否終結仇恨動員？",
+      "url": "https://www.cw.com.tw/article/5143940",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導可辨識周軒曾任柯建銘資深國會助理及沈伯洋競選媒宣中心召集人；確切出版日時未記錄。"
+      ]
+    },
+    {
+      "id": "S017",
+      "source_type": "primary",
+      "publisher": "民主進步黨 YouTube",
+      "title": "周周來軒講：選對會正式徵召沈伯洋",
+      "url": "https://www.youtube.com/watch?v=FE8AYSO0DmI",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "官方頻道影片標題與說明列周軒為主持人；查閱頁面資訊，未觀看全片。"
+      ],
+      "published_at": "2026-05-13"
+    },
+    {
+      "id": "S018",
+      "source_type": "secondary",
+      "publisher": "Newtalk 新頭殼",
+      "title": "民眾黨團說明教育部函釋與北大索資",
+      "url": "https://newtalk.tw/news/view/2026-12-16/1077387",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "刊載黨團提供的教育部說明文字，並提到臺教人（二）字第1020030926號函（102/3/4）及第1110056814號函（111/7/20）。未取得本次教育部正式回函影本。"
+      ],
+      "published_at": "2026-12-16"
+    },
+    {
+      "id": "S019",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "民眾黨團索資沈伯洋北大研究及兼職資料、陳智菡說明",
+      "url": "https://www.cna.com.tw/news/aipl/202612160350.aspx",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "12/16更新至22:49；引述陳智菡的法規與核准、管理費等質疑；其所稱組織補助金額非個人收入。"
+      ],
+      "published_at": "2026-12-16T20:54:00+08:00"
+    },
+    {
+      "id": "S020",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "沈伯洋回應民眾黨團索資，質疑雙重標準",
+      "url": "https://www.cna.com.tw/news/aipl/202612170002.aspx",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導12/16晚間沈伯洋的影片說明，非影片原檔。"
+      ],
+      "published_at": "2026-12-17T00:56:00+08:00"
+    },
+    {
+      "id": "S021",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "沈伯洋受訪批索資、以白色恐怖類比",
+      "url": "https://www.cna.com.tw/news/aipl/202612170097.aspx",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "17日上午受訪。"
+      ],
+      "published_at": "2026-12-17T11:59:00+08:00"
+    },
+    {
+      "id": "S022",
+      "source_type": "secondary",
+      "publisher": "NOWnews 今日新聞",
+      "title": "林俊憲批民眾黨團追查沈伯洋九年資料",
+      "url": "https://www.nownews.com/news/6901442",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "引述林俊憲批評期限及立法委員監督對象。未取得本人貼文原檔。"
+      ],
+      "published_at": "2026-12-17"
+    },
+    {
+      "id": "S023",
+      "source_type": "secondary",
+      "publisher": "鏡報",
+      "title": "林智群批民眾黨團索資為東廠行為",
+      "url": "https://www.mirrordaily.news/story/104495",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "媒體轉述林智群發文，未取得本人原帖及精確發布時間。"
+      ],
+      "published_at": "2026-12-17T12:37:00+08:00"
+    },
+    {
+      "id": "S024",
+      "source_type": "commentary",
+      "publisher": "放言",
+      "title": "黃帝穎評論國會索資與大學自主",
+      "url": "https://www.fountmedia.io/article/455182",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導其法律與政治評價；非法律終局判斷。"
+      ],
+      "published_at": "2026-12-17T11:07:00+08:00"
+    },
+    {
+      "id": "S025",
+      "source_type": "secondary",
+      "publisher": "FTNN 新聞網",
+      "title": "王義川談北大索資及其他政治人物",
+      "url": "https://www.ftnn.com.tw/news/606048",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "節目發言報導；王表示若北大回覆將向其他大學發函，助理已準備文件；未見實際發函證據。"
+      ],
+      "published_at": "2026-12-17T15:38:00+08:00"
+    },
+    {
+      "id": "S026",
+      "source_type": "commentary",
+      "publisher": "放言",
+      "title": "以追殺框架報導沈伯洋索資爭議",
+      "url": "https://www.fountmedia.io/article/455293",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "標題與內文將索資描述為政治追殺，並提及組織與個人款項之別。"
+      ],
+      "published_at": "2026-12-17T14:05:00+08:00"
+    },
+    {
+      "id": "S027",
+      "source_type": "commentary",
+      "publisher": "放言",
+      "title": "以追殺、管中閔及大學自主框架報導北大回應",
+      "url": "https://www.fountmedia.io/article/455520",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "評論用政治黑手等框架描述索資與校方回應。"
+      ],
+      "published_at": "2026-12-17T21:35:00+08:00"
+    },
+    {
+      "id": "S028",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "北大回應黨團索資，將依個資法與政府資訊公開法評估",
+      "url": "https://www.cna.com.tw/news/aipl/202612170165.aspx",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "報導北大尊重各黨團索資，評估依法可提供範圍；非正式准駁函。"
+      ],
+      "published_at": "2026-12-17T14:31:00+08:00"
+    },
+    {
+      "id": "S029",
+      "source_type": "secondary",
+      "publisher": "聯合報",
+      "title": "黃國昌說明索資沈伯洋時間與法規問題",
+      "url": "https://udn.com/vote2026/story/125082/9946348",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "黃稱選舉前已追查，屬當事政黨說法，未取得當時函件。"
+      ],
+      "published_at": "2026-12-17T15:25:00+08:00"
+    },
+    {
+      "id": "S030",
+      "source_type": "secondary",
+      "publisher": "中央社",
+      "title": "沈伯洋說明兼職、研究計畫與民主實驗室補助",
+      "url": "https://www.cna.com.tw/news/aipl/202612170360.aspx",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "17日晚間的實質回應；由媒體轉述，未取得核准、合約、帳目等原始資料。"
+      ],
+      "published_at": "2026-12-17T21:38:00+08:00"
+    },
+    {
+      "id": "S031",
+      "source_type": "secondary",
+      "publisher": "Newtalk 新頭殼",
+      "title": "沈伯洋晚間回應研究計畫及組織補助爭議",
+      "url": "https://newtalk.tw/news/view/2026-12-17/1077605",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "同一晚間主張的轉述，非獨立驗證。"
+      ],
+      "published_at": "2026-12-17T23:18:00+08:00"
+    },
+    {
+      "id": "S032",
+      "source_type": "primary",
+      "publisher": "壹蘋新聞網 Facebook",
+      "title": "沈伯洋、民眾黨團、台北大學索資貼文",
+      "url": "https://www.facebook.com/nextapplenews.tw/posts/pfbid0NiD511zuxMmsKTqwdnw4xqpz9Yo6GymvTmxELEVjcaZP8uvwZE8g51diJWCte2Ayl",
+      "observed_at": "2026-12-18",
+      "retrieval_status": "reachable",
+      "notes": [
+        "使用者提供 Social Capture for Research 0.13.7 擷取 YAML，擷取時間2026-12-18T00:38:04.987Z；主貼文及媒體自身留言可核對。本文僅據公開媒體貼文及連結標題，不保存一般網友留言。",
+        "媒體留言連結：https://news.nextapple.com/politics/20261217/F79F8ABC997C78A1DE0BA429B3356443"
+      ],
+      "published_at": "2026-12-17T18:00:00+08:00"
     }
   ],
   "facts": [
@@ -537,6 +762,219 @@
         "一致性",
         "公開回覆"
       ]
+    },
+    {
+      "id": "F018",
+      "statement": "最早已取得的12/16公開索資爭議貼文作者周立軒，不只是一般網友；其公開職務背景包括柯建銘國會助理、沈伯洋選戰媒宣召集人及民進黨官方頻道節目主持人。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S001",
+        "S016",
+        "S017"
+      ],
+      "evidence_summary": "以早期直接貼文對照公開職務報導與政黨節目資料，可辨識政治傳播角色。",
+      "verification_notes": [
+        "所述為公開角色與已觀察到的最早貼文，不主張其是所有平台最早發文者，也不證明奉黨中央指示。"
+      ],
+      "tags": [
+        "政治傳播",
+        "身分脈絡"
+      ]
+    },
+    {
+      "id": "F019",
+      "statement": "12/16報導刊載民眾黨團所取得的教育部說明：國立學校專任教師對外承接相關計畫原則上應經學校同意或依校內程序，相關資料由學校辦理而非教育部持有。",
+      "status": "partial",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S018",
+        "S002"
+      ],
+      "evidence_summary": "轉述文字進一步交代兩件既有教育部函釋的日期、文號，可解釋向北大續索資料。",
+      "verification_notes": [
+        "原始回函、日期、完整前後文尚未取得；不能據轉述確認每一類組織補助都屬規範所指的教師承接計畫。"
+      ],
+      "tags": [
+        "教育部回函",
+        "研究程序"
+      ]
+    },
+    {
+      "id": "F020",
+      "statement": "12/16晚間民眾黨團陳智菡公開提出研究計畫是否依校方程序申請、是否繳交管理費等問題，並提及與沈伯洋相關組織獲外部補助。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S019"
+      ],
+      "evidence_summary": "報導呈現黨團所提出的實質問題。",
+      "verification_notes": [
+        "質疑不是違規證據；組織補助與個人研究收入不應混同，金額及歸屬尚未以原始金流驗證。"
+      ],
+      "tags": [
+        "黨團回應",
+        "管理費"
+      ]
+    },
+    {
+      "id": "F021",
+      "statement": "12/16晚間沈伯洋透過影片回應，強調其2024年才成為立委，並將2017年起的校務索資與現任立委向民間監督團體公開兼職情形比較，指責在野雙重標準。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S020"
+      ],
+      "evidence_summary": "這是沈本人回應中可觀察的論證方向，而非他人代為轉述推測。",
+      "verification_notes": [
+        "媒體轉述影片；立委自願公開與教師法定核准紀錄為不同制度，公督盟所掌握之具體資料未核對。"
+      ],
+      "tags": [
+        "政治回應",
+        "論證對照"
+      ]
+    },
+    {
+      "id": "F022",
+      "statement": "12/17上午沈伯洋受訪表示許多協會職務無給職、資訊可公開查詢或直接詢問他，並以白色恐怖類比黨團向其原任職學校索資。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S021"
+      ],
+      "evidence_summary": "其受訪把焦點導向權力濫用及政治追殺的判斷。",
+      "verification_notes": [
+        "發言可證，不據此認定確有白色恐怖、違法調查或所有兼職均無給職。"
+      ],
+      "tags": [
+        "白色恐怖框架",
+        "當事人發言"
+      ]
+    },
+    {
+      "id": "F023",
+      "statement": "12/17媒體報導林俊憲批評索資期限、主張立委應監督行政機關而非其他立委；林楚茵則已在12/16周立軒原帖回覆提到民眾黨也有在學校任教的立委。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S022",
+        "S015"
+      ],
+      "evidence_summary": "兩位民進黨立委公開將事件連結至監督界線及跨黨反問，而林楚茵原始回覆時間為12/16。",
+      "verification_notes": [
+        "林俊憲為媒體轉述，林楚茵為12/16直接觀察；不可把報導刊登日當成每位當事人最早發文日。"
+      ],
+      "tags": [
+        "民進黨立委",
+        "論述擴散"
+      ]
+    },
+    {
+      "id": "F024",
+      "statement": "12/17媒體報導林智群使用東廠類比，黃帝穎批評大學自主與監督權界線。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S023",
+        "S024"
+      ],
+      "evidence_summary": "法律評論者與政治人物的公開論述在索資正當性、期限與政治追查方面匯聚。",
+      "verification_notes": [
+        "未取得兩人全部原始貼文；意見不等於法規適用已獲證實，也未據此推定受同一政黨指示。"
+      ],
+      "tags": [
+        "法律評論",
+        "政治框架"
+      ]
+    },
+    {
+      "id": "F025",
+      "statement": "12/17刊出的節目發言報導中，王義川說若北大回覆，即將對其他政治人物任職過的大學採取同類索資，並表示助理已準備公文。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S025"
+      ],
+      "evidence_summary": "公開提出對黃國昌等其他政治人物進行類似查詢的策略。",
+      "verification_notes": [
+        "尚無此次查核取得已寄出公文或受理結果；不能把發言當作已執行。"
+      ],
+      "tags": [
+        "政治回應",
+        "跨黨比較"
+      ]
+    },
+    {
+      "id": "F026",
+      "statement": "12/17放言多篇報導、評論以政治追殺等語彙解讀此次索資及北大回應；壹蘋新聞網18時Facebook貼文以兩邊支持者將爭吵形容事件，連結標題突顯沈伯洋的白色恐怖評價。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S026",
+        "S027",
+        "S032"
+      ],
+      "evidence_summary": "可觀察到媒體並非僅轉述公文內容，也透過標題與貼文增強政治對抗敘事。",
+      "verification_notes": [
+        "不同媒體措辭與立場不完全相同；不能單由標題推定媒體受黨指揮。壹蘋資料為使用者提供擷取，未據連結標題推定全文內容。"
+      ],
+      "tags": [
+        "媒體框架",
+        "傳播"
+      ]
+    },
+    {
+      "id": "F027",
+      "statement": "12/17下午北大透過報導表示尊重各黨團索資，並將依個資及政府資訊公開規範評估可提供範圍。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S028"
+      ],
+      "evidence_summary": "校方公開說明依法處理，不等於證明全部資料可以提供，也不是已拒絕。",
+      "verification_notes": [
+        "沒有取得完整校方正式回函、提供項目及准駁理由。"
+      ],
+      "tags": [
+        "北大回覆",
+        "個資"
+      ]
+    },
+    {
+      "id": "F028",
+      "statement": "12/17黃國昌主張索資在選舉前已開始，並說明先前向教育部詢問及規範爭議。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S029",
+        "S018"
+      ],
+      "evidence_summary": "可辨識黨團對政治報復指控的反駁。",
+      "verification_notes": [
+        "選前開始是黃的公開主張，未取得選前函件時間戳以獨立驗證，不以其身分提高證據權重。"
+      ],
+      "tags": [
+        "選前索資",
+        "當事人主張"
+      ]
+    },
+    {
+      "id": "F029",
+      "statement": "12/17晚間沈伯洋就實質問題表示個人研究依規核准並繳管理費，遠景基金會董事與民主實驗室董事長職務經校方核准；民主實驗室自行取得補助，由他代表組織簽署，故主張該補助非個人計畫，不須另行申請校方核准或繳費。",
+      "status": "verified",
+      "observed_at": "2026-12-18",
+      "source_ids": [
+        "S030",
+        "S031"
+      ],
+      "evidence_summary": "晚間回應提出個人研究和法人獨立取得補助的區別，這是後續應驗證的具體主張，不應被早先政治攻防掩蓋。",
+      "verification_notes": [
+        "目前未取得校方核准紀錄、計畫合約、付款和管理費紀錄；不能把本人主張直接當成合法結論。兩家報導同源於本人說明。"
+      ],
+      "tags": [
+        "實質回應",
+        "法人與個人"
+      ]
     }
   ],
   "claims": [
@@ -680,6 +1118,88 @@
         "F017"
       ],
       "reasoning_notes": "規範按教師及計畫類型而非政治陣營適用；是否針對特定人索資、何種範圍及不同案例事實，仍需比較。此為制度判準而非列名指控。"
+    },
+    {
+      "id": "C010",
+      "statement": "以公開政治人物與媒體參與而論，本案已出現將教師兼職及研究程序索資重構為政治追殺、白色恐怖或政黨對抗的可觀察傳播框架。",
+      "status": "supported",
+      "supports": [
+        "F018",
+        "F021",
+        "F022",
+        "F023",
+        "F024",
+        "F025",
+        "F026",
+        "F009",
+        "F017"
+      ],
+      "contradicts": [],
+      "related_facts": [
+        "F019",
+        "F020",
+        "F027",
+        "F028",
+        "F029"
+      ],
+      "reasoning_notes": "證據為公開角色、發言內容及發布順序，而不是留言者立場。索資合理性仍需依個資、公共利益、法權及時限具體評估。"
+    },
+    {
+      "id": "C011",
+      "statement": "這次輿論是民進黨中央正式統一指令、有付費或媒體事前串通的操作。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F018",
+        "F023",
+        "F024",
+        "F025",
+        "F026"
+      ],
+      "reasoning_notes": "已有政黨相關人士參與及敘事擴散證據，但無正式指令、金流或協調資料。未取得不是證明不存在；不可將敘事匯聚等同具體組織指揮。"
+    },
+    {
+      "id": "C012",
+      "statement": "沈伯洋12/17只談政治迫害，完全未就兼職核准、研究款及管理費實質回答。",
+      "status": "contradicted",
+      "supports": [],
+      "contradicts": [
+        "F029"
+      ],
+      "related_facts": [
+        "F021",
+        "F022"
+      ],
+      "reasoning_notes": "時間需切分：上午主要政治與權限論述；晚間已提出具體主張，仍待文件核對。"
+    },
+    {
+      "id": "C013",
+      "statement": "現有說法已經足以判定個人與民主實驗室的研究、外部補助全部合法或全部違法。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F019",
+        "F020",
+        "F027",
+        "F029",
+        "F013",
+        "F014",
+        "F015"
+      ],
+      "reasoning_notes": "須先查清計畫契約主體、誰實際承接、校方核准規則及紀錄、是否有資源使用和應繳管理費。組織補助不自動等於個人收入，也不能只因是法人款就預先排除全部校務程序。"
+    },
+    {
+      "id": "C014",
+      "statement": "12/17北大已正式拒絕黨團索資。",
+      "status": "unsupported",
+      "supports": [],
+      "contradicts": [],
+      "related_facts": [
+        "F027"
+      ],
+      "reasoning_notes": "公開回應是依法評估提供範圍，並未取得正式拒絕函。"
     }
   ],
   "searches": [
@@ -736,6 +1256,51 @@
       "scope": "教育部回函、公文第二頁、北大回覆或其他佐證",
       "result": "partial",
       "notes": "取得同一公文第一頁及兩方公開言論；截至本次查核未取得教育部原始回函、紙本第二頁或北大正式回覆。12/17中午尚未到；不能判定是否回覆、延長或拒絕。"
+    },
+    {
+      "id": "Q007",
+      "observed_at": "2026-12-18",
+      "platform": "Web搜尋及媒體原頁",
+      "query": "周軒 沈伯洋 競選 媒宣 召集人 民進黨 周周來軒講",
+      "scope": "公開角色與政治傳播脈絡",
+      "result": "found",
+      "notes": "找到天下報導及官方節目頁資訊；不是正式任務下達證據。"
+    },
+    {
+      "id": "Q008",
+      "observed_at": "2026-12-18",
+      "platform": "Web搜尋及媒體原頁",
+      "query": "沈伯洋 民眾黨團 北大 索資 白色恐怖 林俊憲 王義川 林智群 黃帝穎 2026-12-17",
+      "scope": "當事人、民進黨立委、評論者與媒體的公開發言及時間",
+      "result": "found",
+      "notes": "找到12/16晚至12/17相關報導，區分發言與報導刊登時間；未取得每篇社群原文。"
+    },
+    {
+      "id": "Q009",
+      "observed_at": "2026-12-18",
+      "platform": "Web搜尋及媒體原頁",
+      "query": "沈伯洋 台北大學 索資 教育部 研究計畫 黨團回函 民主實驗室 2026-12-17",
+      "scope": "原始函、校方回覆及實質答辯",
+      "result": "partial",
+      "notes": "取得轉述教育部說明、北大公開回應及沈晚間答辯；未取得原函及核准、合約、管理費等證據。"
+    },
+    {
+      "id": "Q010",
+      "observed_at": "2026-12-18",
+      "platform": "Web搜尋及媒體原頁",
+      "query": "民進黨 沈伯洋 索資 北大 追殺 黨中央 site:dpp.org.tw",
+      "scope": "政黨官方統一說帖或指示",
+      "result": "partial",
+      "notes": "官網檢索受限制；一般搜尋未取得黨中央正式指令或統一說帖，不能因此推定不存在。"
+    },
+    {
+      "id": "Q011",
+      "observed_at": "2026-12-18",
+      "platform": "politics-db Git 工作樹",
+      "query": "2026-12-16-shen-ntpu-caucus-information-request",
+      "scope": "既有索資查核session",
+      "result": "found",
+      "notes": "GitHub文字搜尋先前未命中；本次直接檢查最新main的sessions找到既有12/16完整記錄，原始資料保留並追加。"
     }
   ],
   "promotion": {
@@ -746,6 +1311,9 @@
   "notes": [
     "本session保留可核對之公開政治事證，未查證的社群留言指控不轉寫為事實；沒有冒稱已取得實際私人兼職和研究資料。",
     "後續優先：取得12/15前教育部索資及正式回函（日期、內容）；北大公文完整兩頁、收文時間、准駁與延期說明；跨政黨同類校務索資先例；按時間與個案類型核對兼職、產學合作、國科會補助等規範。",
-    "這次最重要的事證不是評論者之身分，而是周本人附圖已包含其敘述省略的兩種條件；民視報導的轉述也應以同一文件對照。"
+    "這次最重要的事證不是評論者之身分，而是周本人附圖已包含其敘述省略的兩種條件；民視報導的轉述也應以同一文件對照。",
+    "2026-12-18續查：此次新增可觀察的政治論述擴散，而非證實黨中央指揮。原12/16已有林楚茵原帖回覆，不以12/17報導日期取代原始發文日期。",
+    "本次補入17日晚間沈伯洋實質回應，此後應查核校方准駁、核准紀錄及法人計畫合約、實際承接者、資源使用與管理費，不以早期政治修辭遮蔽後續具體答辯。",
+    "原始社群擷取僅保留壹蘋公開貼文與自家連結，未保存一般網友留言。"
   ]
 }
