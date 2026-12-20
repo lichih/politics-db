@@ -1,0 +1,44 @@
+session:
+  id: 2026-12-20-drone-contest
+  project: Politics
+  title: "2026 總統盃無人機競賽評選程序爭議"
+  started_at: "2026-12-20T12:16:00+08:00"
+  updated_at: "2026-12-20T12:16:00+08:00"
+  status: active
+topics: ["無人機", "程序正義", "利益迴避"]
+sources:
+  - id: S001
+    source_type: primary
+    publisher: 李惠仁
+    title: "荒腔走板的總統盃無人機競賽各部會無人機應用影片競賽"
+    url: "https://www.facebook.com/kevinhj.lee.7/posts/pfbid02eC2QSQ4AKtGQyDfJuNHk4p2ZrpwcMtgaju1Dz1xsus1tdgFDrW4FDNy9WsJfKGGdl"
+    published_at: "2026-12-19T14:30:00Z"
+    observed_at: "2026-12-20T04:15:51.192Z"
+    retrieval_status: reachable
+    notes: "依使用者提供 Social Capture for Research 0.13.7 擷取文本；未獨立重開原頁，reachable 僅指擷取時。"
+facts:
+  - id: F001
+    statement: "擷取文本顯示李惠仁以評審當事人身分公開敘述評選爭議。"
+    status: partial
+    observed_at: "2026-12-20T04:15:51.192Z"
+    source_ids: [S001]
+    evidence_summary: "自述五位評審僅自己從事影視；代理主席主張應給國防部獎項，理由為無人機應用最多；首輪僅一件非國防部作品過半，主席剔除另一件非國防部作品；李要求書面列出機制並表決簽名，後退出，剩四人，另指兩人應利益迴避。預計12月25日於大台南會展中心頒獎。"
+    excerpt: "哪裡不對，我是主席！"
+    verification_notes: ["以上為當事人證詞，尚未取得評選紀錄、簡章、評分表及其他評審說法。"]
+    tags: ["評選", "程序正義"]
+claims:
+  - id: C001
+    statement: "評選存在預設得獎對象、任意排除作品及未利益迴避的問題。"
+    status: unresolved
+    supports: [F001]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "第一手證詞構成具體查核線索，尚不能確認全部指控；應取得原始評選規則、逐輪投票紀錄、委員名單及利益關係。"
+searches: []
+promotion:
+  cases: []
+  comparators: []
+  research: []
+notes:
+  - "留言稱代理主席另有公開發文，並提及影音評分30%（20+10）、內容完整40分；均未核對原始文件。"
+  - "應區分應用內容與影音品質的權重爭議，以及是否遵循既定程序；前者不能自動解決後者。"
