@@ -1,0 +1,490 @@
+session:
+  id: 2026-12-20-dazhi-surveyor-gnss-witchhunt
+  project: Politics
+  title: "大直北安路台電測量員遭疑共諜事件：社群公審、台電證實與GNSS獵巫爭議"
+  started_at: "2026-12-19T14:42:30+08:00"
+  updated_at: "2026-12-20T19:09:45+08:00"
+  status: active
+
+topics:
+  - 大直北安路
+  - 呂融
+  - 台電
+  - 承攬商
+  - GNSS
+  - RTK
+  - 地下管線測量
+  - 獵巫
+  - 網路公審
+  - 國安警覺
+  - 王鴻薇
+  - 國土測繪法
+  - 識別證
+  - 查驗權
+  - Lin Kuan-Rong
+  - 光影者MZ
+  - 曹興誠
+  - 快篩劑
+  - 沈伯洋
+  - 戡亂時期檢肅匪諜條例
+  - 保密防諜
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "Facebook（呂融，reel）"
+    title: "呂融質疑大直北安路包覆測量員貼文（他真的很可疑ㄟ）與留言"
+    url: "https://www.facebook.com/reel/1068257912340080"
+    published_at: "2026-12-18T20:44:25+08:00"
+    observed_at: "2026-12-19T14:42:30+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取，captured_at=2026-12-19T06:42:30.582Z；共42 items（root＋41 replies，其中1則truncated）。Facebook搜尋摘要顯示此reel約1.4K則留言，41則僅為可見子集，留言光譜分析以此為限。"
+      - "聯合報與壹蘋皆稱原發文在Threads（同文同圖），FB reel應為同內容跨平台版本；發文者後續更新與致歉目前只在Threads版被報導。"
+      - "root從未明說『間諜／共諜』，原文為『他真的很可疑ㄟ』＋已致電台電確認中＋『量測人員也需依規定佩戴相關證明文件』；共諜定性是留言區加上去的，兩者責任程度不同，不得混為一談。"
+
+  - id: S002
+    source_type: secondary
+    publisher: "壹蘋新聞網"
+    title: "台電測量員遭疑共諜案：僱主證實GNSS RTK管線定位、家屬揚言提告（2026-12-19 14:31）"
+    url: "https://news.nextapple.com/local/20261219/14EBBC7F4083194F2ED342ED8D087103"
+    published_at: "2026-12-19T14:31:00+08:00"
+    observed_at: "2026-12-19T14:42:30+08:00"
+    retrieval_status: reachable
+    notes:
+      - "記載僱主（公司負責人）發文證實該員手持GNSS RTK衛星定位儀進行地下管線衛星定位測量、包覆為外業常態穿著；並載胞妹表示已截圖蒐證、將於台電回覆後提告。"
+      - "另轉述網友以廂型車『沒有車牌』為可疑事證，實際車牌在後車廂門上、開門時掀起；此說未見於S001的41則可見留言，應出自Threads版或未擷取留言。"
+
+  - id: S003
+    source_type: secondary
+    publisher: "聯合報"
+    title: "大直測量員遭疑案：發文者致歉、王鴻薇留言批小水滴獵巫（2026-12-19 10:56）"
+    url: "https://udn.com/news/story/10930/9949978"
+    published_at: "2026-12-19T10:56:00+08:00"
+    observed_at: "2026-12-19T14:42:30+08:00"
+    retrieval_status: reachable
+    notes:
+      - "以『台電人員』稱呼被拍者，報導胞妹澄清、發文者Threads更新致歉（稱台電最快2026-12-21回覆、目前尚無證據顯示當事人涉及國安問題）及王鴻薇『小水滴獵巫』留言。"
+      - "王鴻薇是大直所在選區（中山、北松山）立委；其『小水滴』為陣營標籤定性，與其所引事實部分（家屬澄清、發文者致歉）證據層級不同，引用時須分開。"
+
+  - id: S004
+    source_type: secondary
+    publisher: "TVBS新聞網"
+    title: "台電證實大直測量員為承包商人員、從事管線定位量測（2026-12-19）"
+    url: "https://news.tvbs.com.tw/life/4067800"
+    published_at: "2026-12-19"
+    observed_at: "2026-12-20T15:19:28+08:00"
+    retrieval_status: reachable
+    notes:
+      - "台電證實該男子為承包商工作人員，當日工作為管路埋設完成後進行定位量測、建立精確地下管線圖資；包覆是長時間戶外工作的防曬穿戴。此為本案原訂的權威關閉條件，提前於2026-12-19出現（原預期最快12-21）。"
+
+  - id: S005
+    source_type: secondary
+    publisher: "鏡報"
+    title: "台電經理致電原PO確認協力廠商人員、承諾佩戴識別證，原PO正式道歉（2026-12-20 12:11）"
+    url: "https://prod.mirrordaily.news/story/105042"
+    published_at: "2026-12-20T12:11:00+08:00"
+    observed_at: "2026-12-20T15:19:28+08:00"
+    retrieval_status: reachable
+    notes:
+      - "原PO表示2026-12-20上午接獲台電台北北區營業處工務許經理來電，證實該員為台電管路工程承包廠商之協力廠商人員、進行地下管線圖資衛星定位測量；台電表示已與廠商溝通，後續將請作業人員佩戴識別證、民眾詢問時說明作業內容。原PO再次發文致歉。"
+      - "台電『後續請人員佩戴識別證』是事件後的善後承諾，不回溯證明事發當時有佩戴義務，不得用以更動法規查核結論（F009）。"
+
+  - id: S006
+    source_type: secondary
+    publisher: "ETtoday新聞雲"
+    title: "原PO一度拒道歉反嗆、獵巫風氣加劇與女直播主拍街景遭審問（2026-12-20）"
+    url: "https://www.ettoday.net/news/20261220/3291734.htm"
+    published_at: "2026-12-20"
+    observed_at: "2026-12-20T15:19:28+08:00"
+    retrieval_status: reachable
+    notes:
+      - "載原PO在致歉更新後一度拒絕道歉、反嗆『歡迎找我吵架』『下次直接打110』『禁止使用政治標籤化用語』，部分轉傳者刪文、關帳；與S003的致歉報導並讀，才是完整時序（致歉更新→強硬反嗆→台電確認後正式道歉）。"
+      - "同文直指大罷免時期帶起的獵巫風氣在九合一大選落幕後再度加劇，並舉女直播主拍Vlog遭網友攔下審問（稱拍街景涉及國安）為另一例；女直播主一案未獨立建檔查核。"
+
+  - id: S007
+    source_type: commentary
+    publisher: "Facebook（Lin Kuan-Rong，kuanrong.lin）"
+    title: "Lin Kuan-Rong：GNSS之亂是台派要自省（2026-12-20）"
+    url: "https://www.facebook.com/kuanrong.lin/posts/pfbid02UFwa9Kq1BLLXCG21HdnZtwyQhxJ8Ped7f1AwGjCL3zCcEfs9oYf5onKXHfNdzg8tl"
+    published_at: "2026-12-20T11:07:00+08:00"
+    observed_at: "2026-12-20T15:19:28+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取，captured_at=2026-12-20T07:19:28.003Z；僅3 items（root＋作者自答＋1則巢狀留言），幾乎只有作者本人聲音，光譜分析不適用；附圖6張未擷取圖面文字。"
+      - "作者自述曾在加拿大工地工作，其政治立場（台派同路人對自家陣營的內部批判）係自文本內證據判讀，屬inference，作者公開身分未另查。本篇無新事件事實，價值在樣本位置。"
+      - "作者發文時間11:07與鏡報報導原PO正式道歉（12:11）僅差約一小時，其『原PO還在討拍』描述未必涵蓋最新轉折，引用須標時序。"
+
+  - id: S008
+    source_type: commentary
+    publisher: "Facebook（Michael Wang；署名光影者MZ）"
+    title: "光影觀點｜台電包商測量員遭獵巫！你這麼愛台灣，能不能先讓台灣人好好上個班？（2026-12-20）"
+    url: "https://www.facebook.com/michael.wang.270050/posts/pfbid033NQGCUUvPvBgScbcnUWhfU5ghoRSfQBDJ9RWVHHrSHZaw3dFytqy18oDDkkashkLl"
+    published_at: "2026-12-20T16:38:00+08:00"
+    observed_at: "2026-12-20T19:09:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取，captured_at=2026-12-20T11:09:45.130Z；共8 items（root長文＋7則同側短評，無反方留言），光譜嚴重偏斜，僅作作者受眾樣本。"
+      - "光影者MZ即本庫session 2026-12-15-lin-chen-yu-bail-judicial-pressure F001所載《馬德案的司法武器化》作者，同一評論者橫跨兩案。"
+      - "本文是評論而非新聞，其對大直案的敘述為二手；對原PO採最寬版本（查證＋致歉，省略強硬期），引用其敘述須與S006的完整時序並讀。本文稱照片貼上Threads，指原始質疑文首發平台，與S001的FB reel擷取來源（擴散節點）不衝突。"
+
+  - id: S009
+    source_type: primary
+    publisher: "GeoLab 空間資訊實驗室（Facebook）"
+    title: "他不是間諜，他在曬太陽測量——別獵巫：e-GNSS基準站與合法測量說明（2026-12-18）"
+    url: "https://www.facebook.com/GeoLab1997"
+    published_at: "2026-12-18"
+    observed_at: "2026-12-20T15:19:28+08:00"
+    retrieval_status: reachable
+    notes:
+      - "專業社群圖文：全台有172座合法e-GNSS基準站（國土測繪中心，自2009年建置）、合法測量的辨識特徵（人員在場、逐點移動、標示完整）、儀器只接收不發射、定位精度約2cm，呼籲有疑慮就通報、不要公審、不要公布地點。"
+      - "發布時間在大直案高峰之前，回應2026-12-13至16日間疑似外國監測設備與測量工具混淆的新聞氛圍；專業社群需出面澄清，本身是『已成現象』的證據。"
+
+  - id: S010
+    source_type: primary
+    publisher: "法務部全國法規資料庫"
+    title: "國土測繪法施行細則第4條"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060098"
+    observed_at: "2026-12-19T14:42:30+08:00"
+    retrieval_status: reachable
+    notes:
+      - "第4條：本法第9條第2項所稱『執行職務有關之證明文件或足資辨別之標誌』，指服務機關識別證，並備有測量機關出具之公文；測繪業受委託辦理測量時，測量人員應攜帶任職於測繪業之證件，並出示委託機關出具之公文。"
+      - "條文用語是『攜帶』與『出示』（受查驗時出示），非『全程可見佩戴』。地政系統外業守則要求佩帶識別證者，是地政機關人員的內部規範，不直接及於台電承攬商。"
+
+  - id: S011
+    source_type: secondary
+    publisher: "中央通訊社（華視新聞網轉載）"
+    title: "罷團集結凱道催票 曹興誠：罷免是愛台與賣台對決（2025-07-24）"
+    url: "https://news.cts.com.tw/cna/politics/202507/202507242495540.html"
+    published_at: "2025-07-24T21:51:00+08:00"
+    observed_at: "2026-12-20T19:09:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "反共護台志工聯盟2025-07-24凱道晚會（726大罷免投票前兩天），曹興誠壓軸致詞：自述與沈伯洋是中共最恨的兩個人，『凡是罵我們的，就是親共賣台的』，並定性大罷免是愛台灣與賣台灣的對決。東森、新頭殼、放言等同期報導一致。"
+      - "曹興誠非公職人員，此為動員領袖的公開宣言；其自帶推論鏈為『中共最恨我們→罵我們即與中共同邊→親共賣台』。"
+
+  - id: S012
+    source_type: primary
+    publisher: "法務部全國法規資料庫"
+    title: "戡亂時期檢肅匪諜條例（已廢止）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000012"
+    observed_at: "2026-12-20T19:09:45+08:00"
+    retrieval_status: reachable
+    notes:
+      - "第4條：『發現匪諜或有匪諜嫌疑者，無論何人均應向當地政府或治安機關告密檢舉。主管機關對於告密檢舉人應保守其秘密。』第9條：明知為匪諜而不告密檢舉或縱容之者，處一年以上七年以下有期徒刑。第14條：沒收匪諜之財產得提百分之三十作告密檢舉人之獎金。"
+      - "廢止日期：民國80年（1991年）6月3日公布廢止（立法院1991-05-24通過）。法規資料庫標示為廢止法規。"
+
+facts:
+  - id: F001
+    statement: "2026-12-18晚間，呂融在台北市大直北安路（近國防部）拍攝一名全身包覆、持測量桿作業的男子並發文（Threads首發、Facebook reel跨平台），稱『他真的很可疑ㄟ』，表示已上前詢問（對方自稱台電人員、在做衛星定位地下管線）、已致電台電確認中，並主張量測人員應依規定佩戴相關證明文件；root從未明說間諜或共諜。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S001]
+    evidence_summary: "擷取root原文可核對地點標註、自稱內容轉述、查證進行式與證件主張；影片可見測量桿與GNSS接收器外觀。"
+    verification_notes:
+      - "發文時點台電尚未回覆，指控是在查證完成前先公開的；此時序是本案爭議核心。"
+    tags: [source_record, public_accusation]
+
+  - id: F002
+    statement: "原串留言區出現將被拍者定性為共諜的留言（如『看就知道是共匪派來的』『賣國賊』），另有網友以被拍者的廂型車『沒有車牌』作為可疑事證。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S001, S002]
+    evidence_summary: "共諜定性留言見於S001可見子集；『無車牌』說經壹蘋轉述，未見於S001的41則，應出自Threads版或未擷取留言。"
+    verification_notes:
+      - "留言總數約1.4K則，41則可見子集不得當作留言全貌。"
+    tags: [comments, labeling]
+
+  - id: F003
+    statement: "被拍者的廂型車車牌實際裝在後車廂門上，開門時隨車門掀到上方；『沒有車牌』的可疑事證已否證。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S002, S008]
+    evidence_summary: "壹蘋報導指出車牌位置，光影者MZ長文同此敘述，與照片中車門掀起狀態相符。"
+    verification_notes: []
+    tags: [debunked_detail]
+
+  - id: F004
+    statement: "被拍者胞妹賴怡岑在原串留言自稱其兄從事工程地下管線測量、遮臉是為了防曬，並非涉及國安問題的人，請發文者自行查證或向台電工程外包商查證。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S001]
+    evidence_summary: "留言（id 1865076788141618）就在S001擷取內，是第一手關係人陳述；其內容其後經僱主與台電證實（F005、F006）。"
+    verification_notes:
+      - "留言存在與其自稱身分可核對；兄妹關係本身未經第三方驗證，但陳述內容已由僱主、台電獨立證實。"
+    tags: [family_clarification]
+
+  - id: F005
+    statement: "僱主（公司負責人）2026-12-19發文證實：該同仁當時手持GNSS RTK衛星定位儀進行地下管線衛星定位測量；外業人員長時間戶外工作，包覆是平常工作穿著，並表示有疑慮去查證沒有問題、希望多給外業人員尊重。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S002]
+    evidence_summary: "壹蘋引述僱主發文，與胞妹陳述（F004）互相獨立且一致；S001內亦有自稱同業者留言稱RTK本來就是這樣作業、包覆是防曬常態。"
+    verification_notes: []
+    tags: [employer_clarification, gnss_rtk]
+
+  - id: F006
+    statement: "台電2026-12-19證實：被拍男子確為台電承包商工作人員，當日工作是在管路埋設完成後進行定位量測、建立精確地下管線圖資；包覆是長時間戶外工作的防曬穿戴。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S004]
+    evidence_summary: "台電為本案權威來源；其確認使『被拍者為台電承攬商人員、從事地下管線定位測量』自supported升為verified，本案事實層關閉條件達成，且較原預期（最快2026-12-21）提前。"
+    verification_notes:
+      - "2026-12-19查核當時台電正式確認尚未發布，主張狀態為supported；本筆為12-20補記，不得事後改寫當時的as-of狀態。"
+    tags: [taipower_confirmation, closing_condition]
+
+  - id: F007
+    statement: "原PO態度時序為三段：2026-12-19先更新貼文致歉、稱台電最快週一回覆且『目前尚無證據顯示當事人涉及國安問題』；其後一度拒絕道歉並反嗆（『歡迎找我吵架』『下次直接打110』『禁止使用政治標籤化用語』），部分轉傳者刪文、關帳；2026-12-20上午台電主管致電確認後，原PO再發正式道歉文。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S003, S005, S006]
+    evidence_summary: "致歉更新由聯合報報導、強硬期由ETtoday報導、正式道歉由鏡報報導，三段時序來源不同且互補；任一單獨報導都不是完整序列。"
+    verification_notes:
+      - "光影者MZ長文（S008）僅取致歉段，是敘事取捨；引用原PO態度時以本筆三段時序為準。"
+    tags: [timeline, apology]
+
+  - id: F008
+    statement: "台電台北北區營業處工務經理2026-12-20致電原PO，證實該員為台電管路工程承包廠商之協力廠商人員、進行地下管線圖資衛星定位測量；台電並表示已與廠商溝通，後續將請作業人員佩戴識別證、民眾詢問時說明作業內容。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S005]
+    evidence_summary: "鏡報引原PO轉述台電來電內容；『後續佩戴識別證』是事件後的善後承諾。"
+    verification_notes:
+      - "善後承諾不回溯創設事發當時的佩戴義務；與F009的法規結論不可互換。"
+    tags: [taipower_confirmation, id_badge]
+
+  - id: F009
+    statement: "《國土測繪法施行細則》第4條要求測量人員攜帶服務機關識別證（受委託者攜帶任職測繪業之證件）並備委託機關出具之公文、於查驗時出示；本次查核未查得要求全程可見佩戴於胸前或安全帽之一般法規義務，法規上的查驗權在主管機關或警察，不在路人。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S010]
+    evidence_summary: "法規資料庫原文用語為『攜帶』與『出示』；地政機關外業守則的佩帶要求是該機關人員內部規範，不直接及於台電承攬商。"
+    verification_notes:
+      - "被拍者當場是否有出示證件、拍攝者是否有要求出示，雙方公開說法皆未提及，此節未定。"
+    tags: [legal, id_badge, inspection_right]
+
+  - id: F010
+    statement: "台電對承攬商外業人員有無識別證佩戴之內部規範原文，截至2026-12-20查核未取得（not_found）；目前最接近的官方說法是台電2026-12-20的善後承諾（F008）。"
+    status: partial
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S005, S010]
+    evidence_summary: "這是本次已查範圍的工作缺口，不宣稱該規範在客觀世界不存在。"
+    verification_notes: []
+    tags: [research_gap, id_badge]
+
+  - id: F011
+    statement: "GNSS技術常態：現代測量級GNSS接收器普遍同時接收GPS、GLONASS、Galileo、北斗訊號，多星系不構成可疑性；接收器僅接收衛星訊號、不對外發射，RTK作業另以行動網路或電台接收差分改正訊號，儀器本身不是蒐集並回傳情資的設備。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S009]
+    evidence_summary: "GeoLab專業圖文同此說明（只接收不發射）；屬一般技術事實，Lin Kuan-Rong以其使用經驗所作同旨陳述（S007）與此一致。"
+    verification_notes: []
+    tags: [gnss, technical]
+
+  - id: F012
+    statement: "台灣自2009年起由國土測繪中心建置e-GNSS基準站系統，現有172座合法基準站（75座主站、67座上線，依GeoLab圖文）；合法測量的現場特徵包括人員在場、逐點移動、標示完整。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S009]
+    evidence_summary: "GeoLab空間資訊實驗室2026-12-18圖文所載數字與特徵；基準站僅接收訊號，定位精度約2cm。"
+    verification_notes: []
+    tags: [gnss, e_gnss]
+
+  - id: F013
+    statement: "國民黨立委王鴻薇2026-12-19在原串留言，批評此事為『小水滴獵巫』、荒謬可笑。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S003]
+    evidence_summary: "聯合報報導其留言用語，中天、網易等轉載一致；驗證的是其參與批評之事實，『獵巫』定性本身屬推論層（見C009）。"
+    verification_notes: []
+    tags: [public_statement, wang_hung_wei]
+
+  - id: F014
+    statement: "被拍者家屬（胞妹）表示已陸續截圖蒐證，將於台電回覆後對散播仇恨言論、不實謠言者提告，並指部分留言稱其兄『忠奸走狗』『共匪』。"
+    status: verified
+    observed_at: "2026-12-19T14:42:30+08:00"
+    source_ids: [S002]
+    evidence_summary: "壹蘋引胞妹後續發文；驗證的是『表示將提告』，是否實際提告及對象未定（見C007）。S001可見子集內確有『共匪派來的』一類留言可對應，『忠奸走狗』一詞未見於可見子集。"
+    verification_notes: []
+    tags: [legal_action, family]
+
+  - id: F015
+    statement: "曹興誠於2025-07-24凱道罷前晚會壓軸致詞，自述與沈伯洋是『中共最恨的兩個人』，稱『我們就是快篩劑，凡是罵我們的，就是親共賣台』，理由是兩人站出來都受到中共排山倒海的攻擊，並定性大罷免為愛台灣與賣台灣的對決。"
+    status: verified
+    observed_at: "2026-12-20T19:09:45+08:00"
+    source_ids: [S011]
+    evidence_summary: "中央社報導，東森、新頭殼、放言同期報導一致；光影者MZ長文（S008）引文與原文相符。"
+    verification_notes:
+      - "曹非公職人員，此為動員領袖宣言；發言事實verified，其作為後續標籤判準『源頭』屬推論（見C006）。"
+    tags: [public_statement, loyalty_test, tsao_hsing_cheng]
+
+  - id: F016
+    statement: "《戡亂時期檢肅匪諜條例》第4條規定發現匪諜或有匪諜嫌疑者，無論何人均應向當地政府或治安機關告密檢舉，主管機關應為告密檢舉人保密；第9條規定明知為匪諜而不告密檢舉或縱容者處一年以上七年以下有期徒刑；第14條規定沒收匪諜財產得提百分之三十作告密檢舉人獎金；該條例於1991年6月3日公布廢止。"
+    status: verified
+    observed_at: "2026-12-20T19:09:45+08:00"
+    source_ids: [S012]
+    evidence_summary: "全國法規資料庫廢止法規原文逐條可核對；舊體制為『國家出錢買檢舉、不檢舉要坐牢』，與2026年自費自願的社群檢舉型態對照（推論層見討論軸線）。"
+    verification_notes: []
+    tags: [legal, martial_law_era, informant]
+
+  - id: F017
+    statement: "GeoLab空間資訊實驗室於2026-12-18（大直案高峰之前）已發布澄清圖文，回應12月13至16日間疑似外國監測設備與測量工具混淆的新聞氛圍，說明合法測量辨識特徵並呼籲有疑慮應通報而非公審。"
+    status: verified
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S009]
+    evidence_summary: "專業社群在大直案之前即需出面澄清，是『測量/監測設備遭疑已成現象』的時序證據。"
+    verification_notes: []
+    tags: [professional_clarification, timeline]
+
+  - id: F018
+    statement: "ETtoday 2026-12-20報導提及，日前另有一名女直播主拍Vlog時遭網友攔下『審問』，對方稱拍街景涉及國安問題；同文並以『大罷免時期帶起的獵巫風氣，在九合一大選落幕後似乎再度加劇』敘事大直案。"
+    status: partial
+    observed_at: "2026-12-20T15:19:28+08:00"
+    source_ids: [S006]
+    evidence_summary: "女直播主一案僅單一媒體提及、未獨立建檔查核；TVBS《新聞大白話》（2026-12-19）來賓另列舉抄表人員被拍、民眾拍市場被留置等案例，屬談話節目層級旁證。"
+    verification_notes:
+      - "本筆僅支持『另有同類事件被報導』，不支持逐案事實；逐案完整清單未建（見C003）。"
+    tags: [pattern, media_narrative]
+
+claims:
+  - id: C001
+    statement: "被拍者從事間諜或共諜行為。"
+    status: contradicted
+    supports: []
+    contradicts: [F005, F006, F008]
+    related_facts: [F002, F007]
+    reasoning_notes: "留言區的共諜定性（F002）零證據：僱主證實GNSS RTK管線定位、台電兩度證實承包商人員從事管線圖資測量，原PO本人亦承認『目前尚無證據顯示當事人涉及國安問題』。root本人從未作此主張，不得把留言區定性算到root頭上。"
+
+  - id: C002
+    statement: "測量人員依法應全程可見佩戴識別證（佩帶胸前或貼在安全帽上），未佩戴即屬可疑。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F008, F009, F010]
+    reasoning_notes: "施行細則第4條的義務是『攜帶』證件與委託公文、受查驗時『出示』，未查得『全程可見佩戴』的形式要件；台電承攬規範原文not_found（F010）。台電2026-12-20的佩戴承諾（F008）是善後安排，不回溯創設義務。root所述證件樣式（姓名、大頭照、公司、職稱）是一般公司識別證的實務描述，不是法規形式要件。現場正當動作是要求出示，不是因未掛胸前而認定可疑。"
+
+  - id: C003
+    statement: "GNSS接收器或測量、街拍人員遭民眾質疑、公審並非零星個案，已成一段時間的現象（『GNSS之亂』）。"
+    status: supported
+    supports: [F017, F018]
+    contradicts: []
+    related_facts: [F001, F012]
+    reasoning_notes: "旁證包括：GeoLab專業社群在大直案高峰前（12-18）即發布澄清圖文、ETtoday以『獵巫風氣加劇』敘事並舉女直播主案、談話節目列舉同類案例。模式成立，但逐案完整清單未建、女直播主案未獨立查核，故列supported而非verified。"
+
+  - id: C004
+    statement: "獵巫討論中有人提議破壞（測量）器材。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F001, F002]
+    reasoning_notes: "Lin Kuan-Rong的主張（S007）。本次公開搜尋未直接命中提議原文（not_found，本次範圍），呂融串41則可見留言（約1.4K則的子集）中亦未見；不排除存在於未擷取的留言串或他案，保留待查，不作否證。"
+
+  - id: C005
+    statement: "民進黨以中央廚房、黨公職、名嘴、媒體、助理、網紅頭人組成的宣傳組織，用幾個月『造神』沈伯洋（洋流）的溫暖理性形象，卻處理不好支持者的GNSS獵巫。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F013]
+    reasoning_notes: "Lin Kuan-Rong的主張（S007）。組織化宣傳與指揮的具體指控本次無查證，『造神』屬評論語言，作者本人亦未提出證據。其隱含前提（黨中央對支持者社群行為有喊停能力與責任）中，功能層（獵巫由親綠社群執行、敘事框架與黨的國安宣傳同構、黨未公開喊停）有紀錄可談，但『不指揮』與『無責任』之間的歸屬是規範判斷，不在本claim內裁定。"
+
+  - id: C006
+    statement: "『批評我們即親共賣台』曾由動員領袖以『快篩劑』之名公開宣言，作為忠誠判準。"
+    status: supported
+    supports: [F015]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "發言事實本身verified（F015，中央社等一致報導）。本claim僅及於『判準曾被公開宣言』；至於該宣言是後續『中共同路人』標籤實務與街頭照片定罪的源頭或授權，則屬推論層（光影者MZ的並置論證，S008），不在本claim裁定範圍。另注意曹興誠非公職人員，宣言是動員話術而非國家行為。"
+
+  - id: C007
+    statement: "被拍者家屬已實際提出告訴。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F014, F006]
+    reasoning_notes: "家屬僅『表示將提告』且表明等台電回覆後提出（F014）；台電回覆已於12-19、12-20落地（F006、F008），但截至2026-12-20查核，未見實際提告或對象（發文者本人或僅留言者）的報導，為大直案最後一格未決事項。"
+
+  - id: C008
+    statement: "有疑慮時的正當順序是私下查證與通報（詢問本人、要求出示證件與委託公文、報警或撥檢舉專線、向台電查證），在查證完成前先公開可辨識影像並指其可疑，是順序錯誤。"
+    status: supported
+    supports: [F007, F009]
+    contradicts: []
+    related_facts: [F001, F002]
+    reasoning_notes: "規範性推論，由法規結構（查驗權在機關、民眾的合法動作是通報，F009）與事件時序（發文者在台電回覆前公開、其後自承無國安證據並致歉，F007）支持。『公開才能留證』的最強反駁不成立：原檔私下保存或交機關同樣留證，公開的功能是動員圍觀，本案圍觀產出的是共諜留言而非新事證。地點近國防部提高查證的正當性與優先級，但不降低公開指控的門檻。"
+
+  - id: C009
+    statement: "本案是『獵巫』（王鴻薇定性）。"
+    status: supported
+    supports: [F002, F013]
+    contradicts: []
+    related_facts: [F001, F007]
+    reasoning_notes: "須拆開對象：對留言區的共諜指控、『賣國賊』、『鐵定有鬼』，獵巫定性貼合（不問證據、只要定罪）；對root本人則過強——root做了致電查證、語氣是『可疑＋查證中』、其後有致歉與更正，較近『未審先公審的魯莽』。王鴻薇以選區立委身分為被公審的基層工作者發言有代表職能基礎，但『小水滴』是陣營標籤，把個案升格為對政治群體的整體指控，與其批評的以標籤代替證據同型；其『標籤壓力促成致歉』的因果說無法與家屬出面的效果分離，不採。"
+
+  - id: C010
+    statement: "原PO在台電確認後『還在到處討拍』，且有一篇護航文已自刪（Lin Kuan-Rong 2026-12-20中午更新）。"
+    status: supported
+    supports: [F007]
+    contradicts: []
+    related_facts: [F005, F008]
+    reasoning_notes: "部分成立：原PO的強硬期（拒道歉、反嗆）經ETtoday證實（F007），與『討拍』描述大致吻合；但『護航文自刪』未獨立驗證，且作者發文（11:07）後約一小時鏡報即報導原PO已於當日上午接獲台電確認並發出正式道歉文（F008），作者描述在發文當下未必涵蓋此最新轉折。引用時必須標時序，不得以本claim概括原PO的最終狀態。"
+
+  - id: C011
+    statement: "此種國安戒嚴風氣將使民進黨下次大選失利、出現『百工百業反民進黨』。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "Lin Kuan-Rong的政治預測（S007），不可現驗。本篇的證據價值在樣本位置（營內以選舉利益計價的止損批判），不作民意或選舉結果的證據。"
+
+searches:
+  - id: Q001
+    observed_at: "2026-12-19T14:42:30+08:00"
+    platform: "politics-db local index"
+    query: "大直；北安路；地下管線；呂融；獵巫"
+    scope: "politics-db本地索引（HEAD 492a1deff982e66db567fccfdfb72c901b13b11c，165 sessions）"
+    result: not_found
+    notes: "五個關鍵字皆0筆，本事件為repo未收錄的新材料；『台電』僅3筆（電力供需主題）、『王鴻薇』17筆（其他session），均與本案無關。"
+
+  - id: Q002
+    observed_at: "2026-12-20T15:19:28+08:00"
+    platform: web
+    query: "GNSS 測量 獵巫 提議破壞器材 原文"
+    scope: "公開搜尋及呂融串41則可見留言"
+    result: not_found
+    notes: "未直接命中『提議破壞器材』的原文；不排除存在於未擷取的留言串或他案，對應C004列unresolved。"
+
+  - id: Q003
+    observed_at: "2026-12-19T14:42:30+08:00"
+    platform: web
+    query: "台電 承攬商 外業人員 識別證 佩戴 規範"
+    scope: "公開文件"
+    result: not_found
+    notes: "未查得台電對承攬商識別證佩戴的公開規範原文（F010）；2026-12-20台電善後承諾是目前最接近的官方說法。"
+
+  - id: Q004
+    observed_at: "2026-12-20T19:09:45+08:00"
+    platform: web
+    query: "國立臺灣歷史博物館 台糖 鋁牌 保密防諜 人人有責 檢舉匪諜"
+    scope: "該館典藏紀錄"
+    result: partial
+    notes: "『保密防諜，人人有責』『檢舉匪諜，人人有責』兩句為戒嚴時期真實官方標語（verified）；鋁牌實物藏於國立臺灣歷史博物館一節未回讀典藏紀錄（光影者MZ S008所述，列partial）。"
+
+  - id: Q005
+    observed_at: "2026-12-19T14:42:30+08:00"
+    platform: web
+    query: "GNSS RTK 單人作業 常態 一人 測量"
+    scope: "測量實務權威說明"
+    result: partial
+    notes: "留言者Mia Yang提出『不太可能一人作業』之問；RTK單桿加網路RTK的單人作業在實務上存在，但本次未查得權威說明定版，不作為任何一方事證，保留待查。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "本session由三份討論基礎檔合併而成（2026-12-19呂融capture檔及其2026-12-20補記、2026-12-20 Lin Kuan-Rong檔、2026-12-20光影者MZ檔），定位為『社群國安警覺／獵巫』案例樣本，不是政治人物主張攻防session。"
+  - "本session的推論層（討論基礎檔的對抗檢查與討論軸線）未經異家族複核，僅供內部討論，未達對外使用標準；facts與claims的狀態以事實層查核為準。"
+  - "保留矛盾、不以任一方修訂版覆蓋：原PO態度以F007三段時序為準（S008的寬待版本、S003的單段致歉報導皆不單獨成立）；台電確認於2026-12-19提前落地，F006保留12-19當時supported的as-of脈絡。"
+  - "查證與公審的順序（C008）、查驗權歸屬（F009）是本案最具體的公民行動指引：先要求出示證件與委託公文、通報機關，再決定是否公開。"
+  - "待追：家屬是否實際提告及對象（C007）；『有人提議破壞器材』原文出處（C004）；女直播主拍街景遭攔下審問案的獨立查核（F018）；台電承攬商識別證規範原文（F010）；台糖鋁牌的國立臺灣歷史博物館典藏紀錄回讀（Q004）；RTK單人作業常態的權威說明（Q005）；其他公用事業是否跟進要求外業人員佩戴識別證（台電善後承諾的先例效應）。"
+  - "可比照既有政治DB：session 2026-10-20 claim C002（中共同路人標籤以投票、擋案、赴中交流為據，supported）與本檔C006的快篩劑宣言屬同一判準鏈的不同層級；引用時注意宣言者非公職人員、同構指判準形狀而非責任等量。"
