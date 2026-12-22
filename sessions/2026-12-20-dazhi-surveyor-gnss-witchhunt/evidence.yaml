@@ -3,7 +3,7 @@ session:
   project: Politics
   title: "大直北安路台電測量員遭疑共諜事件：社群公審、台電證實與GNSS獵巫爭議"
   started_at: "2026-12-19T14:42:30+08:00"
-  updated_at: "2026-12-20T19:09:45+08:00"
+  updated_at: "2026-12-22T10:25:00+08:00"
   status: active
 
 topics:
@@ -28,6 +28,13 @@ topics:
   - 沈伯洋
   - 戡亂時期檢肅匪諜條例
   - 保密防諜
+  - 奧美
+  - 林索非
+  - sofaylin
+  - 莊淑芬
+  - 張裕昌
+  - 更正的配送義務
+  - 道歉聲明
 
 sources:
   - id: S001
@@ -173,6 +180,100 @@ sources:
     notes:
       - "第4條：『發現匪諜或有匪諜嫌疑者，無論何人均應向當地政府或治安機關告密檢舉。主管機關對於告密檢舉人應保守其秘密。』第9條：明知為匪諜而不告密檢舉或縱容之者，處一年以上七年以下有期徒刑。第14條：沒收匪諜之財產得提百分之三十作告密檢舉人之獎金。"
       - "廢止日期：民國80年（1991年）6月3日公布廢止（立法院1991-05-24通過）。法規資料庫標示為廢止法規。"
+
+  - id: S013
+    source_type: commentary
+    publisher: "Facebook（釣叟・第三方觀點）"
+    title: "釣叟：大直案原PO身分揭露——sofaylin與奧美創意總監指認（2026-12-21）"
+    published_at: "2026-12-21T08:30:00+08:00"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取（capture #12），留言全數擷取，含Wu本人兩則留言；擷取檔未記錄原文URL，本條以擷取紀錄為據。"
+      - "本文指認大直案Threads端原PO（sofaylin）為台灣奧美體驗創意總監；身分同一性的證據分層見F019、F020與C012，不得以本文單獨升格。"
+      - "留言區金錢影射（『16億』『拿錢辦事』）與族群影射（『索羅斯派的』）皆無人提出證據，見C013。"
+
+  - id: S014
+    source_type: commentary
+    publisher: "Facebook（Michael Wang；署名光影者MZ）"
+    title: "請教奧美——公審的成本與更正的配送義務（2026-12-21）"
+    published_at: "2026-12-21T09:41:00+08:00"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取（capture #13），留言3則全數擷取（含作者自附30秒速覽）；擷取檔未記錄原文URL。"
+      - "MZ大直案第二篇。新論點：傳訊者效應、問號的不對稱配置、『確認中』的背書功能、更正的配送義務（C014）、『雙方』框架質疑；對照案例為莊淑芬『萬安除三害』事件（F024）。"
+      - "MZ對sofaylin與奧美身分的比對自列『仍待證實，也沒有證據顯示奧美授意發文』，是本session身分校準的保守基準（C012、C013）。"
+
+  - id: S015
+    source_type: primary
+    publisher: "台灣奧美集團（Facebook粉專）"
+    title: "台灣奧美集團聲明與同仁致歉（2026-12-21）"
+    url: "https://www.facebook.com/OgilvyTaiwan/posts/pfbid0kvfu52vNDWEJdMdEET7M9XssTeSvJfpgjVeKDooKgVyLJ9wTwkW9PxECRgncB6t2l"
+    published_at: "2026-12-21"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "2026-12-21晚間發布，落款2026年12月21日。上半為集團兩點聲明，下半為『同仁本人的說明與致歉』；全文經中時逐字刊出（S016）、民視與TVBS、東森報導交叉一致。"
+      - "聲明與道歉皆不具名：集團未寫出同仁姓名，當事人道歉亦無署名。"
+
+  - id: S016
+    source_type: secondary
+    publisher: "中國時報（中時新聞網）"
+    title: "總監獵巫台電包商大翻車 奧美廣告急發聲明：不代表奧美立場（刊奧美聲明全文，2026-12-21）"
+    url: "https://www.chinatimes.com/realtimenews/20261221004101-260407"
+    published_at: "2026-12-21"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "逐字刊出台灣奧美集團聲明與當事人聲明全文，是F021、F022、F023的逐字核對來源。"
+
+  - id: S017
+    source_type: secondary
+    publisher: "民視新聞網"
+    title: "台電測量員遭公審「匪諜」 奧美創意總監道歉、公司澄清說明（2026-12-22）"
+    url: "https://www.ftvnews.com.tw/news/detail/2026C22W0174"
+    published_at: "2026-12-22"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "引奧美聲明與當事人道歉全文，並回顧原PO 12-20 說明（歸因現場缺乏可辨識身分資訊、台電未即時回覆）。"
+
+  - id: S018
+    source_type: primary
+    publisher: "經理人（Manager Today）"
+    title: "張裕昌：道歉聲明稿怎麼寫，才不會繼續被罵？6個元素、5個地雷全解析（2026-07-03）"
+    url: "https://www.managertoday.com.tw/topic/view/230/post/71807"
+    published_at: "2026-07-03"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "作者張裕昌於經理人作者頁列頭銜『奧美公關董事總經理』（個人簡介另作世紀奧美公關總經理）。文中明言再多『遺憾』都會被解讀成官腔，主張道歉要講清誰受影響、錯在哪、接下來怎麼做，並提出具體可驗證的補救措施。"
+      - "MZ（S019）所引『對於造成的不便我們深感遺憾』作為文中反面例句的確切句，本次未逐字回讀，見Q008。"
+
+  - id: S019
+    source_type: commentary
+    publisher: "Facebook（Michael Wang；署名光影者MZ）"
+    title: "光影晨間｜奧美忙著切割，總監宣布「撤回」，台電測量員的清白還得妳批准？（2026-12-22）"
+    url: "https://www.facebook.com/michael.wang.270050/posts/pfbid02atMxVBmtiZX93UNTAtjcgzCmDEAd6RT44WTh7rZLH237GUWX6VyDuJA4qwjJKm5dl"
+    published_at: "2026-12-22T09:13:00+08:00"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "Social Capture for Research 0.13.7 擷取（capture #18），共21 items（root＋20 replies，作者自答1則truncated），留言以同側短評為主。"
+      - "MZ大直案第三篇，評論奧美聲明與當事人道歉：『撤回』的權力位置、換題目、沿橫線剪開聲明、未來預算論（C015）；對社群流傳的愛心數截圖明確拒絕推論（看得到帳號名稱、看不到IP，不認定境外帳號或買讚）。"
+      - "本文對大直案與奧美聲明的引述經S015、S016逐字核對屬實；其論述屬評論層。"
+
+  - id: S020
+    source_type: secondary
+    publisher: "自由時報"
+    title: "質疑「萬安除三害」海報抄襲遭出征 莊淑芬道歉刪文關帳（2026-10-30）"
+    url: "https://news.ltn.com.tw/news/politics/breakingnews/5623399"
+    published_at: "2026-10-30T07:47:00+08:00"
+    observed_at: "2026-12-22T10:25:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "莊淑芬事件的完整時序來源之一；民視、風傳媒、鏡週刊同期報導一致（capture #13查核紀錄）。"
 
 facts:
   - id: F001
@@ -346,6 +447,91 @@ facts:
       - "本筆僅支持『另有同類事件被報導』，不支持逐案事實；逐案完整清單未建（見C003）。"
     tags: [pattern, media_narrative]
 
+  - id: F019
+    statement: "大直案Threads端原PO為帳號sofaylin：壹蘋2026-12-19報導截圖即其發文（質疑包覆男子、註明地點近國防部、已致電台電查證），與MZ所述原PO行為逐項吻合；其Threads帳號經實查為私人帳號、顯示名為Lin Sofie。呂融的Facebook reel（S001）是同案的另一路擴散節點，第一波記錄中原PO以匿名處理。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S002, S013]
+    evidence_summary: "壹蘋截圖與釣叟文（S013）所載彙整一致；threads-cli實查帳號狀態（私人、顯示名Lin Sofie）為capture #12查核紀錄。"
+    verification_notes:
+      - "本筆驗證的是『sofaylin即Threads端原PO』；其與奧美林索非本人的同一性另見F020、C012。"
+    tags: [poster_identity, threads]
+
+  - id: F020
+    statement: "社群彙整貼文與2025台北國際數位廣告節（TIDAF）公開圖卡指認sofaylin為台灣奧美體驗創意總監林索非；台灣奧美集團2026-12-21以公司聲明代發『同仁本人的說明與致歉』，等於公司確認發文者為其員工，但聲明與道歉皆不具名，姓名層級未經奧美具名證實。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S013, S015]
+    evidence_summary: "本筆驗證的是指認的存在與奧美的處置行為（代發道歉）；『sofaylin即林索非本人』的同一性主張本身列C012（supported）。"
+    verification_notes:
+      - "新聞報導（S016、S017）一致以『奧美創意總監』指稱當事人，與社群指認同向；本人未公開承認、奧美未具名，此分層不得省略。"
+    tags: [poster_identity, ogilvy]
+
+  - id: F021
+    statement: "台灣奧美集團2026-12-21聲明兩點：(一)針對同仁於個人社群平台發布涉及台電承攬商工作人員的貼文及後續回應，『對此事造成工作人員及其家屬的困擾與影響，深感遺憾』；同仁個人發言不代表奧美立場；奧美『一向重視事實查證、理性溝通，以及對每一位工作者的尊重』，並要求同仁審慎確認資訊。(二)奧美集團及現職員工並未承攬本次選舉任何政黨或候選人的傳播規劃與素材製作。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S015, S016]
+    evidence_summary: "中時逐字刊出全文（S016），與奧美粉專原文（S015）及民視引述（S017）一致。"
+    verification_notes:
+      - "第二點是奧美的公司自述，證明其如此主張，不證明其所否認之事不存在；與C013分開處理。"
+    tags: [ogilvy_statement, corporate_response]
+
+  - id: F022
+    statement: "當事人（經奧美代發、不具名）2026-12-21道歉全文要點：為先前貼文及後續回應向工作人員及其家人鄭重道歉；『經台電確認，您當時正在執行地下管線圖資所需的衛星定位測量作業。我撤回先前對您身分的疑慮與猜測。』；承認在尚未確認資訊前就公開影像並提出猜測、未充分考量影響。全文未出現『可疑』二字——其原貼文的核心指控詞（『他真的很可疑ㄟ』，F001）在道歉中缺席。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S015, S016]
+    evidence_summary: "道歉全文經中時逐字刊出（S016），『撤回』句與『可疑』缺席皆可逐字核對；MZ（S019）的兩項文本觀察與全文相符。"
+    verification_notes: []
+    tags: [apology, ogilvy_statement]
+
+  - id: F023
+    statement: "奧美集團聲明本文（F021）未記載台電查證的事實——被拍者當時正在執行地下管線圖資衛星定位測量（F006）；該事實僅出現在同一聲明下半的當事人道歉（F022）中。媒體若僅引用集團聲明，澄清事實不會隨之傳播。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S016]
+    evidence_summary: "全文結構核對（S016）：集團兩點聲明處理的是公司立場與選舉傳言，事實澄清只在當事人段落；MZ『沿橫線剪開』的觀察（S019）與全文結構相符。"
+    verification_notes: []
+    tags: [ogilvy_statement, correction_distribution]
+
+  - id: F024
+    statement: "莊淑芬『萬安除三害』事件：2026-10月網路流傳仿《周處除三害》海報（下方印有台北市政府不存在的『新聞局』），台灣奧美共同創辦人莊淑芬10-28發文批蔣萬安為選舉抄襲、稱創意團隊『應該被檢舉，也該被開除』；蔣競辦當晚否認製作、發布或授權並向警方報案，其後宣布就假文宣提告；莊先發『請大家停戰』文，10-29再道歉『無論海報來自何方製作，本人在發言之前，理當再求證』，其後刪文、關閉帳號。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S014, S020]
+    evidence_summary: "自由時報2026-10-30報導（S020）載完整時序，民視、風傳媒、鏡週刊同期報導一致；MZ敘述（S014）逐項吻合。此為MZ用以對照大直案的同公司前例：未查證先指控、翻車後道歉。"
+    verification_notes: []
+    tags: [ogilvy, precedent, chuang_shu_fen]
+
+  - id: F025
+    statement: "家屬提告狀態更新：胞妹的原始宣示是已蒐證、『等台電週一回覆完就會告』散播仇恨言論與不實謠言者（F014）；台電回覆（F006、F008）與原PO正式道歉（F022）皆已落地、宣示的觸發條件已滿足，但截至2026-12-22上午搜尋，未見家屬實際提出告訴的報導。"
+    status: partial
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S013]
+    evidence_summary: "宣示內容由壹蘋引述（S002）與釣叟文彙整（S013）可核對；『未見提告』是搜尋範圍內的not_found（Q007），不是已證否。"
+    verification_notes:
+      - "TVBS等標題的『家屬怒提告』是對宣示的壓縮寫法，不得引為已提告。"
+    tags: [legal_action, family]
+
+  - id: F026
+    statement: "奧美公關董事總經理張裕昌2026-07-03於《經理人》撰文〈道歉聲明稿怎麼寫，才不會繼續被罵？〉，主張有誠意的道歉要講清誰受影響、錯在哪、接下來怎麼做，並明言再多『遺憾』都會被解讀成官腔、企業應提出具體可被驗證的補救措施。五個月後奧美集團的聲明（F021）正以『深感遺憾』作結、且未提出補救措施。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S018]
+    evidence_summary: "文章存在、日期、作者與論旨經原文核對（S018）；與奧美聲明的對照是文本事實。MZ所引『對於造成的不便我們深感遺憾』作為文中反面例句的確切句未逐字回讀（Q008），不影響本筆主軸。"
+    verification_notes: []
+    tags: [ogilvy, apology, precedent]
+
+  - id: F027
+    statement: "第二波動員形狀：2026-12-20起多則彙整貼文（讚數316至5.1K不等）截圖保存sofaylin設私人前的貼文、指認其奧美職銜，並出現標記要求奧美回應的文字；原PO當初對測量員的作法（拍照保存、公開質疑、要求機構回覆）在第二波以同型手法回到她身上，對象由匿名素人變為具名職銜的傳播專業人員。"
+    status: verified
+    observed_at: "2026-12-22T10:25:00+08:00"
+    source_ids: [S013]
+    evidence_summary: "釣叟文（S013）所載彙整貼文清單與讚數；手法同型是結構描述，第二波留言中的金錢與族群影射另以C013、S013註記處理，不因對象換邊而改變證據標準。"
+    verification_notes: []
+    tags: [second_wave, mobilization]
+
 claims:
   - id: C001
     statement: "被拍者從事間諜或共諜行為。"
@@ -401,7 +587,7 @@ claims:
     supports: []
     contradicts: []
     related_facts: [F014, F006]
-    reasoning_notes: "家屬僅『表示將提告』且表明等台電回覆後提出（F014）；台電回覆已於12-19、12-20落地（F006、F008），但截至2026-12-20查核，未見實際提告或對象（發文者本人或僅留言者）的報導，為大直案最後一格未決事項。"
+    reasoning_notes: "家屬僅『表示將提告』且表明等台電回覆後提出（F014）；台電回覆已於12-19、12-20落地（F006、F008），但截至2026-12-20查核，未見實際提告或對象（發文者本人或僅留言者）的報導，為大直案最後一格未決事項。2026-12-22更新：原PO正式道歉（F022）與奧美聲明（F021）皆已落地、宣示的觸發條件完全滿足，截至2026-12-22上午搜尋（Q007）仍未見實際提告報導（F025），維持unresolved。"
 
   - id: C008
     statement: "有疑慮時的正當順序是私下查證與通報（詢問本人、要求出示證件與委託公文、報警或撥檢舉專線、向台電查證），在查證完成前先公開可辨識影像並指其可疑，是順序錯誤。"
@@ -434,6 +620,38 @@ claims:
     contradicts: []
     related_facts: []
     reasoning_notes: "Lin Kuan-Rong的政治預測（S007），不可現驗。本篇的證據價值在樣本位置（營內以選舉利益計價的止損批判），不作民意或選舉結果的證據。"
+
+  - id: C012
+    statement: "Threads帳號sofaylin即台灣奧美體驗創意總監林索非本人。"
+    status: supported
+    supports: [F019, F020]
+    contradicts: []
+    related_facts: [F021, F022]
+    reasoning_notes: "分三層：奧美有林索非其人其職，有TIDAF公開圖卡可驗；帳號與本人的同一性靠彙整截圖、帳號內容與顯示名（Lin Sofie）指認，屬強指認；奧美2026-12-21代發『同仁本人』道歉（F020、F022），等於雇主確認發文者為其員工，補上最後一跳的大部分。未升verified的原因：奧美未具名、本人未公開承認，姓名層級的具名確認不存在。MZ本人僅列『仍待證實』（S014），本session採supported並保留上述分層，引用時不得寫成奧美已具名證實。"
+
+  - id: C013
+    statement: "奧美或政黨授意sofaylin發文公審測量員，或其發文係收受金錢、標案利益而為。"
+    status: unsupported
+    supports: []
+    contradicts: []
+    related_facts: [F020, F021, F027]
+    reasoning_notes: "無任何證據：MZ兩度明言沒有證據顯示奧美授意發文（S014、S019）；奧美聲明否認承攬本次選舉傳播（F021）是公司自述，僅證明其如此主張；第二波留言區的金錢影射（『16億』『拿錢辦事』）無人提出證據（S013）。付款與授意是最強的一類主張，無文件證據不預設——與C001對測量員的共諜指控適用同一標準，不因對象換邊而改變。"
+
+  - id: C014
+    statement: "公開指控他人者負有『更正的配送義務』：更正須送回當初收到指控的同一批受眾，其成本不應由被指控者負擔（MZ主張）。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F007, F022, F023]
+    reasoning_notes: "MZ的主張（S014，為其第一篇『回原串認錯』要求的升級版）。屬規範性提案，不可事實驗證，故列unresolved；其經驗前提與本案紀錄相容——台電澄清（F006）與兩度道歉（F007、F022）的觸及遠低於原始指控的擴散，集團聲明的結構（F023）更使澄清事實不隨公司聲明傳播。本session記錄此提案為評論者的制度主張，不裁定其成立。"
+
+  - id: C015
+    statement: "公關業者迎合執政黨不必然先收受金錢：尚未決定給誰的下一筆政府宣傳預算，其預期即可左右業者的筆（MZ『未來預算論』）。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F021]
+    reasoning_notes: "MZ的推論（S019）。與C013分開：本主張不指控本案當事人收錢或受授意，而是產業誘因結構的一般性推論——已付的錢查得到憑證，未分配的預算沒有憑證可查。本案無文件證據可驗此機制，屬模型層主張，未經異家族複核，不作對外引用。"
 
 searches:
   - id: Q001
@@ -476,6 +694,30 @@ searches:
     result: partial
     notes: "留言者Mia Yang提出『不太可能一人作業』之問；RTK單桿加網路RTK的單人作業在實務上存在，但本次未查得權威說明定版，不作為任何一方事證，保留待查。"
 
+  - id: Q006
+    observed_at: "2026-12-22T10:25:00+08:00"
+    platform: web
+    query: "台灣奧美集團聲明 測量員 深感遺憾 撤回先前對您身分的疑慮"
+    scope: "新聞全文與奧美粉專原文"
+    result: found
+    notes: "奧美聲明與當事人道歉全文取得（S015、S016），民視、TVBS、東森交叉一致（S017）；MZ（S019）的逐字引述核對屬實。"
+
+  - id: Q007
+    observed_at: "2026-12-22T10:25:00+08:00"
+    platform: web
+    query: "大直 測量員 家屬 提告 發文者 奧美"
+    scope: "2026-12-21至12-22新聞與社群報導"
+    result: not_found
+    notes: "未見家屬實際提出告訴的報導；所見皆為宣示（F014）、道歉與奧美聲明報導。對應F025、C007，僅表示本次搜尋範圍無命中，不證否提告不存在。"
+
+  - id: Q008
+    observed_at: "2026-12-22T10:25:00+08:00"
+    platform: web
+    query: "張裕昌 經理人 道歉聲明稿怎麼寫 遺憾 官腔"
+    scope: "經理人網站原文"
+    result: partial
+    notes: "文章存在、日期（2026-07-03）、作者與『遺憾即官腔』論旨經原文核對（S018）；MZ所引『對於造成的不便我們深感遺憾』作為文中反面例句的確切句未逐字回讀，F026主軸不受影響。"
+
 promotion:
   cases: []
   comparators: []
@@ -488,3 +730,6 @@ notes:
   - "查證與公審的順序（C008）、查驗權歸屬（F009）是本案最具體的公民行動指引：先要求出示證件與委託公文、通報機關，再決定是否公開。"
   - "待追：家屬是否實際提告及對象（C007）；『有人提議破壞器材』原文出處（C004）；女直播主拍街景遭攔下審問案的獨立查核（F018）；台電承攬商識別證規範原文（F010）；台糖鋁牌的國立臺灣歷史博物館典藏紀錄回讀（Q004）；RTK單人作業常態的權威說明（Q005）；其他公用事業是否跟進要求外業人員佩戴識別證（台電善後承諾的先例效應）。"
   - "可比照既有政治DB：session 2026-10-20 claim C002（中共同路人標籤以投票、擋案、赴中交流為據，supported）與本檔C006的快篩劑宣言屬同一判準鏈的不同層級；引用時注意宣言者非公職人員、同構指判準形狀而非責任等量。"
+  - "2026-12-22 extension：併入capture #12（釣叟身分揭露）、#13（MZ〈請教奧美〉）、#18（MZ〈光影晨間〉）與奧美2026-12-21聲明（S013–S020、F019–F027、C012–C015、Q006–Q008）。大直案事實弧線至此完結：公審→台電證實→原PO致歉→雇主聲明與正式道歉；剩餘未決僅家屬是否實際提告（C007）與『書面回覆』一節待原PO原文截圖全文。"
+  - "身分揭露的分層紀律：第一波原PO以匿名素人記錄，第二波身分揭露後改具名（林索非），但同一性強度以C012的supported為準；對她的金錢與授意影射（C013 unsupported）與對測量員的共諜指控（C001 contradicted）適用同一證據標準，不因對象換邊而寬嚴不同。"
+  - "本extension的推論層（更正配送義務C014、未來預算論C015、MZ的換題目與切割分析）未經異家族複核，僅供內部討論，未達對外使用標準。"
