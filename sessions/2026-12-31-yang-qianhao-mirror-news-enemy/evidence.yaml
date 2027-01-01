@@ -1,0 +1,180 @@
+session:
+  id: 2026-12-31-yang-qianhao-mirror-news-enemy
+  project: Politics
+  title: "楊虔豪與鏡新聞「與鏡為敵」事件：韓國選舉報導查核、蔡滄波21則留言與報告書爭議"
+  started_at: "2027-01-01T14:37:00+08:00"
+  updated_at: "2027-01-01T16:10:00+08:00"
+  status: active
+
+topics:
+  - 楊虔豪
+  - 韓半島新聞平台
+  - 鏡新聞
+  - 鏡電視
+  - 蔡滄波
+  - 媒體查核
+  - 南韓地方選舉
+  - 許東爀
+
+sources:
+  - id: S001
+    source_type: primary
+    publisher: "韓半島新聞平台（Facebook 粉專）"
+    title: "楊虔豪〈流行語大賞：「你是要與鏡為敵嗎？」〉年度回顧（2026-12-31）"
+    url: "https://www.facebook.com/kornewsorg/posts/pfbid02VcoFVQyttpcGiFvDkPubsk76QNQvR4cz2ajedyKb3PMNdkXC5Gvr6RoxnGWon92Ql"
+    published_at: "2026-12-31T17:49:00+08:00"
+    observed_at: "2027-01-01T14:37:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "本 session 觸發來源（Wu 貼入擷取）。當事人第一人稱回顧，屬一手自述：事件全程由楊本人敘述，蔡滄波留言引文為楊備份版本（原留言已刪，未回讀）。"
+      - "主文自述準則：「先有是非、再有立場」；錯誤資訊不能以親中反中套路或「中共同路人」論述合理化。此為作者編輯方針自述，非外部認定。"
+
+  - id: S002
+    source_type: secondary
+    publisher: "媒體識讀 – 終極邊疆 BLOG"
+    title: "旁觀楊虔豪和鏡新聞韓國事件／#17 後續（2026-06 起連載）"
+    url: "https://blog.serv.idv.tw/tag/%e5%aa%92%e9%ab%94%e8%ad%98%e8%ae%80/"
+    published_at: "2026-06-18"
+    observed_at: "2027-01-01T14:40:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "第三方觀察者紀錄：證實楊 2026-06-17 於轉角國際刊出兩篇查核（逐一檢視鏡新聞韓國選舉 7 則報導、訪談 10 位南韓記者與編輯）。"
+      - "作者自述 6/18 親見蔡滄波在楊臉書的不妥留言，6/20 再看已消失——留言存在過且其後消失，獲第一手旁觀對照；消失時點與 S001 的 6/26 自刪說有出入（見 F004）。"
+
+  - id: S003
+    source_type: secondary
+    publisher: "Mobile01 論壇"
+    title: "鏡檢高層開嗆你想和鏡為敵嗎！？想開戰嗎！？（2026-06）"
+    url: "https://www.mobile01.com/topicdetail.php?f=638&t=7271778"
+    published_at: "2026-06"
+    observed_at: "2027-01-01T14:40:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "事件當時（2026-06）的論壇彙整：鏡新聞以偏頗報導指涉南韓選舉遭中國介入、楊邀 10 位南韓記者檢驗、蔡滄波留言「你要與鏡電視為敵嗎？」——事件骨架與 S001 相符。"
+
+  - id: S004
+    source_type: secondary
+    publisher: "PipperL（Substack）"
+    title: "#17 楊虔豪和鏡新聞韓國事件的後續（2026-06）"
+    url: "https://pipperl.substack.com/p/17"
+    published_at: "2026-06"
+    observed_at: "2027-01-01T14:40:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "與 S002 同作者的後續篇，獨立佐證兩篇轉角國際查核文與蔡滄波留言風波的存在。"
+
+  - id: S005
+    source_type: primary
+    publisher: "轉角國際（udn Global）"
+    title: "楊虔豪：真相放大鏡（上）（下）——查核鏡新聞與許東爀對南韓地方選後的內容誤導／10 名南韓記者評價（2026-06-17）"
+    url: ""
+    published_at: "2026-06-17"
+    observed_at: "2027-01-01T14:40:00+08:00"
+    retrieval_status: reachable
+    notes:
+      - "兩篇查核文的存在經 S002、S004 引用對照屬實；本輪未回讀原文逐條內容，引用其結論時以「楊的查核文主張」層級標示。"
+
+facts:
+  - id: F001
+    statement: "2026 年 6 月初南韓地方選舉爆發選票不足爭議；鏡新聞赴韓採訪選後示威，播出含陰謀論與已被證實為假訊息的受訪內容，未經查核。"
+    status: partial
+    observed_at: "2027-01-01T14:40:00+08:00"
+    source_ids: [S001, S005]
+    evidence_summary: "爭議存在與鏡新聞報導受質疑經多方對照；「未查核」為楊查核文的核心結論，本輪未逐條回讀鏡新聞原報導與查核文對照。"
+    excerpt: ""
+    verification_notes:
+      - "報導爭議本身多方成立；逐則報導的查核判定以 S005 為準，本輪未回讀。"
+    tags: [鏡新聞, 南韓地方選舉]
+
+  - id: F002
+    statement: "楊虔豪於 2026-06-17 在轉角國際刊出兩篇查核文：逐一檢視鏡新聞關於韓國選舉的 7 則報導，並訪談 10 位南韓記者與新聞編輯評價該批報導。"
+    status: verified
+    observed_at: "2027-01-01T14:40:00+08:00"
+    source_ids: [S002, S004, S005]
+    evidence_summary: "兩篇存在與內容構成經兩個第三方來源一致對照。"
+    excerpt: ""
+    verification_notes: []
+    tags: [楊虔豪, 轉角國際]
+
+  - id: F003
+    statement: "2026-06-17 深夜，鏡電視總經理蔡滄波在楊虔豪臉書留言連發（楊備份計 21 則），含「你想和鏡為敵嗎？」「想要開戰嗎？」等語；該批留言其後消失。"
+    status: verified
+    observed_at: "2027-01-01T14:40:00+08:00"
+    source_ids: [S001, S002, S003]
+    evidence_summary: "留言存在過、指標句存在、其後消失，三點經第三方旁觀紀錄（S002 親見）與當時論壇彙整（S003）對照；21 則的逐字全文僅楊備份版，原留言已刪未回讀。"
+    excerpt: "「你想和鏡為敵嗎？」（楊備份引文）"
+    verification_notes:
+      - "則數 21 與逐字內容屬楊自述層級；留言存在與消失為 verified。"
+    tags: [蔡滄波, 鏡電視]
+
+  - id: F004
+    statement: "留言消失時點兩說：楊虔豪稱蔡滄波於 2026-06-26 自行刪除大部分、尚留 4 則；第三方觀察者（S002）稱 6/20 去看已找不到。"
+    status: disputed
+    observed_at: "2027-01-01T14:40:00+08:00"
+    source_ids: [S001, S002]
+    evidence_summary: "可能為分批刪除或先隱藏後刪除；兩說併記，不影響 F003 主軸。"
+    excerpt: ""
+    verification_notes: []
+    tags: [蔡滄波]
+
+  - id: F005
+    statement: "鏡新聞其後發表公評人與新聞自律倫理委員會兩份報告書；楊虔豪稱報告書引述錯假不實訊息自證清白，並經韓媒與首爾外媒記者俱樂部副會長認定含「虛假」論述。"
+    status: partial
+    observed_at: "2027-01-01T14:40:00+08:00"
+    source_ids: [S001]
+    evidence_summary: "本輪僅楊自述，未獨立回讀兩份報告書原文，亦未取得韓媒／外媒記者俱樂部的認定原文。"
+    excerpt: ""
+    verification_notes:
+      - "對外引用前須補報告書原文與韓方認定來源。"
+    tags: [鏡新聞, 公評人]
+
+claims:
+  - id: C001
+    statement: "蔡滄波曾在楊虔豪臉書留下「你想和鏡為敵嗎？」等連串留言，其後留言消失。"
+    status: supported
+    supports: [F003]
+    contradicts: []
+    related_facts: [F004]
+    reasoning_notes: "當事人自述＋第三方親見＋當時論壇彙整三方一致；消失的確切日期與方式（自刪／隱藏／分批）未定，見 F004。"
+
+  - id: C002
+    statement: "鏡新聞的南韓選舉報導未盡查核責任，播出已被證實為假的訊息。"
+    status: supported
+    supports: [F001, F002]
+    contradicts: []
+    related_facts: []
+    reasoning_notes: "支持基礎為楊的兩篇公開查核文（S005）及其引發的後續；本 session 未逐條回讀鏡新聞原報導，強度以查核文層級為限。"
+
+  - id: C003
+    statement: "鏡新聞的公評人與自律委員會報告書本身含虛假論述，經韓媒與首爾外媒記者俱樂部認定。"
+    status: unresolved
+    supports: []
+    contradicts: []
+    related_facts: [F005]
+    reasoning_notes: "僅楊自述，未回讀報告書與韓方認定原文，列未決。"
+
+searches:
+  - id: Q001
+    observed_at: "2027-01-01T14:38:00+08:00"
+    platform: politics-db FTS index
+    query: "楊虔豪 鏡新聞"
+    scope: "politics-db 全庫索引"
+    result: partial
+    notes: "無本事件專屬 session；命中皆為邊緣提及（鏡新聞圖卡等他案）。本 session 為新開。"
+
+  - id: Q002
+    observed_at: "2027-01-01T14:40:00+08:00"
+    platform: web
+    query: "蔡滄波 鏡新聞 楊虔豪 與鏡為敵 21則留言 刪除"
+    scope: "新聞與公開網頁"
+    result: found
+    notes: "取得第三方旁觀紀錄（S002/S004）與當時論壇彙整（S003），對照事件骨架成立；未取得蔡滄波留言原文（已刪）與兩份報告書原文。"
+
+promotion:
+  cases: []
+  comparators: []
+  research: []
+
+notes:
+  - "留言區 20 則全為支持性回應，無反駁、無新事實。其中宋世喬一則把框架定為「同陣營內部究責、反對情勒大團結」，與主文「先有是非、再有立場」定調一致——屬樣本觀察（推論），非事實。"
+  - "未決格：兩份報告書原文與韓方「虛假」認定原文；蔡滄波留言逐字全文（僅楊備份）；留言消失的確切日期與方式。"
