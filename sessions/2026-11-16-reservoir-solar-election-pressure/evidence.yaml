@@ -4,7 +4,7 @@
     "project": "Politics",
     "title": "水庫光電：台南政策表態轉向、翡翠水庫跨縣市比較與選舉壓力推論",
     "started_at": "2026-11-16T21:20:00+08:00",
-    "updated_at": "2027-01-02T17:00:00+08:00",
+    "updated_at": "2027-01-02T17:05:00+08:00",
     "status": "active"
   },
   "topics": [
@@ -174,6 +174,20 @@
       "notes": [
         "另載水利署將研究提前終止營運契約、飲用水水庫優先；此格本輪僅此一來源，見 F011。"
       ]
+    },
+    {
+      "id": "S013",
+      "source_type": "primary",
+      "publisher": "經濟部（Facebook 官方粉專）",
+      "title": "針對總統元旦談話提及水庫光電一事，經濟部回應（2027-01-01）",
+      "url": "https://www.facebook.com/moea.gov.tw/posts/pfbid0356moPixWqrGALN4XpNG2sFmAN9NSSmmWDVk7NTyueMQ3YNtwikYkJyyKE7F6b42Bl",
+      "published_at": "2027-01-01T17:08:00+08:00",
+      "observed_at": "2027-01-02T16:54:00+08:00",
+      "retrieval_status": "reachable",
+      "notes": [
+        "F010 的一手原文（Wu 2027-01-02 貼入擷取，capture #52）。三點內容與 S010、S011 新聞轉述逐項相符，轉述無失真。",
+        "原文歸因句為「光電長期成為特定炒作與假訊息標靶」，未指名任何人；「沒有科學證據的不實抹黑」為其對三類說法（破裂釋毒、重金屬超標、AI 造假影片）的整包定性。"
+      ]
     }
   ],
   "facts": [
@@ -336,12 +350,14 @@
       "observed_at": "2027-01-02T16:50:00+08:00",
       "source_ids": [
         "S010",
-        "S011"
+        "S011",
+        "S013"
       ],
       "evidence_summary": "verified 的是經濟部如此表態本身；其中「AI 造假影片」本輪未取得具體個案出處，僅指控層級。「重金屬」一格的實驗數據層級見 session 2026-12-02-wushantou-solar-panel-lead-claims：破碎光電板實驗鉛數據真實存在，爭點在外推，經濟部的整包「不實訊息」表述未區分層級。",
       "excerpt": "",
       "verification_notes": [
-        "AI 造假影片具體個案未核，引用經濟部此說時須標為指控層級。"
+        "AI 造假影片具體個案未核，引用經濟部此說時須標為指控層級。",
+        "2027-01-02 補回讀經濟部原帖（S013）：表態內容與新聞轉述逐項相符；AI 造假影片個案仍未核，維持指控層級註記。"
       ],
       "tags": [
         "經濟部",
